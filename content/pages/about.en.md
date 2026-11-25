@@ -18,6 +18,17 @@ See [what we are working on](/projects/) and [what is coming up](/calendar/).
 
 SVSC is one of the clubs approved by the Sudden Valley Community Association (SVCA), and it is on SVCA's [list of groups and clubs](https://www.suddenvalley.com/resident-resources/groups-and-clubs/). SVCA says its clubs are "free to join, welcome to all, and open to all ages."
 
+## Trails we look after {#trails}
+
+SVSC is the official maintainer of these trails. Each name links to the trail's page on Trailforks.
+
+- [Bottoms Up](https://www.trailforks.com/trails/bottoms-up-162512/)
+- [Cougar Ridge](https://www.trailforks.com/trails/cougar-ridge-50246/)
+
+> TODO: SVSC to add the other trails it maintains, say in words where each one is, and say who SVSC maintains them for or with, for example under a trail adoption agreement.
+
+To report trail work that is needed, on these trails or any other, use [Trailforks](https://www.trailforks.com/). Find the trail on the Trailforks website or app and add a trail report, for example for a downed tree or a washout.
+
 ## Who we are
 
 > TODO: SVSC to add the steering committee: names, roles and a short bio for each person who wants to be listed.
