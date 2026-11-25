@@ -1,0 +1,12 @@
+# Response headers for Cloudflare Pages. Other hosts ignore this file.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+# Files under /_next/static/ have a fingerprint in their name, so they can be
+# cached for a year. Every build gives changed files a new name.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

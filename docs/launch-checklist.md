@@ -1,0 +1,75 @@
+# Launch checklist
+
+The site stays a draft (banner on every page, hidden from search engines) until every item here is
+done. `npm run check:launch` checks most of the content items for you and lists what is left.
+
+## Decisions only SVSC can make
+
+- [ ] Choose the domain name and decide who holds the registration.
+- [ ] Name at least two administrators each for GitHub, Cloudflare, the domain and the email
+      service.
+- [ ] Confirm the license for the site's text (`content/LICENSE.md` proposes CC BY 4.0).
+- [ ] Decide whether SVSC is a registered organization, an informal group, or under a fiscal
+      sponsor. Donation wording depends on this. Donations stay off until it is settled.
+- [ ] Choose the email service for the mailing list, and the postal address that goes in its
+      footer.
+
+## Content
+
+- [ ] **Parking.** Verify every location in `content/parking.yaml` (permission, rules, hours) and
+      record who checked it and when. Ask the Whatcom Disc Golf Club and the manager of the
+      Stimpson Family Nature Reserve before listing them.
+- [ ] **Gate 13.** Add one sentence that says what "Gate 13" is, in SVSC's own words. Check the
+      vote and the motion wording against the County's action summary and link the meeting item
+      directly.
+- [ ] **Take action.** Confirm each recipient in `content/take-action.yaml` and their role.
+- [ ] **About.** Add the mission (two or three sentences), the steering committee members who want
+      to be listed, and how SVSC works.
+- [ ] **Projects.** Write each project page and set its real status.
+- [ ] **Calendar.** Add the meeting schedule and the next work party.
+- [ ] **Bus.** Add the bus route, the nearest stops, and whether buses carry bikes.
+- [ ] **Resources.** Check each organization's link and one-sentence description, then set
+      `confirmed: true`.
+- [ ] **WMBC.** Confirm that WMBC agrees with how it is described in the FAQ and on the Resources
+      page.
+- [ ] **Social links.** Add the Instagram and Facebook addresses in `content/site.yaml`.
+- [ ] Remove every `TODO` note.
+
+## Spanish
+
+- [ ] A fluent Spanish speaker reviews every page marked `translation: pending` and changes it to
+      `translation: reviewed`.
+- [ ] The same person reviews the Spanish texts in the YAML files and in `src/i18n/messages.ts`.
+
+## Design
+
+- [ ] Replace the placeholder name plate in the header with the SVSC logo (SVG if possible).
+- [ ] Add a share image (the picture shown when a link is posted to Facebook or a group chat).
+- [ ] Route maps: draw a simple map for each route from its GPX file, with a written description.
+      Do not publish screenshots of Trailforks.
+
+## Accessibility
+
+- [ ] Automated accessibility tests pass (`npm run test:a11y`).
+- [ ] A person goes through the main pages using only a keyboard.
+- [ ] A person goes through the main pages with a screen reader (NVDA on Windows, VoiceOver on
+      Mac or iPhone), in English and in Spanish.
+- [ ] The pages are readable at 200% zoom and on a small phone.
+
+## Hosting
+
+- [ ] Connect the repository to Cloudflare Pages (see [hosting.md](hosting.md)).
+- [ ] Point the domain at Cloudflare Pages.
+- [ ] Set `url` in `content/site.yaml` to the real address.
+- [ ] Create the deploy hook for the nightly rebuild and save it as the `CLOUDFLARE_DEPLOY_HOOK`
+      secret.
+- [ ] Turn on branch protection for `main`: pull request required, one approval, checks must pass.
+- [ ] Fill in `.github/CODEOWNERS` with the real team names.
+- [ ] Turn on secret scanning with push protection, and Dependabot alerts.
+
+## Going live
+
+- [ ] `npm run check:launch` passes.
+- [ ] Set `draft: false` in `content/site.yaml`.
+- [ ] Add the site to Google Search Console and Bing Webmaster Tools and submit `sitemap.xml`.
+- [ ] Ask SVCA, County Parks and WMBC whether they will link to the parking page.

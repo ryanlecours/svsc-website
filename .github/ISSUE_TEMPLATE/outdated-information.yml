@@ -1,0 +1,26 @@
+name: Something is out of date or wrong
+description: A parking rule changed, a link broke, a date passed, or a fact is wrong.
+labels: [content]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: Paste the address of the page, or its title.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is out of date or wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say?
+      description: If you have a source (an official page, a sign you saw, a meeting record), link or describe it.
+  - type: markdown
+    attributes:
+      value: |
+        Please do not put anyone's private contact details in this form. Issues are public.

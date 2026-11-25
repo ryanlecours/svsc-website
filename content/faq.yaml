@@ -1,0 +1,31 @@
+# Frequently asked questions.
+# An item with `draft: true` is not shown on the site.
+
+items:
+  - id: wmbc
+    question:
+      en: Is SVSC just WMBC in disguise?
+      es: ¿SVSC es en realidad WMBC con otro nombre?
+    answer:
+      en: No. SVSC is a local group focused on recreation opportunities, access and safety in and around Sudden Valley. Some SVSC volunteers are also members of the Whatcom Mountain Bike Coalition (WMBC), but SVSC sets its own priorities and speaks for itself. When WMBC or another organization is involved in a specific project, we identify that role clearly.
+      es: No. SVSC es un grupo local dedicado a las oportunidades de recreación, el acceso y la seguridad en Sudden Valley y sus alrededores. Algunos voluntarios de SVSC también son miembros de la Whatcom Mountain Bike Coalition (WMBC), pero SVSC fija sus propias prioridades y habla por sí mismo. Cuando WMBC u otra organización participa en un proyecto específico, lo decimos con claridad.
+
+  - id: need-a-bike
+    question:
+      en: Do I need to ride a bike to take part?
+      es: ¿Necesito andar en bicicleta para participar?
+    answer:
+      en: No. Safer crossings, parking and trails matter to people who walk, run, push strollers and drive too. Everyone is welcome.
+      es: No. Los cruces más seguros, el estacionamiento y los senderos también importan a quienes caminan, corren, empujan carriolas y manejan. Todas las personas son bienvenidas.
+    # TODO(SVSC): confirm this answer before launch.
+    draft: true
+
+  - id: gate-13
+    question:
+      en: What is Gate 13?
+      es: ¿Qué es Gate 13?
+    answer:
+      en: Gate 13 is the Sudden Valley entrance where Western Lane meets Lake Louise Road, across from the gated road that leads up to Galbraith Mountain.
+      es: Gate 13 es la entrada de Sudden Valley donde Western Lane se une con Lake Louise Road, frente al camino con portón que sube a Galbraith Mountain.
+    # TODO(SVSC): confirm this description, then remove the draft line.
+    draft: true

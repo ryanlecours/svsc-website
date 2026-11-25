@@ -1,0 +1,44 @@
+{
+  "name": "svsc-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint",
+    "preview": "serve out -l 4321",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check:content": "tsx scripts/check-content.ts",
+    "check:routes": "tsx scripts/check-routes.ts",
+    "check:launch": "tsx scripts/check-content.ts --launch",
+    "test:a11y": "playwright test"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-markdown": "^10.1.0",
+    "rehype-slug": "^6.0.0",
+    "remark-gfm": "^4.0.1",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "serve": "^14.2.8",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

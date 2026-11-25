@@ -1,0 +1,86 @@
+# The editable email on the Take action page.
+#
+# Visitors send this from their own email. SVSC never sends it for them.
+# Set `confirmed: true` on a recipient once SVSC has checked the address and the role.
+
+updated: 2026-11-24
+
+intro:
+  en: This email goes to the people who decide what happens next. Edit it so it says what you think, then send it from your own email. SVSC does not send anything for you.
+  es: Este correo llega a las personas que deciden qué pasa después. Edítalo para que diga lo que piensas y envíalo desde tu propio correo. SVSC no envía nada por ti.
+
+subject:
+  en: "[ORD 2026-069] Feedback for Lookout Mountain and Galbraith parking"
+  es: "[ORD 2026-069] Comentarios sobre el estacionamiento de Lookout Mountain y Galbraith"
+
+recipients:
+  - email: council@co.whatcom.wa.us
+    name: Whatcom County Council
+    why:
+      en: Adopted the no-parking zone and asked for the options.
+      es: Aprobó la zona sin estacionamiento y pidió las opciones.
+    confirmed: false
+  - email: jardt@co.whatcom.wa.us
+    name: Whatcom County staff contact
+    why:
+      en: County contact for this issue.
+      es: Contacto del Condado para este tema.
+    confirmed: false
+  - email: admin@suddenvalley.com
+    name: SVCA administration
+    why:
+      en: The Sudden Valley Community Association manages the neighborhood streets where parking may shift.
+      es: La Asociación Comunitaria de Sudden Valley administra las calles del vecindario a donde podría trasladarse el estacionamiento.
+    confirmed: false
+  - email: bod@suddenvalley.com
+    name: SVCA Board of Directors
+    why:
+      en: The elected board of the Sudden Valley Community Association.
+      es: La junta directiva elegida de la Asociación Comunitaria de Sudden Valley.
+    confirmed: false
+  - email: info@wmbcmtb.org
+    name: Whatcom Mountain Bike Coalition (WMBC)
+    why:
+      en: Looks after trails on Galbraith Mountain.
+      es: Cuida los senderos de Galbraith Mountain.
+    confirmed: false
+  - email: svsafecycling@gmail.com
+    name: Sudden Valley Safe Cycling (SVSC)
+    why:
+      en: So we know how many neighbors wrote in.
+      es: Para que sepamos cuántos vecinos escribieron.
+    confirmed: true
+
+body:
+  en: |
+    Hello,
+
+    I am writing in support of improving pedestrian safety and parking for Lookout Mountain and Galbraith along Lake Louise Road in Sudden Valley.
+
+    The motion to work with neighboring land managers and advisory commissions to identify these improvements is critical. Safety can be greatly improved with the following:
+
+    1. Reduce the speed limit to 25 mph between the trailheads.
+    2. Improve signage to show that pedestrians are on the road.
+    3. Add safe crosswalks, like the one at the Galbraith parking lot on Samish Way.
+    4. Identify and plan for additional parking on the west side of the road.
+
+    The Lookout Mountain parking lot is frequently full. Overflow traffic spills onto Lake Louise Road and into Sudden Valley's neighborhood streets. The no-parking ordinance also removed parking along Lake Louise Road, which is the primary access to Galbraith Mountain. I am concerned that this parking was closed without an alternative being identified. That leaves each person to guess where to park, and it will increase the traffic driving through and trying to park within the community.
+
+    [Your name]
+    [Where you live, or how you use the trailhead]
+  es: |
+    Hola:
+
+    Escribo para apoyar que se mejoren la seguridad de los peatones y el estacionamiento para Lookout Mountain y Galbraith a lo largo de Lake Louise Road, en Sudden Valley.
+
+    La moción para trabajar con los administradores de los terrenos vecinos y con las comisiones asesoras para identificar estas mejoras es fundamental. La seguridad puede mejorar mucho con lo siguiente:
+
+    1. Bajar el límite de velocidad a 25 mph entre los accesos a los senderos.
+    2. Mejorar las señales para avisar que hay peatones en la carretera.
+    3. Agregar cruces peatonales seguros, como el del estacionamiento de Galbraith en Samish Way.
+    4. Identificar y planear más estacionamiento en el lado oeste de la carretera.
+
+    El estacionamiento de Lookout Mountain se llena con frecuencia. El tráfico que no cabe se desborda hacia Lake Louise Road y hacia las calles del vecindario de Sudden Valley. La ordenanza que prohíbe estacionar también quitó estacionamiento en Lake Louise Road, que es el acceso principal a Galbraith Mountain. Me preocupa que este estacionamiento se haya cerrado sin definir una alternativa. Eso deja a cada persona adivinando dónde estacionarse, y aumentará el tráfico que cruza la comunidad y busca dónde estacionarse dentro de ella.
+
+    [Tu nombre]
+    [Dónde vives o cómo usas el acceso a los senderos]

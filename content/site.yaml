@@ -1,0 +1,29 @@
+# Site-wide settings. A change here affects every page.
+
+name: Sudden Valley Safe Cycling
+shortName: SVSC
+
+# TODO(SVSC): replace with the real domain once it is chosen. No slash at the end.
+url: https://svsc.example
+
+contactEmail: svsafecycling@gmail.com
+
+description:
+  en: Sudden Valley Safe Cycling (SVSC) is a local volunteer group working on recreation, access and safety in and around Sudden Valley, Washington.
+  es: Sudden Valley Safe Cycling (SVSC) es un grupo local de voluntarios que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.
+
+# TODO(SVSC): add the Instagram and Facebook addresses, then remove the # marks.
+# social:
+#   instagram: https://www.instagram.com/...
+#   facebook: https://www.facebook.com/...
+
+# While this is true, every page shows a "draft" banner and asks search
+# engines not to list the site. Change it to false only when the launch
+# checklist in docs/launch-checklist.md is complete.
+draft: true
+
+# Switches for features that are built later or need a decision first.
+features:
+  emailSignup: false # needs an email service and a sending address on our domain
+  poll: false # Phase 2
+  donations: false # stays off until SVSC confirms who receives and manages funds

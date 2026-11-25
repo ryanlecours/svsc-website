@@ -1,0 +1,20 @@
+# One file per event. The file name starts with the date so the folder stays in order.
+#
+# kind is one of: work-party, svsc-meeting, public-meeting, deadline, community
+# Leave startTime and endTime out for an all-day event or a deadline.
+
+title:
+  en: County options for Lake Louise Road are due
+  es: Vence el plazo del Condado para presentar opciones sobre Lake Louise Road
+kind: deadline
+date: 2027-04-01
+
+purpose:
+  en: The County Council asked the County Executive, the Parks and Recreation Commission, and the Bicycle and Pedestrian Advisory Committee to explore options for trail access, parking and safety on Lake Louise Road by this date.
+  es: El Concejo del Condado pidió al Ejecutivo del Condado, a la Comisión de Parques y Recreación y al Comité Asesor de Ciclistas y Peatones que estudien opciones de acceso a los senderos, estacionamiento y seguridad en Lake Louise Road antes de esta fecha.
+
+howToTakePart:
+  en: Write to the County before then. The Take action page has an email you can edit and send.
+  es: Escribe al Condado antes de esa fecha. En la página Actúa hay un correo que puedes editar y enviar.
+
+agendaUrl: https://whatcom.legistar.com/Calendar.aspx

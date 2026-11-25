@@ -1,0 +1,165 @@
+# Resources and contacts.
+#
+# `finder` is the "What are you trying to do?" list at the top of the page.
+# `groups` is the list of organizations underneath.
+#
+# Every organization starts with `confirmed: false`. Change it to true once
+# someone has checked the link and the one-sentence description.
+
+finder:
+  - id: road-safety
+    question:
+      en: Ask about Lake Louise Road safety or crossings
+      es: Preguntar sobre la seguridad o los cruces en Lake Louise Road
+    answer:
+      en: Lake Louise Road is a County road. Whatcom County Public Works looks after its signs, speed limits and crossings, and the County Council makes the decisions.
+      es: Lake Louise Road es una carretera del Condado. El Departamento de Obras Públicas del Condado de Whatcom se encarga de sus señales, límites de velocidad y cruces, y el Concejo del Condado toma las decisiones.
+    links:
+      - label:
+          en: Write to the County with our editable email
+          es: Escribe al Condado con nuestro correo editable
+        href: /gate-13/take-action
+      - label:
+          en: Whatcom County website
+          es: Sitio web del Condado de Whatcom (en inglés)
+        href: https://www.whatcomcounty.us/
+
+  - id: parking-and-access
+    question:
+      en: Find parking, bus or trail access information
+      es: Encontrar información sobre estacionamiento, autobús o acceso a los senderos
+    answer:
+      en: Start with our parking guide. It lists each place, the route from there, and when it was last checked.
+      es: Empieza con nuestra guía de estacionamiento. Indica cada lugar, la ruta desde allí y cuándo se revisó por última vez.
+    links:
+      - label:
+          en: Where can I park?
+          es: ¿Dónde puedo estacionarme?
+        href: /plan-a-visit/where-to-park
+      - label:
+          en: Plan a visit
+          es: Planea tu visita
+        href: /plan-a-visit
+
+  - id: svca
+    question:
+      en: Contact SVCA about its property, rules or meetings
+      es: Contactar a SVCA sobre sus terrenos, reglas o reuniones
+    answer:
+      en: The Sudden Valley Community Association (SVCA) owns the neighborhood's streets and common areas and sets the rules for them, including street parking.
+      es: La Asociación Comunitaria de Sudden Valley (SVCA) es dueña de las calles y áreas comunes del vecindario y fija sus reglas, incluido el estacionamiento en la calle.
+    links:
+      - label:
+          en: SVCA website
+          es: Sitio web de SVCA (en inglés)
+        href: https://www.suddenvalley.com/
+
+  - id: project-idea
+    question:
+      en: Share an idea for a recreation project
+      es: Compartir una idea para un proyecto de recreación
+    answer:
+      en: We would like to hear it. Tell us what you have in mind and where.
+      es: Nos encantaría escucharla. Cuéntanos qué tienes en mente y dónde.
+    links:
+      - label:
+          en: Email SVSC
+          es: Escribe a SVSC
+        href: mailto:svsafecycling@gmail.com?subject=An%20idea%20for%20SVSC
+      - label:
+          en: See current projects
+          es: Ver los proyectos actuales
+        href: /projects
+
+  - id: join-in
+    question:
+      en: Join a work party or get email updates
+      es: Unirme a una jornada de trabajo o recibir novedades por correo
+    answer:
+      en: Everything you need is on the Get involved page.
+      es: Todo lo que necesitas está en la página Participa.
+    links:
+      - label:
+          en: Get involved
+          es: Participa
+        href: /get-involved
+
+  - id: not-sure
+    question:
+      en: I am not sure who to ask
+      es: No sé a quién preguntar
+    answer:
+      en: Write to us and we will help you find the right person. We cannot answer for the County or SVCA, but we usually know which door to knock on.
+      es: Escríbenos y te ayudamos a encontrar a la persona indicada. No podemos responder por el Condado ni por SVCA, pero casi siempre sabemos a qué puerta tocar.
+    links:
+      - label:
+          en: Email SVSC
+          es: Escribe a SVSC
+        href: mailto:svsafecycling@gmail.com
+
+groups:
+  - id: county
+    title:
+      en: County parks, roads and decisions
+      es: Parques, carreteras y decisiones del Condado
+    items:
+      - name: Whatcom County
+        handles:
+          en: County roads, County parks such as Lookout Mountain Forest Preserve, and the County Council that votes on ordinances.
+          es: Las carreteras del Condado, los parques del Condado como Lookout Mountain Forest Preserve y el Concejo del Condado, que vota las ordenanzas.
+        url: https://www.whatcomcounty.us/
+        confirmed: false
+      - name: Whatcom County legislative calendar
+        handles:
+          en: Agendas, meeting dates and records for the County Council and its committees.
+          es: Agendas, fechas de reuniones y registros del Concejo del Condado y sus comités.
+        url: https://whatcom.legistar.com/Calendar.aspx
+        confirmed: false
+
+  - id: sudden-valley
+    title:
+      en: Sudden Valley
+      es: Sudden Valley
+    items:
+      - name: Sudden Valley Community Association (SVCA)
+        handles:
+          en: The neighborhood's streets, amenities, rules, board meetings and member feedback.
+          es: Las calles, instalaciones, reglas, reuniones de la junta y comentarios de los miembros del vecindario.
+        url: https://www.suddenvalley.com/
+        confirmed: false
+
+  - id: getting-around
+    title:
+      en: Buses and getting around
+      es: Autobuses y transporte
+    items:
+      - name: Whatcom Transportation Authority (WTA)
+        handles:
+          en: Bus routes, stops and schedules in Whatcom County.
+          es: Rutas, paradas y horarios de autobús en el Condado de Whatcom.
+        url: https://www.ridewta.com/
+        confirmed: false
+
+  - id: city
+    title:
+      en: City recreation and trails
+      es: Recreación y senderos de la ciudad
+    items:
+      - name: City of Bellingham
+        handles:
+          en: City parks, trails and recreation projects in Bellingham.
+          es: Parques, senderos y proyectos de recreación de la ciudad de Bellingham.
+        url: https://cob.org/
+        confirmed: false
+
+  - id: trail-stewardship
+    title:
+      en: Trail stewardship
+      es: Cuidado de los senderos
+    items:
+      - name: Whatcom Mountain Bike Coalition (WMBC)
+        handles:
+          en: Builds and maintains mountain bike trails in Whatcom County, including on Galbraith Mountain. Listed here as a resource. SVSC is a separate group.
+          es: Construye y mantiene senderos para bicicleta de montaña en el Condado de Whatcom, incluido Galbraith Mountain. Aparece aquí como recurso. SVSC es un grupo aparte.
+        url: https://www.wmbcmtb.org/
+        confirmed: false

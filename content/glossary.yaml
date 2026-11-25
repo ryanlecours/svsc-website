@@ -1,0 +1,37 @@
+# Short, plain definitions of local names and abbreviations.
+# An item with `draft: true` is not shown on the site.
+
+terms:
+  - term: SVSC
+    definition:
+      en: Sudden Valley Safe Cycling, the local volunteer group that runs this site.
+      es: Sudden Valley Safe Cycling, el grupo local de voluntarios que mantiene este sitio.
+
+  - term: SVCA
+    definition:
+      en: Sudden Valley Community Association, which owns the neighborhood's streets and common areas and sets their rules.
+      es: Asociación Comunitaria de Sudden Valley, dueña de las calles y áreas comunes del vecindario, y la que fija sus reglas.
+
+  - term: WMBC
+    definition:
+      en: Whatcom Mountain Bike Coalition, a separate organization that builds and maintains mountain bike trails in Whatcom County.
+      es: Whatcom Mountain Bike Coalition, una organización aparte que construye y mantiene senderos para bicicleta de montaña en el Condado de Whatcom.
+
+  - term: WTA
+    definition:
+      en: Whatcom Transportation Authority, the public bus service in Whatcom County.
+      es: Whatcom Transportation Authority, el servicio público de autobuses del Condado de Whatcom.
+
+  - term: BPAC
+    definition:
+      en: Bicycle and Pedestrian Advisory Committee, a volunteer committee that advises Whatcom County.
+      es: Comité Asesor de Ciclistas y Peatones, un comité de voluntarios que asesora al Condado de Whatcom.
+    # TODO(SVSC): confirm this description, then remove the draft line.
+    draft: true
+
+  - term: Gate 13
+    definition:
+      en: The Sudden Valley entrance where Western Lane meets Lake Louise Road, across from the gated road that leads up to Galbraith Mountain.
+      es: La entrada de Sudden Valley donde Western Lane se une con Lake Louise Road, frente al camino con portón que sube a Galbraith Mountain.
+    # TODO(SVSC): confirm this description, then remove the draft line.
+    draft: true

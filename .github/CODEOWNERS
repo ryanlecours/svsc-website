@@ -1,0 +1,15 @@
+# Who is asked to review a change, based on which files it touches.
+#
+# TODO(SVSC): once the SVSC GitHub organization and its teams exist, replace
+# the example team names below and remove the # at the start of each line.
+#
+# Words on the site: reviewed by content reviewers.
+# /content/            @sudden-valley-safe-cycling/content-reviewers
+#
+# Code, settings and automation: reviewed by maintainers.
+# /src/                @sudden-valley-safe-cycling/maintainers
+# /scripts/            @sudden-valley-safe-cycling/maintainers
+# /.github/            @sudden-valley-safe-cycling/maintainers
+# /public/_headers     @sudden-valley-safe-cycling/maintainers
+# /next.config.ts      @sudden-valley-safe-cycling/maintainers
+# /package.json        @sudden-valley-safe-cycling/maintainers

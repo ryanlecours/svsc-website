@@ -1,0 +1,44 @@
+# The words on the homepage. Each text has an English (en) and a Spanish (es) line.
+
+kicker:
+  en: A local volunteer group in Sudden Valley, Washington
+  es: Un grupo local de voluntarios en Sudden Valley, Washington
+
+headline:
+  en: More ways to enjoy Sudden Valley. Safer ways to get there.
+  es: Más formas de disfrutar Sudden Valley. Formas más seguras de llegar.
+
+welcome:
+  en: Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on recreation, access and safety in and around Sudden Valley. We work on projects like trails and safer crossings, hold work parties, and share reliable information about parking and getting to the trails.
+  es: Sudden Valley Safe Cycling (SVSC) es un grupo local de voluntarios dedicado a la recreación, el acceso y la seguridad en Sudden Valley y sus alrededores. Trabajamos en proyectos como senderos y cruces más seguros, organizamos jornadas de trabajo voluntario y compartimos información confiable sobre dónde estacionarse y cómo llegar a los senderos.
+
+# The three signs on the signpost. Keep each question short.
+quickAnswers:
+  - question:
+      en: Where can I park?
+      es: ¿Dónde puedo estacionarme?
+    href: /plan-a-visit/where-to-park
+  - question:
+      en: How can I get there by bus?
+      es: ¿Cómo llego en autobús?
+    href: /plan-a-visit#by-bus
+  - question:
+      en: How do I reach the trails?
+      es: ¿Cómo llego a los senderos?
+    href: /plan-a-visit#trail-access
+
+gate13:
+  title:
+    en: "Lake Louise Road: parking and safety at Gate 13"
+    es: "Lake Louise Road: estacionamiento y seguridad en Gate 13"
+  text:
+    en: Whatcom County has set a no-parking zone on Lake Louise Road near Western Lane, where many people parked to reach Galbraith Mountain. The County is also looking at options for access, parking and safety, due by April 1, 2027.
+    es: El Condado de Whatcom estableció una zona donde se prohíbe estacionar en Lake Louise Road, cerca de Western Lane, donde mucha gente se estacionaba para llegar a Galbraith Mountain. El Condado también estudia opciones de acceso, estacionamiento y seguridad, que deben presentarse antes del 1 de abril de 2027.
+
+involve:
+  title:
+    en: This valley runs on neighbors
+    es: Este valle funciona gracias a sus vecinos
+  text:
+    en: Come to a work party, tell the County what you think, or just keep up with what is happening. Every bit helps.
+    es: Ven a una jornada de trabajo, dile al Condado lo que piensas o simplemente mantente al tanto de lo que pasa. Todo ayuda.

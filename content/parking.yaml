@@ -1,0 +1,148 @@
+# Where can I park?
+#
+# One entry per parking location. Each location lists its routes to Galbraith.
+#
+# IMPORTANT: a location shows "Not yet verified" on the site until its
+# `verification` block says `status: verified` with a `date` and `by`.
+# Re-check every location about every three months.
+
+updated: 2026-11-24
+
+figuresSource:
+  en: Distances, climbing and ride times are Trailforks estimates for mountain bikes, taken from routes mapped on November 16, 2026.
+  es: Las distancias, el desnivel y los tiempos son cálculos de Trailforks para bicicleta de montaña, tomados de rutas trazadas el 16 de noviembre de 2026.
+
+locations:
+  - id: lookout-mountain
+    name:
+      en: Lookout Mountain Forest Preserve
+      es: Lookout Mountain Forest Preserve
+    managedBy:
+      en: Whatcom County Parks
+      es: Parques del Condado de Whatcom
+    note:
+      en: The County trailhead lot on Lake Louise Road. It is often full. Three routes lead from here to Galbraith.
+      es: El estacionamiento del Condado en Lake Louise Road. Se llena con frecuencia. Desde aquí salen tres rutas hacia Galbraith.
+    verification:
+      status: to-confirm
+      toConfirm:
+        en: Lot hours, and the busiest times of the week.
+        es: El horario del estacionamiento y las horas con más gente.
+    routes:
+      - id: rufus-creek
+        name:
+          en: Via Rufus Creek
+          es: Por Rufus Creek
+        distanceMiles: 1.73
+        climbFeet: 394
+        descentFeet: 175
+        rideMinutes: 21
+        surface: { trail: 85, dirtRoad: 15, paved: 0 }
+        trailforksUrl: https://www.trailforks.com/routeplan/view/814080/
+        note:
+          en: Almost all on trail. This is the route that keeps you off the road.
+          es: Casi todo por sendero. Es la ruta que te mantiene fuera de la carretera.
+      - id: gates-9-and-13
+        name:
+          en: Via Gates 9 and 13
+          es: Por Gate 9 y Gate 13
+        distanceMiles: 1.52
+        climbFeet: 249
+        descentFeet: 14
+        rideMinutes: 13
+        surface: { trail: 3, dirtRoad: 35, paved: 62 }
+        trailforksUrl: https://www.trailforks.com/routeplan/view/814085/
+        note:
+          en: Mostly neighborhood streets inside Sudden Valley, then the gated road.
+          es: Sobre todo por calles del vecindario de Sudden Valley y luego por el camino con portón.
+      - id: lake-louise-road
+        name:
+          en: Via Lake Louise Road
+          es: Por Lake Louise Road
+        distanceMiles: 1.22
+        climbFeet: 233
+        descentFeet: 0
+        rideMinutes: 11
+        surface: { trail: 3, dirtRoad: 42, paved: 55 }
+        trailforksUrl: https://www.trailforks.com/routeplan/view/814083/
+        note:
+          en: The shortest route, but more than half of it is along Lake Louise Road with traffic.
+          es: La ruta más corta, pero más de la mitad va por Lake Louise Road, con tráfico.
+
+  - id: mossy-roc
+    name:
+      en: Mossy Roc (disc golf course)
+      es: Mossy Roc (campo de disc golf)
+    managedBy:
+      en: Whatcom Disc Golf Club
+      es: Whatcom Disc Golf Club
+    note:
+      en: You need a Whatcom Disc Golf Club membership to park here.
+      es: Para estacionarte aquí necesitas una membresía del Whatcom Disc Golf Club.
+    links:
+      - label:
+          en: Join the Whatcom Disc Golf Club
+          es: Hazte miembro del Whatcom Disc Golf Club
+        url: https://www.whatcomdiscgolfclub.com/join
+    verification:
+      status: to-confirm
+      toConfirm:
+        en: That the club is happy to be listed as parking for trail users.
+        es: Que el club esté de acuerdo en aparecer como estacionamiento para quienes usan los senderos.
+    routes:
+      - id: mossy-roc-to-galbraith
+        name:
+          en: Mossy Roc to Galbraith
+          es: De Mossy Roc a Galbraith
+        distanceMiles: 0.9
+        climbFeet: 207
+        descentFeet: 24
+        rideMinutes: 9
+        surface: { trail: 4, dirtRoad: 60, paved: 36 }
+        trailforksUrl: https://www.trailforks.com/routeplan/view/814087/
+
+  - id: stimpson
+    name:
+      en: Stimpson Family Nature Reserve
+      es: Stimpson Family Nature Reserve
+    note:
+      en: A lot on Lake Louise Road. We are confirming whether you may park here to ride somewhere else.
+      es: Un estacionamiento en Lake Louise Road. Estamos confirmando si se permite estacionarse aquí para ir a pedalear a otro lugar.
+    verification:
+      status: to-confirm
+      toConfirm:
+        en: Whether the reserve allows parking for people heading to Galbraith, and who manages the lot.
+        es: Si la reserva permite estacionarse a quienes van a Galbraith, y quién administra el estacionamiento.
+    routes:
+      - id: stimpson-to-galbraith
+        name:
+          en: Stimpson to Galbraith
+          es: De Stimpson a Galbraith
+        distanceMiles: 1.4
+        climbFeet: 207
+        descentFeet: 45
+        rideMinutes: 12
+        surface: { trail: 3, dirtRoad: 36, paved: 61 }
+        trailforksUrl: https://www.trailforks.com/routeplan/view/814088/
+
+  - id: sudden-valley-streets
+    name:
+      en: Sudden Valley streets
+      es: Calles de Sudden Valley
+    managedBy:
+      en: Sudden Valley Community Association (SVCA)
+      es: Asociación Comunitaria de Sudden Valley (SVCA)
+    note:
+      en: Street parking in the neighborhood is limited. Follow the SVCA "Use of the Roads" rules, or you may be fined or towed.
+      es: El estacionamiento en las calles del vecindario es limitado. Sigue las reglas de "Use of the Roads" de SVCA, o podrías recibir una multa o perder tu auto por remolque.
+    links:
+      - label:
+          en: SVCA rules and regulations
+          es: Reglas y reglamentos de SVCA (en inglés)
+        url: https://www.suddenvalley.com/
+    verification:
+      status: to-confirm
+      toConfirm:
+        en: Which rules apply to visitors, and a link to the current rules page.
+        es: Qué reglas aplican a los visitantes y un enlace a la página de reglas vigente.
+    routes: []

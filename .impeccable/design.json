@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-25T00:17:48.380Z",
+  "title": "Design System: Sudden Valley Safe Cycling",
+  "extensions": {
+    "colorMeta": {
+      "forest-950": {
+        "role": "primary",
+        "displayName": "Board Edge Green",
+        "canonical": "#14291c",
+        "tonalRamp": [
+          "#14291c",
+          "#1b3a27",
+          "#254c32",
+          "#2f5d3a",
+          "#3d7349",
+          "#c9dcc6",
+          "#e2ecdd"
+        ]
+      },
+      "forest-900": {
+        "role": "primary",
+        "displayName": "Deep Forest",
+        "canonical": "#1b3a27",
+        "tonalRamp": [
+          "#14291c",
+          "#1b3a27",
+          "#254c32",
+          "#2f5d3a",
+          "#3d7349",
+          "#c9dcc6",
+          "#e2ecdd"
+        ]
+      },
+      "forest-800": {
+        "role": "primary",
+        "displayName": "Link Forest",
+        "canonical": "#254c32",
+        "tonalRamp": [
+          "#14291c",
+          "#1b3a27",
+          "#254c32",
+          "#2f5d3a",
+          "#3d7349",
+          "#c9dcc6",
+          "#e2ecdd"
+        ]
+      },
+      "forest-700": {
+        "role": "primary",
+        "displayName": "Forest Sign Green",
+        "canonical": "#2f5d3a",
+        "tonalRamp": [
+          "#14291c",
+          "#1b3a27",
+          "#254c32",
+          "#2f5d3a",
+          "#3d7349",
+          "#c9dcc6",
+          "#e2ecdd"
+        ]
+      },
+      "forest-100": {
+        "role": "primary",
+        "displayName": "Pale Forest Wash",
+        "canonical": "#e2ecdd",
+        "tonalRamp": [
+          "#14291c",
+          "#1b3a27",
+          "#254c32",
+          "#2f5d3a",
+          "#3d7349",
+          "#c9dcc6",
+          "#e2ecdd"
+        ]
+      },
+      "cedar-900": {
+        "role": "secondary",
+        "displayName": "Cedar Shadow",
+        "canonical": "#4f2f1c",
+        "tonalRamp": [
+          "#4f2f1c",
+          "#6b4129",
+          "#8a5a3c",
+          "#b0805c",
+          "#e4cfbb"
+        ]
+      },
+      "cedar-800": {
+        "role": "secondary",
+        "displayName": "Cedar Plank",
+        "canonical": "#6b4129",
+        "tonalRamp": [
+          "#4f2f1c",
+          "#6b4129",
+          "#8a5a3c",
+          "#b0805c",
+          "#e4cfbb"
+        ]
+      },
+      "cedar-700": {
+        "role": "secondary",
+        "displayName": "Cedar Post",
+        "canonical": "#8a5a3c",
+        "tonalRamp": [
+          "#4f2f1c",
+          "#6b4129",
+          "#8a5a3c",
+          "#b0805c",
+          "#e4cfbb"
+        ]
+      },
+      "cedar-200": {
+        "role": "secondary",
+        "displayName": "Corkboard Tan",
+        "canonical": "#e4cfbb",
+        "tonalRamp": [
+          "#4f2f1c",
+          "#6b4129",
+          "#8a5a3c",
+          "#b0805c",
+          "#e4cfbb"
+        ]
+      },
+      "cream-50": {
+        "role": "neutral",
+        "displayName": "Paper Cream",
+        "canonical": "#fcfaf4",
+        "tonalRamp": [
+          "#dccfb4",
+          "#ece3d0",
+          "#f6f1e7",
+          "#fcfaf4"
+        ]
+      },
+      "cream-100": {
+        "role": "neutral",
+        "displayName": "Page Cream",
+        "canonical": "#f6f1e7",
+        "tonalRamp": [
+          "#dccfb4",
+          "#ece3d0",
+          "#f6f1e7",
+          "#fcfaf4"
+        ]
+      },
+      "cream-300": {
+        "role": "neutral",
+        "displayName": "Trail Line Cream",
+        "canonical": "#dccfb4",
+        "tonalRamp": [
+          "#dccfb4",
+          "#ece3d0",
+          "#f6f1e7",
+          "#fcfaf4"
+        ]
+      },
+      "ink-900": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1f2a24",
+        "tonalRamp": [
+          "#1f2a24",
+          "#3a4a41",
+          "#5b6a61"
+        ]
+      },
+      "ink-700": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#3a4a41",
+        "tonalRamp": [
+          "#1f2a24",
+          "#3a4a41",
+          "#5b6a61"
+        ]
+      },
+      "ink-500": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "#5b6a61",
+        "tonalRamp": [
+          "#1f2a24",
+          "#3a4a41",
+          "#5b6a61"
+        ]
+      },
+      "sign-yellow": {
+        "role": "tertiary",
+        "displayName": "Road-Sign Yellow",
+        "canonical": "#f2c230",
+        "tonalRamp": [
+          "#110a00",
+          "#312400",
+          "#564200",
+          "#7b5f00",
+          "#a58101",
+          "#cda105",
+          "#f4c433",
+          "#ffedc1"
+        ]
+      },
+      "here": {
+        "role": "tertiary",
+        "displayName": "You Are Here Red",
+        "canonical": "#b23a1f",
+        "tonalRamp": [
+          "#200000",
+          "#4c0800",
+          "#7f1900",
+          "#ab3418",
+          "#d55a3f",
+          "#fc7d60",
+          "#ffb6a4",
+          "#ffe9e4"
+        ]
+      }
+    },
+    "rampNotes": "Forest, cedar, cream and ink ramps are the scale steps defined in src/app/globals.css, dark to light. The yellow and red ramps are synthesized in OKLCH at the token's own hue, with chroma reduced where needed to stay in sRGB.",
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page title on every reading page. The home sign headline is the same voice slightly larger."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Headings on pinned notices; row titles sit in the same band."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The one or two sentences under a page or section title, in Soft Ink, max 44rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text, 18px, prose capped at 68ch."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Dates, last-updated lines, captions. The smallest reading size."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Lettering on buttons."
+      },
+      "plank": {
+        "displayName": "Plank",
+        "purpose": "Lettering on arrow planks."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Header navigation links."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "The uppercase name plate at the top of a sign."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Uppercase lettering on tags."
+      }
+    },
+    "shadows": [
+      {
+        "name": "board-edge-green",
+        "value": "0 4px 0 #14291c",
+        "purpose": "The cut edge under green and cream buttons and the signboard. 6px on hover, 1px on active."
+      },
+      {
+        "name": "board-edge-cedar",
+        "value": "0 4px 0 #4f2f1c",
+        "purpose": "The cut edge under the notice board; planks use it as a drop-shadow so it follows the arrow."
+      },
+      {
+        "name": "board-edge-ink",
+        "value": "0 4px 0 #1f2a24",
+        "purpose": "Posted placards. The calendar leaf uses 0 3px 0."
+      },
+      {
+        "name": "hung-sign",
+        "value": "0 4px 0 #14291c, 0 26px 44px -26px rgb(20 41 28 / 0.6)",
+        "purpose": "The signboard: board edge plus a soft ground shadow."
+      },
+      {
+        "name": "pinned-paper",
+        "value": "0 1px 0 rgb(31 42 36 / 0.1), 0 14px 20px -14px rgb(31 42 36 / 0.55)",
+        "purpose": "Notices pinned to the board."
+      },
+      {
+        "name": "board-recess",
+        "value": "inset 0 3px 10px rgb(79 47 28 / 0.25), 0 4px 0 #4f2f1c",
+        "purpose": "The notice board: papers sit below the frame."
+      },
+      {
+        "name": "plank-cast",
+        "value": "drop-shadow(0 4px 0 #4f2f1c) drop-shadow(0 12px 10px rgb(79 47 28 / 0.25))",
+        "purpose": "Filter on a plank link: cedar edge plus a soft cast shadow."
+      },
+      {
+        "name": "plate-inset",
+        "value": "inset 0 0 0 0.2rem #2f5d3a, inset 0 0 0 0.3rem rgb(252 250 244 / 0.55), 0 3px 0 #14291c",
+        "purpose": "The stand-in SVSC plate in the header: an inset routed line and a board edge."
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #1f2a24; outline-offset: 3px; box-shadow: 0 0 0 3px #fcfaf4; border-radius: 0.25rem",
+        "purpose": "Every interactive element on cream and brown."
+      },
+      {
+        "name": "focus-ring-on-green",
+        "value": "outline: 3px solid #fcfaf4; outline-offset: 3px; box-shadow: 0 0 0 3px #14291c",
+        "purpose": "Inside a signboard or any green band."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-settle",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing curve, for the plank animation and hover transitions."
+      },
+      {
+        "name": "plank-settle",
+        "value": "0.9s ease-settle, staggered 0.08s per plank",
+        "purpose": "The one authored animation: planks swing from 5deg under rest, overshoot 1.2deg and settle. Only under prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "press",
+        "value": "0.16s",
+        "purpose": "Button rise, press and color change."
+      },
+      {
+        "name": "slide",
+        "value": "0.2s to 0.25s",
+        "purpose": "Arrow slide on text links (0.2s), plank slide (0.22s), finder arrow turn (0.25s)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition durations 0.01ms, smooth scrolling off",
+        "purpose": "Applied globally under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ],
+    "layout": {
+      "container": "min(100% - 2rem, 74rem)",
+      "proseMeasure": "68ch",
+      "leadMeasure": "44rem",
+      "tapTargets": {
+        "navLink": "2.75rem",
+        "button": "3.1rem",
+        "plank": "3.6rem",
+        "finderRow": "3.6rem"
+      }
+    },
+    "knownGaps": [
+      "The \"SVSC\" plate in the header is a stand-in until the real logo file arrives.",
+      "No photos or maps exist yet. Nothing in the system depends on them.",
+      "No share (Open Graph) image exists yet."
+    ]
+  },
+  "components": [
+    {
+      "name": "Cream Button (primary on green)",
+      "kind": "button",
+      "refersTo": "button-cream",
+      "description": "The main action on a signboard or green band.",
+      "html": "<div class=\"ds-green-ground\"><a href=\"#\" class=\"ds-btn-cream\">Get involved</a> <a href=\"#\" class=\"ds-btn-line\">See our projects</a></div>",
+      "css": ".ds-green-ground { background: var(--color-forest-700, #2f5d3a); color: var(--color-cream-50, #fcfaf4); padding: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; } .ds-btn-cream { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3.1rem; padding: 0.75rem 1.35rem 0.65rem; border: 2px solid transparent; border-radius: 0.5rem; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 750; font-size: 1.08rem; line-height: 1.1; text-decoration: none; cursor: pointer; transition: transform 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), background-color 0.16s linear; } .ds-btn-cream { background: var(--color-cream-50, #fcfaf4); color: var(--color-forest-900, #1b3a27); box-shadow: 0 4px 0 var(--color-forest-950, #14291c); } .ds-btn-cream:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--color-forest-950, #14291c); } .ds-btn-cream:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--color-forest-950, #14291c); } .ds-btn-line { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3.1rem; padding: 0.75rem 1.35rem 0.65rem; border: 2px solid transparent; border-radius: 0.5rem; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 750; font-size: 1.08rem; line-height: 1.1; text-decoration: none; cursor: pointer; transition: transform 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), background-color 0.16s linear; } .ds-btn-line { border-color: currentColor; color: inherit; } .ds-btn-line:hover { background: rgb(252 250 244 / 0.14); } .ds-btn-cream:focus-visible { outline: 3px solid var(--color-cream-50, #fcfaf4); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-forest-950, #14291c); border-radius: 0.25rem; } .ds-btn-line:focus-visible { outline: 3px solid var(--color-cream-50, #fcfaf4); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-forest-950, #14291c); border-radius: 0.25rem; }"
+    },
+    {
+      "name": "Green Button (primary on cream)",
+      "kind": "button",
+      "refersTo": "button-green",
+      "description": "The main action on the page or on paper, and the header's Get involved button.",
+      "html": "<a href=\"#\" class=\"ds-btn-green\">Get involved</a>",
+      "css": ".ds-btn-green { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3.1rem; padding: 0.75rem 1.35rem 0.65rem; border: 2px solid transparent; border-radius: 0.5rem; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 750; font-size: 1.08rem; line-height: 1.1; text-decoration: none; cursor: pointer; transition: transform 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), background-color 0.16s linear; } .ds-btn-green { background: var(--color-forest-700, #2f5d3a); color: var(--color-cream-50, #fcfaf4); box-shadow: 0 4px 0 var(--color-forest-950, #14291c); } .ds-btn-green:hover { background: var(--color-forest-800, #254c32); transform: translateY(-2px); box-shadow: 0 6px 0 var(--color-forest-950, #14291c); } .ds-btn-green:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--color-forest-950, #14291c); } .ds-btn-green:focus-visible { outline: 3px solid var(--color-ink-900, #1f2a24); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-cream-50, #fcfaf4); border-radius: 0.25rem; }"
+    },
+    {
+      "name": "Line Dark Button (secondary on cream)",
+      "kind": "button",
+      "refersTo": "button-line-dark",
+      "description": "Secondary actions on cream, and the menu button on narrow screens.",
+      "html": "<button type=\"button\" class=\"ds-btn-line-dark\">Copy the message</button>",
+      "css": ".ds-btn-line-dark { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3.1rem; padding: 0.75rem 1.35rem 0.65rem; border: 2px solid transparent; border-radius: 0.5rem; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 750; font-size: 1.08rem; line-height: 1.1; text-decoration: none; cursor: pointer; transition: transform 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.16s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)), background-color 0.16s linear; } .ds-btn-line-dark { background: transparent; border-color: var(--color-forest-700, #2f5d3a); color: var(--color-forest-900, #1b3a27); } .ds-btn-line-dark:hover { background: var(--color-forest-100, #e2ecdd); } .ds-btn-line-dark:focus-visible { outline: 3px solid var(--color-ink-900, #1f2a24); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-cream-50, #fcfaf4); border-radius: 0.25rem; }"
+    },
+    {
+      "name": "Signboard with name plate",
+      "kind": "custom",
+      "refersTo": "signboard",
+      "description": "SVSC's own voice: a routed green sign with an inset cream line, four bolts and a name plate.",
+      "html": "<div class=\"ds-signboard\"><p class=\"ds-nameplate\">Sudden Valley Safe Cycling</p><h2 class=\"ds-signboard-title\">Neighbors looking after the road. <span>Come ride with us.</span></h2></div>",
+      "css": ".ds-signboard { position: relative; isolation: isolate; background-color: var(--color-forest-700, #2f5d3a); background-image: repeating-linear-gradient(178deg, rgb(255 255 255 / 0.035) 0 1px, transparent 1px 7px); color: var(--color-cream-50, #fcfaf4); border-radius: 1.1rem; padding: clamp(2rem, 1.2rem + 3.4vw, 3.75rem); box-shadow: 0 4px 0 var(--color-forest-950, #14291c), 0 26px 44px -26px rgb(20 41 28 / 0.6); } .ds-signboard::before { content: \"\"; position: absolute; inset: 0.65rem; border: 2px solid rgb(252 250 244 / 0.5); border-radius: 0.6rem; pointer-events: none; z-index: -1; } .ds-signboard::after { content: \"\"; position: absolute; inset: 1.2rem; pointer-events: none; z-index: -1; --bolt: radial-gradient(circle, rgb(252 250 244 / 0.55) 0 1.5px, var(--color-forest-950, #14291c) 2px 4.5px, transparent 5px); background: var(--bolt) top left / 12px 12px no-repeat, var(--bolt) top right / 12px 12px no-repeat, var(--bolt) bottom left / 12px 12px no-repeat, var(--bolt) bottom right / 12px 12px no-repeat; } .ds-nameplate { display: inline-block; margin: 0; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 700; font-size: 0.86rem; letter-spacing: 0.09em; text-transform: uppercase; line-height: 1.3; padding: 0.35rem 0.75rem 0.25rem; border: 2px solid currentColor; border-radius: 0.35rem; } .ds-signboard-title { margin: 1.5rem 0 0; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 800; font-size: clamp(2.15rem, 1.25rem + 3.2vw, 3.3rem); line-height: 1.03; letter-spacing: -0.022em; text-wrap: balance; } .ds-signboard-title span { display: block; color: var(--color-sign-yellow, #f2c230); }"
+    },
+    {
+      "name": "Signpost with planks",
+      "kind": "nav",
+      "refersTo": "plank",
+      "description": "Brown arrow planks on a cedar post. Every plank is a link. The planks settle once when the page opens.",
+      "html": "<ul class=\"ds-signpost\"><li><a href=\"#\" class=\"ds-plank-link\"><span class=\"ds-plank\">Where can I park?</span></a></li><li><a href=\"#\" class=\"ds-plank-link\"><span class=\"ds-plank\">Can I take the bus?</span></a></li><li><a href=\"#\" class=\"ds-plank-link\"><span class=\"ds-plank\">How do I reach the trails?</span></a></li></ul>",
+      "css": ".ds-signpost { position: relative; display: grid; gap: 1rem; margin: 0; padding: 1.4rem 0 3.2rem; list-style: none; } .ds-signpost::before { content: \"\"; position: absolute; left: 2.1rem; top: 0; bottom: 0; width: 1.15rem; border-radius: 0.35rem 0.35rem 0 0; background-color: var(--color-cedar-700, #8a5a3c); background-image: repeating-linear-gradient(92deg, rgb(0 0 0 / 0.1) 0 1px, transparent 1px 5px); box-shadow: inset -4px 0 0 rgb(0 0 0 / 0.14); } .ds-signpost > * { --rest: -1.1deg; rotate: var(--rest); transform-origin: 2.6rem 50%; } .ds-signpost > :nth-child(2) { --rest: 0.8deg; } .ds-signpost > :nth-child(3) { --rest: -0.5deg; } .ds-plank-link { position: relative; display: block; width: fit-content; max-width: 100%; text-decoration: none; filter: drop-shadow(0 4px 0 var(--color-cedar-900, #4f2f1c)) drop-shadow(0 12px 10px rgb(79 47 28 / 0.25)); transition: transform 0.22s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-plank-link:hover { transform: translateX(0.45rem); } .ds-plank-link:active { transform: translateX(0.2rem); } .ds-plank { display: flex; align-items: center; min-height: 3.6rem; padding: 0.75rem 3rem 0.6rem 4.1rem; background-color: var(--color-cedar-800, #6b4129); background-image: radial-gradient(circle, var(--color-cedar-900, #4f2f1c) 0 3px, transparent 3.5px), repeating-linear-gradient(178deg, rgb(255 255 255 / 0.04) 0 1px, transparent 1px 7px); background-position: 2.37rem center, 0 0; background-size: 0.6rem 0.6rem, auto; background-repeat: no-repeat, repeat; color: var(--color-cream-50, #fcfaf4); font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 750; font-size: clamp(1.12rem, 1rem + 0.4vw, 1.28rem); line-height: 1.15; clip-path: polygon(0 0, calc(100% - 1.8rem) 0, 100% 50%, calc(100% - 1.8rem) 100%, 0 100%); } @media (prefers-reduced-motion: no-preference) { .ds-signpost > * { animation: ds-plank-settle 0.9s var(--ease-settle, cubic-bezier(0.16, 1, 0.3, 1)) both; } .ds-signpost > :nth-child(2) { animation-delay: 0.08s; } .ds-signpost > :nth-child(3) { animation-delay: 0.16s; } } @keyframes ds-plank-settle { from { rotate: calc(var(--rest) - 5deg); } 55% { rotate: calc(var(--rest) + 1.2deg); } to { rotate: var(--rest); } } .ds-plank-link:focus-visible { outline: 3px solid var(--color-ink-900, #1f2a24); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-cream-50, #fcfaf4); border-radius: 0.25rem; }"
+    },
+    {
+      "name": "Notice board with pinned notices",
+      "kind": "card",
+      "refersTo": "notice",
+      "description": "Cream paper pinned to a cedar-framed board. Yellow paper is for news about the road only.",
+      "html": "<div class=\"ds-board\"><article class=\"ds-notice ds-notice-yellow\"><span class=\"ds-notice-tag\">Road notice</span><h3>Parking on Lake Louise Road is changing</h3><p>What it means and where you can park instead.</p></article><article class=\"ds-notice\"><h3>Next up</h3><p>Trail work party, written out with the full date.</p></article></div>",
+      "css": ".ds-board { display: grid; gap: 1.5rem; background-color: var(--color-cedar-200, #e4cfbb); background-image: radial-gradient(rgb(79 47 28 / 0.1) 1px, transparent 1.5px); background-size: 9px 9px; border: 0.7rem solid var(--color-cedar-700, #8a5a3c); border-radius: 0.6rem; box-shadow: inset 0 3px 10px rgb(79 47 28 / 0.25), 0 4px 0 var(--color-cedar-900, #4f2f1c); padding: clamp(1.25rem, 0.8rem + 2vw, 2.25rem); } .ds-notice { position: relative; background: var(--color-cream-50, #fcfaf4); color: var(--color-ink-900, #1f2a24); padding: 2.4rem 1.5rem 1.5rem; border-radius: 2px; box-shadow: 0 1px 0 rgb(31 42 36 / 0.1), 0 14px 20px -14px rgb(31 42 36 / 0.55); font-family: var(--font-body, \"Atkinson Hyperlegible Next\", \"Atkinson Hyperlegible\", system-ui, sans-serif); font-size: 1.125rem; line-height: 1.6; rotate: 0.6deg; } .ds-notice::before { content: \"\"; position: absolute; top: 0.75rem; left: 50%; width: 0.85rem; height: 0.85rem; margin-left: -0.42rem; border-radius: 50%; background: radial-gradient(circle at 35% 32%, #e7775a, var(--color-here, #b23a1f) 62%); box-shadow: 0 2px 2px rgb(0 0 0 / 0.35); } .ds-notice h3 { margin: 0; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-size: 1.35rem; font-weight: 780; line-height: 1.15; } .ds-notice p { margin: 0.75rem 0 0; color: var(--color-ink-700, #3a4a41); } .ds-notice-yellow { background: var(--color-sign-yellow, #f2c230); rotate: -0.7deg; } .ds-notice-yellow::before { background: radial-gradient(circle at 35% 32%, #6f7f76, var(--color-ink-900, #1f2a24) 62%); } .ds-notice-yellow h3 { margin-top: 1rem; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); font-weight: 820; letter-spacing: -0.01em; } .ds-notice-yellow p { color: var(--color-ink-900, #1f2a24); } .ds-notice-tag { display: inline-flex; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.25; padding: 0.28rem 0.6rem 0.18rem; border: 2px solid var(--color-ink-900, #1f2a24); border-radius: 0.3rem; background: var(--color-ink-900, #1f2a24); color: var(--color-cream-50, #fcfaf4); }"
+    },
+    {
+      "name": "Tags",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Small decals that always carry words. Hatching means not settled yet.",
+      "html": "<div class=\"ds-tag-row\"><span class=\"ds-tag\">Work party</span><span class=\"ds-tag ds-tag-solid\">Verified</span><span class=\"ds-tag ds-tag-ink\">Road notice</span><span class=\"ds-tag ds-tag-hatch\">Not verified yet</span></div>",
+      "css": ".ds-tag-row { display: flex; flex-wrap: wrap; gap: 0.6rem; } .ds-tag { display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.25; padding: 0.28rem 0.6rem 0.18rem; border: 2px solid currentColor; border-radius: 0.3rem; white-space: nowrap; color: var(--color-ink-900, #1f2a24); } .ds-tag-solid { background: var(--color-forest-700, #2f5d3a); border-color: var(--color-forest-700, #2f5d3a); color: var(--color-cream-50, #fcfaf4); } .ds-tag-ink { background: var(--color-ink-900, #1f2a24); border-color: var(--color-ink-900, #1f2a24); color: var(--color-cream-50, #fcfaf4); } .ds-tag-hatch { background-image: repeating-linear-gradient(-45deg, rgb(31 42 36 / 0.13) 0 3px, transparent 3px 8px); white-space: normal; }"
+    },
+    {
+      "name": "Navigation links",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header links in sign lettering. The current page carries the red you-are-here dot and a green underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-nav-link\" aria-current=\"page\">Gate 13</a><a href=\"#\" class=\"ds-nav-link\">Plan a visit</a><a href=\"#\" class=\"ds-nav-link\">Projects</a><a href=\"#\" class=\"ds-nav-link\">Calendar</a></nav>",
+      "css": ".ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; background: var(--color-cream-100, #f6f1e7); padding: 0.5rem 1rem; } .ds-nav-link { position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; padding-inline: 0.15rem; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-weight: 650; font-size: 1.04rem; color: var(--color-ink-900, #1f2a24); text-decoration: none; } .ds-nav-link:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; text-decoration-color: var(--color-cedar-700, #8a5a3c); } .ds-nav-link[aria-current=\"page\"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; text-decoration-color: var(--color-forest-700, #2f5d3a); } .ds-nav-link[aria-current=\"page\"]::before { content: \"\"; width: 0.55rem; height: 0.55rem; margin-right: 0.4rem; margin-bottom: 0.15rem; border-radius: 50%; background: var(--color-here, #b23a1f); box-shadow: 0 0 0 2px var(--color-cream-100, #f6f1e7), 0 0 0 3.5px var(--color-here, #b23a1f); } .ds-nav-link:focus-visible { outline: 3px solid var(--color-ink-900, #1f2a24); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-cream-50, #fcfaf4); border-radius: 0.25rem; }"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "A cream field with a hard ink border, used in the email composer.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-field-demo\">Subject</label><input id=\"ds-field-demo\" class=\"ds-field\" type=\"text\" value=\"Please keep Lake Louise Road safe for everyone\" />",
+      "css": ".ds-field-label { display: block; margin-bottom: 0.75rem; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-size: 1.35rem; line-height: 1.25; font-weight: 800; color: var(--color-ink-900, #1f2a24); } .ds-field { width: 100%; background: var(--color-cream-50, #fcfaf4); border: 2px solid var(--color-ink-900, #1f2a24); border-radius: 0.45rem; padding: 0.75rem 0.9rem; font-family: var(--font-body, \"Atkinson Hyperlegible Next\", \"Atkinson Hyperlegible\", system-ui, sans-serif); font-size: 1.125rem; line-height: 1.5; color: var(--color-ink-900, #1f2a24); } .ds-field:hover { border-color: var(--color-forest-700, #2f5d3a); } .ds-field:focus-visible { outline: 3px solid var(--color-ink-900, #1f2a24); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-cream-50, #fcfaf4); border-radius: 0.25rem; }"
+    },
+    {
+      "name": "Calendar leaf",
+      "kind": "custom",
+      "refersTo": "leaf",
+      "description": "A tear-off date beside an event. Decorative: the full date is always written next to it.",
+      "html": "<div class=\"ds-leaf\" aria-hidden=\"true\"><span class=\"ds-leaf-month\">Dec</span><span class=\"ds-leaf-day\">6</span><span class=\"ds-leaf-year\">2026</span></div>",
+      "css": ".ds-leaf { display: grid; justify-items: center; width: 4.9rem; background: var(--color-cream-50, #fcfaf4); border: 2px solid var(--color-ink-900, #1f2a24); border-radius: 0.45rem; overflow: hidden; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); line-height: 1.1; color: var(--color-ink-900, #1f2a24); box-shadow: 0 3px 0 var(--color-ink-900, #1f2a24); } .ds-leaf-month { width: 100%; text-align: center; background: var(--color-forest-700, #2f5d3a); color: var(--color-cream-50, #fcfaf4); font-weight: 750; font-size: 0.84rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.32rem 0 0.2rem; } .ds-leaf-day { font-size: 2rem; font-weight: 850; padding-top: 0.3rem; } .ds-leaf-year { font-size: 0.84rem; font-weight: 650; padding-bottom: 0.3rem; color: var(--color-ink-700, #3a4a41); }"
+    },
+    {
+      "name": "Route surface bar",
+      "kind": "custom",
+      "description": "Share of a route that is trail, dirt road and pavement. Three patterns plus the same numbers in words.",
+      "html": "<div class=\"ds-surface-wrap\"><div class=\"ds-surface\" aria-hidden=\"true\"><span class=\"ds-surface-trail\" style=\"flex-basis:55%\"></span><span class=\"ds-surface-dirt\" style=\"flex-basis:30%\"></span><span class=\"ds-surface-paved\" style=\"flex-basis:15%\"></span></div><p class=\"ds-surface-words\">55% trail, 30% dirt road, 15% paved</p></div>",
+      "css": ".ds-surface-wrap { max-width: 30rem; } .ds-surface { display: flex; height: 0.95rem; border: 2px solid var(--color-ink-900, #1f2a24); border-radius: 999px; overflow: hidden; background: var(--color-cream-50, #fcfaf4); } .ds-surface-trail { background: var(--color-forest-700, #2f5d3a); } .ds-surface-dirt { background: repeating-linear-gradient(-45deg, var(--color-cedar-700, #8a5a3c) 0 4px, var(--color-cedar-200, #e4cfbb) 4px 8px); } .ds-surface-paved { background-color: var(--color-ink-500, #5b6a61); background-image: radial-gradient(var(--color-cream-50, #fcfaf4) 1px, transparent 1.4px); background-size: 6px 6px; } .ds-surface-words { margin: 0.375rem 0 0; font-family: var(--font-body, \"Atkinson Hyperlegible Next\", \"Atkinson Hyperlegible\", system-ui, sans-serif); font-size: 0.98rem; line-height: 1.375; color: var(--color-ink-700, #3a4a41); }"
+    },
+    {
+      "name": "Rows with trail lines",
+      "kind": "custom",
+      "description": "The list pattern used instead of cards: rows divided by dashed trail lines, led by a blaze.",
+      "html": "<ul class=\"ds-rows\"><li><span class=\"ds-blaze\" aria-hidden=\"true\"></span><div><h3><a href=\"#\">Gate 13 crossing</a></h3><p>What SVSC is asking the County for, and why.</p></div></li><li><span class=\"ds-blaze\" aria-hidden=\"true\"></span><div><h3><a href=\"#\">Trail work parties</a></h3><p>Neighbors keeping the trails in shape.</p></div></li></ul>",
+      "css": ".ds-rows { margin: 0; padding: 0; list-style: none; font-family: var(--font-body, \"Atkinson Hyperlegible Next\", \"Atkinson Hyperlegible\", system-ui, sans-serif); font-size: 1.125rem; line-height: 1.6; color: var(--color-ink-900, #1f2a24); } .ds-rows > li { display: flex; gap: 1rem; border-top: 3px dashed var(--color-cream-300, #dccfb4); padding-block: 1.5rem; } .ds-rows > li:last-child { border-bottom: 3px dashed var(--color-cream-300, #dccfb4); } .ds-blaze { display: inline-block; flex: none; width: 0.5rem; height: 1.05rem; margin-top: 0.45rem; border-radius: 0.14rem; background: var(--color-forest-700, #2f5d3a); } .ds-rows h3 { margin: 0; font-family: var(--font-display, \"Overpass\", \"Arial Narrow\", system-ui, sans-serif); font-size: 1.4rem; line-height: 1.25; font-weight: 800; } .ds-rows a { color: var(--color-forest-900, #1b3a27); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } .ds-rows a:hover { color: var(--color-cedar-800, #6b4129); } .ds-rows p { margin: 0.5rem 0 0; color: var(--color-ink-700, #3a4a41); } .ds-rows a:focus-visible { outline: 3px solid var(--color-ink-900, #1f2a24); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-cream-50, #fcfaf4); border-radius: 0.25rem; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Trailhead Kiosk",
+    "overview": "The site is the kiosk at the trailhead. One sturdy green sign says who looks after this place. Brown arrow planks on a cedar post point the way. Cream paper notices hang from pins on a board, and news about the road is printed on safety yellow. Every surface is something you could find bolted, routed, painted or pinned at a real trailhead, and every color tells you who is talking or what kind of thing you are looking at.\n\nIt should feel like neighbors made it: sturdy, plain, a little hand-leveled. Planks rest a degree off level, notices hang slightly crooked, edges are thick like cut boards. It is not a mountain-bike brand, not an angry campaign, not a government form, and not a slick startup. It refuses the nonprofit page of a stock hero photo over three icon cards. There is one theme, a light one, chosen so the pages read well on a phone outdoors.\n\nThe system targets WCAG 2.2 Level AA. Meaning is never carried by color alone: tags always carry words, the route surface bar uses three patterns with the percentages written underneath, and the current page is marked with a dot, an underline and `aria-current` together.",
+    "keyCharacteristics": [
+      "Color is semantic. Green is SVSC speaking, brown points somewhere, cream is page and paper, yellow is road news and warnings, red is a mark, hatching means not settled yet.",
+      "Signs are lettered in Overpass at heavy weights. Reading text is Atkinson Hyperlegible Next at 18px.",
+      "Depth comes from thick board edges (a hard 4px offset in a darker shade), not from soft floating shadows.",
+      "Lists are rows divided by dashed trail lines, not grids of cards.",
+      "Light theme only. No photos or maps ship today.",
+      "One authored animation: the three planks swing and settle on the signpost when the page opens. Reduced motion turns it off."
+    ],
+    "rules": [
+      {
+        "name": "The Who Is Speaking Rule",
+        "body": "When a surface is forest green, SVSC is speaking in its own voice: its sign, its position, its invitation. Facts, other organizations' decisions and neutral information sit on cream. Never paint a block green just to break up a page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Brown Points Rule",
+        "body": "Cedar brown is wayfinding. A brown arrow plank is always a link to somewhere, and brown structure (post, beam, board frame) only holds things up. Brown never carries a message of its own.",
+        "section": "colors"
+      },
+      {
+        "name": "The Road Yellow Rule",
+        "body": "A yellow fill means news about the road or a warning. On cream pages yellow is never decoration. The only other place yellow appears is as emphasis lettering on a green sign.",
+        "section": "colors"
+      },
+      {
+        "name": "The Marks Only Rule",
+        "body": "The red is for the \"you are here\" dot and for pins. Never set text in it and never fill a surface with it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hatch Rule",
+        "body": "Faint diagonal hatching laid over a surface means \"not settled yet\": unverified, tentative, translation pending, to be confirmed, draft, or a to-do for editors. A hatched tag still says so in words. Do not hatch anything that is settled. (The solid two-tone cedar stripe inside the route surface bar is a different device: it is the map pattern for dirt road.)",
+        "section": "colors"
+      },
+      {
+        "name": "The Sign And Page Rule",
+        "body": "If it is lettered on a sign (headings, buttons, planks, nav, tags, plates, dates on the leaf), it is Overpass at 650 or heavier. If it is meant to be read, it is Atkinson. Do not set paragraphs in Overpass or headings in Atkinson.",
+        "section": "typography"
+      },
+      {
+        "name": "The Small Caps Stay Small Rule",
+        "body": "Uppercase with open tracking is only for the small plates: name plate, tags, the leaf's month. Headings, buttons and planks are sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Low Bottom Rule",
+        "body": "Every Overpass label carries about 0.1rem less padding below than above (button `0.75rem 1.35rem 0.65rem`, tag `0.28rem 0.6rem 0.18rem`, name plate `0.35rem 0.75rem 0.25rem`), so the lettering sits centered to the eye. Keep that offset on any new label.",
+        "section": "typography"
+      },
+      {
+        "name": "The Thick Board Rule",
+        "body": "If a thing is a board or a plate, it gets a hard offset edge in the darker shade of its own material, never a soft glow. If a thing is flat text on the page, it gets nothing.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hanging Things Rule",
+        "body": "Soft shadow is only for objects that hang in front of something: the sign and pinned paper. Do not add soft shadows to rows, sections or buttons.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use forest green only where SVSC itself is speaking: its signs, its position, its invitation, its primary buttons.",
+      "Do make every brown arrow plank a link, and point it at one clear destination.",
+      "Do keep yellow fills for road news and warnings, with Ink text on them.",
+      "Do put words on every tag and write the numbers under every chart or bar. Color and pattern support the words; they never replace them.",
+      "Do use the hatch for anything unverified, tentative, pending or to be confirmed, and remove it the day the thing is settled.",
+      "Do give boards and plates a hard 4px edge in the darker shade of their own material.",
+      "Do divide lists with 3px dashed trail lines and lead rows with a blaze.",
+      "Do keep body text at 1.125rem with a 1.6 line height, and keep reading text at 0.98rem or larger.",
+      "Do keep nav links at 2.75rem minimum height and buttons at 3.1rem.",
+      "Do keep the two-tone focus ring on every interactive element, inverted on green.",
+      "Do wrap any new motion in `prefers-reduced-motion: no-preference`, and keep hover transitions between 0.16s and 0.25s on the settle curve.",
+      "Do say plainly that the header plate is a stand-in until the logo file arrives."
+    ],
+    "donts": [
+      "Don't use photos as decoration, and don't add a stock hero photo. No photos are cleared for publishing yet.",
+      "Don't build grids of icon cards. Use rows, notices or a signpost.",
+      "Don't use color-fade gradients, gradient text, glass or blur. CSS gradients are only for drawing grain, hatching, dots, bolts and pins.",
+      "Don't add a dark theme. The site is light only, for reading outdoors on a phone.",
+      "Don't set text in the \"you are here\" red or fill a surface with it.",
+      "Don't use yellow as decoration on cream pages.",
+      "Don't add a second authored animation. The planks settling is the one.",
+      "Don't add soft shadows to rows, sections or buttons.",
+      "Don't make it look like a mountain-bike brand, a protest poster, a government form or a polished startup. It should feel like neighbors made it.",
+      "Don't borrow another organization's branding as a visual shortcut. SVSC has its own identity.",
+      "Don't set uppercase tracked lettering on anything larger than a tag or name plate."
+    ]
+  }
+}

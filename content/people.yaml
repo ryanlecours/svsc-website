@@ -1,0 +1,15 @@
+# The people shown under "Who we are" on the About page.
+# List only people who have agreed to be named.
+#
+# Example:
+#
+# people:
+#   - name: Jane Doe
+#     role:
+#       en: Steering committee
+#       es: Comité directivo
+#     bio:
+#       en: Jane has lived in Sudden Valley since 2015 and rides to the lake most mornings.
+#       es: Jane vive en Sudden Valley desde 2015 y pedalea hasta el lago casi todas las mañanas.
+
+people: []
