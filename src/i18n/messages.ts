@@ -129,6 +129,13 @@ const en = {
     listUpdated: "List last updated",
     whyChanged: "Why did the parking change?",
     print: "Print this guide",
+    parkAt: "Park at",
+    route: "Route to Galbraith",
+    checked: "Checked",
+    verifiedShort: "Verified {date}",
+    printMore: "For the current list and route maps, scan the code or go to {url}",
+    printFrom: "Printed from the Sudden Valley Safe Cycling website.",
+    qrLabel: "QR code that opens this page",
   },
   action: {
     title: "Take action",
@@ -240,6 +247,10 @@ const en = {
     title: "This trail does not go through",
     text: "The page you were looking for is not here. It may have moved.",
     home: "Back to the trailhead",
+  },
+  // The picture shown when a link to the site is shared.
+  share: {
+    tagline: "Recreation, access and safety in and around Sudden Valley",
   },
 };
 
@@ -369,6 +380,13 @@ const es: Messages = {
     listUpdated: "Lista actualizada el",
     whyChanged: "¿Por qué cambió el estacionamiento?",
     print: "Imprimir esta guía",
+    parkAt: "Estaciónate en",
+    route: "Ruta a Galbraith",
+    checked: "Revisado",
+    verifiedShort: "Verificado el {date}",
+    printMore: "Para ver la lista actual y los mapas de las rutas, escanea el código o visita {url}",
+    printFrom: "Impreso desde el sitio web de Sudden Valley Safe Cycling.",
+    qrLabel: "Código QR que abre esta página",
   },
   action: {
     title: "Actúa",
@@ -481,6 +499,9 @@ const es: Messages = {
     title: "Este sendero no tiene salida",
     text: "La página que buscabas no está aquí. Puede que se haya movido.",
     home: "Volver al inicio del sendero",
+  },
+  share: {
+    tagline: "Recreación, acceso y seguridad en Sudden Valley y sus alrededores",
   },
 };
 

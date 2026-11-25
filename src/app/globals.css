@@ -65,10 +65,15 @@
     sans-serif;
 }
 
+@page {
+  margin: 12mm;
+}
+
 @layer base {
+  /* No smooth scrolling: when someone moves through the page with the Tab
+     key, the page must jump to the focused item at once, not glide to it. */
   html {
     -webkit-text-size-adjust: 100%;
-    scroll-behavior: smooth;
   }
 
   body {
@@ -112,7 +117,7 @@
     outline: 3px solid var(--color-ink-900);
     outline-offset: 3px;
     box-shadow: 0 0 0 3px var(--color-cream-50);
-    border-radius: 0.25rem;
+    border-radius: 0.3rem;
   }
 
   main:focus {
@@ -126,10 +131,6 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
-
     *,
     *::before,
     *::after {
@@ -161,7 +162,7 @@
     color: var(--color-cream-50);
     font-family: var(--font-display);
     font-weight: 700;
-    border-radius: 0.4rem;
+    border-radius: 0.45rem;
   }
 
   .skip-link:focus {
@@ -282,12 +283,10 @@
     width: 1.15rem;
     border-radius: 0.35rem 0.35rem 0 0;
     background-color: var(--color-cedar-700);
-    background-image: repeating-linear-gradient(
-      92deg,
-      rgb(0 0 0 / 0.1) 0 1px,
-      transparent 1px 5px
-    );
-    box-shadow: inset -4px 0 0 rgb(0 0 0 / 0.14);
+    /* Two drawn layers: a shaded side so the post reads as round, then grain. */
+    background-image:
+      linear-gradient(90deg, transparent 0 68%, rgb(79 47 28 / 0.38) 68%),
+      repeating-linear-gradient(92deg, rgb(79 47 28 / 0.22) 0 1px, transparent 1px 5px);
   }
 
   .plank-link {
@@ -441,8 +440,12 @@
     height: 0.85rem;
     margin-left: -0.42rem;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 32%, #e7775a, var(--color-here) 62%);
-    box-shadow: 0 2px 2px rgb(0 0 0 / 0.35);
+    background: radial-gradient(
+      circle at 35% 32%,
+      color-mix(in srgb, var(--color-here) 58%, var(--color-cream-50)),
+      var(--color-here) 62%
+    );
+    box-shadow: 0 2px 2px rgb(31 42 36 / 0.42);
   }
 
   .notice--yellow {
@@ -450,7 +453,11 @@
   }
 
   .notice--yellow::before {
-    background: radial-gradient(circle at 35% 32%, #6f7f76, var(--color-ink-900) 62%);
+    background: radial-gradient(
+      circle at 35% 32%,
+      var(--color-ink-500),
+      var(--color-ink-900) 62%
+    );
   }
 
   @media (min-width: 48rem) {
@@ -563,15 +570,8 @@
     box-shadow: 0 4px 0 var(--color-forest-950);
   }
 
-  .btn--ink {
-    background: var(--color-ink-900);
-    color: var(--color-cream-50);
-    box-shadow: 0 4px 0 rgb(0 0 0 / 0.45);
-  }
-
   .btn--cream:hover,
-  .btn--green:hover,
-  .btn--ink:hover {
+  .btn--green:hover {
     transform: translateY(-2px);
   }
 
@@ -584,13 +584,8 @@
     box-shadow: 0 6px 0 var(--color-forest-950);
   }
 
-  .btn--ink:hover {
-    box-shadow: 0 6px 0 rgb(0 0 0 / 0.45);
-  }
-
   .btn--cream:active,
-  .btn--green:active,
-  .btn--ink:active {
+  .btn--green:active {
     transform: translateY(3px);
     box-shadow: 0 1px 0 var(--color-forest-950);
   }
@@ -888,7 +883,7 @@
   /* A note to editors. Only shown while the site is a draft. */
   .todo-note {
     border: 2px dashed var(--color-cedar-700);
-    border-radius: 0.4rem;
+    border-radius: 0.45rem;
     padding: 0.9rem 1.1rem;
     font-size: 1rem;
     line-height: 1.5;
@@ -1057,7 +1052,104 @@
     font-weight: 600;
   }
 
-  /* ---- Print: the parking guide should fit on paper ---------------------- */
+  /* ---- Print ------------------------------------------------------------- */
+
+  /* The one-page parking guide. It exists only on paper. */
+  .print-guide {
+    display: none;
+  }
+
+  @media print {
+    .print-guide {
+      display: block;
+      color: var(--color-ink-900);
+      font-size: 9pt;
+      line-height: 1.3;
+    }
+
+    .print-guide__org {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 9.5pt;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .print-guide__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 22pt;
+      line-height: 1.05;
+      margin-top: 1mm;
+    }
+
+    .print-guide__lead {
+      margin-top: 2mm;
+      max-width: 165mm;
+      font-size: 10pt;
+    }
+
+    .print-guide__warn {
+      margin-top: 3mm;
+      padding: 2mm 3mm;
+      border: 1.25pt solid var(--color-ink-900);
+      font-weight: 700;
+    }
+
+    .print-guide table {
+      width: 100%;
+      margin-top: 4mm;
+      border-collapse: collapse;
+    }
+
+    .print-guide th,
+    .print-guide td {
+      border: 0.5pt solid var(--color-ink-900);
+      padding: 1.2mm 1.8mm;
+      text-align: left;
+      vertical-align: top;
+      font-weight: 400;
+    }
+
+    .print-guide thead th {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 8.5pt;
+      background: var(--color-forest-100);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .print-guide tbody th {
+      width: 27%;
+    }
+
+    .print-guide strong {
+      font-weight: 700;
+    }
+
+    .print-guide tr {
+      break-inside: avoid;
+    }
+
+    .print-guide__foot {
+      display: flex;
+      align-items: flex-start;
+      gap: 5mm;
+      margin-top: 4mm;
+      break-inside: avoid;
+    }
+
+    .print-guide__foot p + p {
+      margin-top: 1.5mm;
+    }
+
+    .print-guide__qr {
+      flex: none;
+      width: 26mm;
+      height: 26mm;
+    }
+  }
 
   @media print {
     .no-print,
@@ -1070,7 +1162,7 @@
     }
 
     body {
-      background: #fff;
+      background: none;
       font-size: 11pt;
     }
 
