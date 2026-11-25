@@ -31,7 +31,7 @@ const en = {
   },
   footer: {
     blurb:
-      "A local volunteer group working on recreation, access and safety in and around Sudden Valley, Washington.",
+      "An official Sudden Valley club of volunteers working on recreation, access and safety in and around Sudden Valley, Washington.",
     contact: "Contact",
     find: "Find your way",
     site: "About this site",
@@ -281,7 +281,7 @@ const es: Messages = {
   },
   footer: {
     blurb:
-      "Un grupo local de voluntarios que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.",
+      "Un club oficial de Sudden Valley, formado por voluntarios, que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.",
     contact: "Contacto",
     find: "Encuentra tu camino",
     site: "Sobre este sitio",
