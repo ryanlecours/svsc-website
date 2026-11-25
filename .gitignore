@@ -47,3 +47,7 @@ next-env.d.ts
 
 # local Claude Code settings
 .claude/settings.local.json
+
+# Cloudflare Workers local files
+.wrangler/
+.dev.vars*

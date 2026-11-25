@@ -29,13 +29,13 @@ Then open <http://localhost:3000>. English is at `/`, Spanish at `/es/`.
 | --- | --- |
 | `npm run dev` | Runs the site on your computer and reloads as you edit. |
 | `npm run build` | Builds the finished site into `out/` as plain HTML files. |
-| `npm run preview` | Serves `out/` at <http://localhost:4321>, exactly as it will be published. |
+| `npm run preview` | Serves `out/` at <http://localhost:4321> with Cloudflare's local tool, the same way the live site is served. |
 | `npm run check:content` | Checks every file in `content/` and lists what is unfinished. |
 | `npm run check:routes` | Checks that every page exists in English and in Spanish. |
 | `npm run check:launch` | Like `check:content`, but fails if anything is unfinished. Run before going live. |
 | `npm run lint` | Checks the code for common mistakes. |
 | `npm run typecheck` | Checks the code's types. |
-| `npm run test:a11y` | Runs the automated accessibility, keyboard, print and share-image tests against `out/`. Run `npm run build` first. |
+| `npm run test:a11y` | Runs the automated accessibility, keyboard, print, share-image and hosting tests against `out/`. Run `npm run build` first. |
 
 To see content marked `draft: true` while you write it, run `SHOW_DRAFTS=1 npm run dev`.
 
@@ -59,7 +59,8 @@ To see content marked `draft: true` while you write it, run `SHOW_DRAFTS=1 npm r
   accessibility rules, keyboard use (every Tab stop is visible and on screen), and no sideways
   scrolling on a phone.
 - **Print.** "Where can I park?" prints as a one-page guide with a QR code back to the live page.
-- **Hosting.** Cloudflare Pages. See [docs/hosting.md](docs/hosting.md).
+- **Hosting.** Cloudflare Workers, serving the built files. The settings are in `wrangler.jsonc`.
+  See [docs/hosting.md](docs/hosting.md).
 
 ```text
 content/            Everything the site says. Editors work here.
@@ -71,7 +72,8 @@ src/views/          The page templates both languages share.
 src/components/     Reusable pieces: header, footer, signs, notices.
 src/i18n/           Short interface texts (menu, buttons) in both languages.
 src/lib/            Reading content, dates, search settings, feeds.
-tests/              Accessibility tests.
+tests/              Accessibility, keyboard, print and hosting tests.
+wrangler.jsonc      Settings for Cloudflare, which hosts the site.
 PRODUCT.md          Who the site is for and what it must never do.
 ```
 

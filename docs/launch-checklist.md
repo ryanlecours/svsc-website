@@ -62,8 +62,9 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 
 ## Hosting
 
-- [ ] Connect the repository to Cloudflare Pages (see [hosting.md](hosting.md)).
-- [ ] Add suddenvalleysafecycling.org to the Pages project as its custom domain.
+- [ ] Connect the repository to Cloudflare Workers (see [hosting.md](hosting.md)).
+- [ ] Turn on preview builds, so each pull request gets a preview link.
+- [ ] Add suddenvalleysafecycling.org to the Worker as its custom domain.
 - [x] Set `url` in `content/site.yaml` to the real address.
 - [ ] Set up email forwarding so an address at the domain reaches the SVSC inbox.
 - [ ] Create the deploy hook for the nightly rebuild and save it as the `CLOUDFLARE_DEPLOY_HOOK`
@@ -76,5 +77,6 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 
 - [ ] `npm run check:launch` passes.
 - [ ] Set `draft: false` in `content/site.yaml`.
+- [ ] Set `workers_dev` to `false` in `wrangler.jsonc`, so the site has one public address.
 - [ ] Add the site to Google Search Console and Bing Webmaster Tools and submit `sitemap.xml`.
 - [ ] Ask SVCA, County Parks and WMBC whether they will link to the parking page.

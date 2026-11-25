@@ -3,9 +3,10 @@ name: Nightly rebuild
 # The calendar decides what is "coming up" when the site is built. Rebuilding
 # every night moves past events into the archive without anyone doing it.
 #
-# Setup (once): in Cloudflare Pages, create a deploy hook for the production
-# branch, then save its address in this repository as a secret named
-# CLOUDFLARE_DEPLOY_HOOK. Until that secret exists, this job does nothing.
+# Setup (once): in the Cloudflare dashboard, open the Worker, then Settings,
+# Builds, Deploy Hooks. Create a hook for the main branch, then save its
+# address in this repository as a secret named CLOUDFLARE_DEPLOY_HOOK.
+# Until that secret exists, this job does nothing. See docs/hosting.md.
 
 on:
   schedule:
@@ -21,7 +22,7 @@ jobs:
     env:
       HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
     steps:
-      - name: Ask Cloudflare Pages to rebuild the site
+      - name: Ask Cloudflare to rebuild the site
         if: ${{ env.HOOK != '' }}
         run: curl --fail --silent --show-error -X POST "$HOOK"
 

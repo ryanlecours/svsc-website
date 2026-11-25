@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "lint": "eslint",
-    "preview": "serve out -l 4321",
+    "preview": "wrangler dev --port 4321",
     "typecheck": "next typegen && tsc --noEmit",
     "check:content": "tsx scripts/check-content.ts",
     "check:routes": "tsx scripts/check-routes.ts",
@@ -36,10 +36,10 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
-    "serve": "^14.2.8",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.168.0"
   },
   "engines": {
     "node": ">=22"
