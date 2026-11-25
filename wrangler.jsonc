@@ -1,0 +1,31 @@
+// Settings for Cloudflare Workers, which hosts this site.
+//
+// The site is a folder of plain files (the `out` folder that `npm run build`
+// makes), so there is no server code here: Cloudflare just serves the files.
+// docs/hosting.md explains the one-time setup in the Cloudflare dashboard.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+
+  // Must match the name of the Worker in the Cloudflare dashboard.
+  "name": "svsc-website",
+
+  "compatibility_date": "2026-11-24",
+
+  "assets": {
+    // The finished site.
+    "directory": "./out",
+    // An address that does not exist shows our own 404 page.
+    "not_found_handling": "404-page",
+    // /gate-13 is sent on to /gate-13/, which is how the site is built.
+    "html_handling": "auto-trailing-slash"
+  },
+
+  // A temporary address ending in workers.dev. It is useful until the real
+  // domain is attached. Set this to false at launch so the site has one
+  // public address.
+  "workers_dev": true,
+
+  // Each pull request gets its own preview address.
+  "preview_urls": true,
+  "previews": {}
+}

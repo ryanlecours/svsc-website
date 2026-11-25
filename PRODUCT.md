@@ -37,7 +37,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on recreati
 
 - Read on phones at a trailhead or in a parked car, and at home by neighbors following a link from Facebook or Instagram.
 - A public GitHub repository. Members propose changes as pull requests; a reviewer approves; the site rebuilds.
-- Hosted on Cloudflare Pages as a static export. No server renders pages.
+- Hosted on Cloudflare Workers as static files. No server renders pages.
 - The site's address is suddenvalleysafecycling.org, registered at Cloudflare.
 - Whatcom County's options for Lake Louise Road are due April 1, 2027. The first public version should be live well before then.
 

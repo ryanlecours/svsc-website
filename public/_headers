@@ -1,4 +1,5 @@
-# Response headers for Cloudflare Pages. Other hosts ignore this file.
+# Response headers. Cloudflare reads this file and applies it to every page
+# it serves; the file itself is never shown to visitors. Other hosts ignore it.
 
 /*
   X-Content-Type-Options: nosniff
