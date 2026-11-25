@@ -16,7 +16,7 @@ See [what we are working on](/projects/) and [what is coming up](/calendar/).
 
 ## An official Sudden Valley club
 
-SVSC is one of the clubs approved by the Sudden Valley Community Association (SVCA), and it is on SVCA's [list of groups and clubs](https://www.suddenvalley.com/resident-resources/groups-and-clubs/). Like every Sudden Valley club, SVSC is free to join, welcome to all, and open to all ages.
+SVSC is one of the clubs approved by the Sudden Valley Community Association (SVCA), and it is on SVCA's [list of groups and clubs](https://www.suddenvalley.com/resident-resources/groups-and-clubs/). SVCA says its clubs are "free to join, welcome to all, and open to all ages."
 
 ## Who we are
 
