@@ -6,6 +6,10 @@ name: Link check
 #
 # Links to our own address are skipped: they are checked by the build, and
 # the live site may be behind the code in this repository.
+#
+# Links to Trailforks are skipped too. Trailforks shows automated visitors a
+# "checking your browser" page instead of the trail, so every link to it would
+# look broken here. Check those links by hand now and then.
 
 on:
   schedule:
@@ -39,5 +43,6 @@ jobs:
             --exclude-loopback
             --exclude-mail
             --exclude 'suddenvalleysafecycling\.org'
+            --exclude 'trailforks\.com'
             --max-retries 2
             './out/**/*.html'

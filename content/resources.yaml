@@ -41,6 +41,23 @@ finder:
           es: Planea tu visita
         href: /plan-a-visit
 
+  - id: trail-work
+    question:
+      en: Report a trail that needs work
+      es: Avisar que un sendero necesita trabajo
+    answer:
+      en: Use Trailforks. Find the trail on the Trailforks website or app and add a trail report, for example for a downed tree or a washout.
+      es: Usa Trailforks. Busca el sendero en el sitio web o en la aplicación de Trailforks y agrega un reporte, por ejemplo si hay un árbol caído o un tramo dañado por el agua.
+    links:
+      - label:
+          en: Trailforks
+          es: Trailforks (en inglés)
+        href: https://www.trailforks.com/
+      - label:
+          en: Trails SVSC looks after
+          es: Senderos que cuida SVSC
+        href: /about#trails
+
   - id: svca
     question:
       en: Contact SVCA about its property, rules or meetings
