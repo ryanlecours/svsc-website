@@ -32,8 +32,8 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 - [ ] **Bus.** Add the bus route, the nearest stops, and whether buses carry bikes.
 - [ ] **Resources.** Check each organization's link and one-sentence description, then set
       `confirmed: true`.
-- [ ] **WMBC.** Confirm that WMBC agrees with how it is described in the FAQ and on the Resources
-      page.
+- [ ] **WMBC.** Confirm that WMBC agrees with how it is described in the FAQ, on the Resources
+      page, and on the project page about new trails from Galbraith Mountain.
 - [ ] **Social links.** Add the Instagram and Facebook addresses in `content/site.yaml`.
 - [ ] Remove every `TODO` note.
 
