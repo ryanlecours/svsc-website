@@ -1,0 +1,82 @@
+name: Claude review
+
+# Asks Claude, an AI assistant, to read each proposed change and leave its
+# notes as a comment on the pull request.
+#
+# The notes are suggestions. Claude can be wrong, a person still decides what
+# is merged, and this is not one of the checks a pull request must pass.
+#
+# Two things have to be in place for it to run:
+#   1. The Claude app is installed on this repository (https://github.com/apps/claude).
+#   2. A secret named CLAUDE_CODE_OAUTH_TOKEN exists under Settings, Secrets and
+#      variables, Actions. It ties the reviews to someone's Claude subscription.
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+# A new push to the same pull request replaces a review that is still running.
+concurrency:
+  group: claude-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    name: Claude review
+    # Skipped for automatic dependency updates, and for changes proposed from
+    # someone's own copy (a "fork") of the repository. GitHub does not share
+    # the secret with either, so the review could not run and would only fail.
+    if: >-
+      github.event.pull_request.user.login != 'dependabot[bot]' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Ask Claude to review the change
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            PR NUMBER: ${{ github.event.pull_request.number }}
+
+            You are reviewing a proposed change to the Sudden Valley Safe Cycling website.
+            Many of the people who propose changes are volunteers, not developers. Write
+            for them: plain words, short sentences, kind and specific. Say what to change
+            and why.
+
+            First read AGENTS.md and PRODUCT.md in this repository. They hold the rules
+            for this site. Then read the change with `gh pr diff` and check, in this order:
+
+            1. Facts. Nothing is invented: no names, dates, counts, statuses or quotes
+               without a source. A missing fact should be a "> TODO:" note, not a guess.
+            2. Parking and safety. A parking location is marked verified only when the
+               change says who checked it and when.
+            3. Privacy. No private contact details, subscriber data, passwords or keys,
+               and no photos of identifiable people.
+            4. Both languages. Text changed in English has its Spanish twin updated, or
+               the Spanish is marked as waiting for review.
+            5. Writing. Plain language, no insider shorthand, facts kept apart from
+               SVSC's position, abbreviations spelled out on first use, no em dashes.
+            6. Code, only when code changed: bugs, accessibility (keyboard use, contrast,
+               labels), and anything that would break the build.
+
+            Look at the earlier comments with `gh pr view --comments`. If you have
+            reviewed this pull request before, say only what is new or still not fixed.
+
+            Leave ONE comment with `gh pr comment`. Start with one sentence that says
+            whether anything should be fixed before merging. Then list the problems, most
+            important first, each with its file name. Put matters of taste in a short
+            list at the end, or leave them out. If the change looks good, say so in a
+            sentence or two and stop.
+
+          claude_args: '--allowed-tools "Bash(gh issue view:*),Bash(gh search:*),Bash(gh issue list:*),Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr list:*)"'

@@ -69,9 +69,12 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 - [ ] Set up email forwarding so an address at the domain reaches the SVSC inbox.
 - [ ] Create the deploy hook for the nightly rebuild and save it as the `CLOUDFLARE_DEPLOY_HOOK`
       secret.
-- [ ] Turn on branch protection for `main`: pull request required, one approval, checks must pass.
+- [x] Turn on branch protection for `main`: pull request required, checks must pass.
+- [ ] Once a second person can approve changes, also require one approval on `main`.
 - [ ] Fill in `.github/CODEOWNERS` with the real team names.
 - [ ] Turn on secret scanning with push protection, and Dependabot alerts.
+- [ ] Move the Claude review to an account SVSC controls. Its `CLAUDE_CODE_OAUTH_TOKEN` secret
+      starts out tied to one volunteer's Claude subscription.
 
 ## Going live
 
