@@ -195,7 +195,7 @@ const en = {
     title: "Projects and priorities",
     seoTitle: "Sudden Valley recreation projects: pumptrack, trails and safer crossings",
     description:
-      "What Sudden Valley Safe Cycling is working on, from the Area Z pumptrack to safer crossings on Lake Louise Road, with the current status of each project.",
+      "What Sudden Valley Safe Cycling is working on, from a pumptrack and new trails to safer crossings on Lake Louise Road, with the current status of each project.",
     lead: "Every project shows where it stands. An idea is something people have suggested. A proposal has been formally put forward. Neither is a promise.",
     status: "Status",
     where: "Where",
@@ -447,7 +447,7 @@ const es: Messages = {
     title: "Proyectos y prioridades",
     seoTitle: "Proyectos de recreación en Sudden Valley: pumptrack, senderos y cruces más seguros",
     description:
-      "En qué trabaja Sudden Valley Safe Cycling, desde el pumptrack de Area Z hasta cruces más seguros en Lake Louise Road, con la etapa actual de cada proyecto.",
+      "En qué trabaja Sudden Valley Safe Cycling, desde un pumptrack y nuevos senderos hasta cruces más seguros en Lake Louise Road, con la etapa actual de cada proyecto.",
     lead: "Cada proyecto muestra en qué etapa está. Una idea es algo que la gente ha sugerido. Una propuesta ya se presentó formalmente. Ninguna de las dos es una promesa.",
     status: "Etapa",
     where: "Dónde",
