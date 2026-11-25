@@ -3,8 +3,8 @@
 name: Sudden Valley Safe Cycling
 shortName: SVSC
 
-# TODO(SVSC): replace with the real domain once it is chosen. No slash at the end.
-url: https://svsc.example
+# The public address of the site. No slash at the end.
+url: https://suddenvalleysafecycling.org
 
 contactEmail: svsafecycling@gmail.com
 

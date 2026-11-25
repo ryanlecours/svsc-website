@@ -5,7 +5,9 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 
 ## Decisions only SVSC can make
 
-- [ ] Choose the domain name and decide who holds the registration.
+- [x] Choose the domain name: suddenvalleysafecycling.org, registered at Cloudflare.
+- [ ] Decide who holds the domain registration for the long term. It should be a Cloudflare
+      account that SVSC controls, with at least two administrators.
 - [ ] Name at least two administrators each for GitHub, Cloudflare, the domain and the email
       service.
 - [ ] Confirm the license for the site's text (`content/LICENSE.md` proposes CC BY 4.0).
@@ -61,8 +63,9 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 ## Hosting
 
 - [ ] Connect the repository to Cloudflare Pages (see [hosting.md](hosting.md)).
-- [ ] Point the domain at Cloudflare Pages.
-- [ ] Set `url` in `content/site.yaml` to the real address.
+- [ ] Add suddenvalleysafecycling.org to the Pages project as its custom domain.
+- [x] Set `url` in `content/site.yaml` to the real address.
+- [ ] Set up email forwarding so an address at the domain reaches the SVSC inbox.
 - [ ] Create the deploy hook for the nightly rebuild and save it as the `CLOUDFLARE_DEPLOY_HOOK`
       secret.
 - [ ] Turn on branch protection for `main`: pull request required, one approval, checks must pass.

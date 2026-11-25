@@ -41,8 +41,16 @@ The site needs to know its own public address to write correct links for search 
 
 ## The domain
 
-In the Pages project, open **Custom domains** and add the domain. If the domain is registered
-somewhere else, Cloudflare shows the DNS records to add there.
+The site's address is **suddenvalleysafecycling.org**. It is registered at Cloudflare, so its DNS
+is already in the same account as the Pages project.
+
+1. In the Pages project, open **Custom domains** and add `suddenvalleysafecycling.org`. Cloudflare
+   creates the DNS record for you.
+2. Optional: add `www.suddenvalleysafecycling.org` as well, then add a redirect rule that sends
+   the `www` address to the address without it, so the site has one address.
+
+Until the site is launched, the pages ask search engines not to list them, so it is safe to connect
+the domain early.
 
 ## The nightly rebuild
 
@@ -66,8 +74,10 @@ The workflow in `.github/workflows/nightly-rebuild.yml` does the rest.
   Cloudflare Pages Functions in a `functions/` folder at the top of this repository, with their
   keys stored in the Pages project's settings and never in this repository.
 - **Email.** Bulk email sent "from" a gmail.com address is rejected or marked as spam by the large
-  email providers. Once the domain exists, updates should be sent from an address on that domain,
-  and a `hello@` address can forward to the existing Gmail inbox.
+  email providers. Updates should be sent from an address at suddenvalleysafecycling.org. In
+  Cloudflare, **Email Routing** can forward an address such as `hello@suddenvalleysafecycling.org`
+  to the existing Gmail inbox at no cost. The site keeps showing the Gmail address until that
+  forwarding is set up and tested.
 - **Analytics.** If SVSC wants page counts, use a tool that sets no cookies, so the site needs no
   consent banner.
 
