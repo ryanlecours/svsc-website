@@ -20,9 +20,18 @@
     "html_handling": "auto-trailing-slash"
   },
 
-  // A temporary address ending in workers.dev. It is useful until the real
-  // domain is attached. Set this to false at launch so the site has one
-  // public address.
+  // The site's real address. Because it is written here, publishing the site
+  // also attaches the domain: Cloudflare creates the DNS record and the
+  // certificate, with nothing to click in the dashboard. The domain has to be
+  // in the same Cloudflare account as the Worker. Keep this the same as `url`
+  // in content/site.yaml.
+  "routes": [
+    { "pattern": "suddenvalleysafecycling.org", "custom_domain": true }
+  ],
+
+  // A second, temporary address ending in workers.dev. It is useful for
+  // checking the site before the domain works. Set this to false at launch so
+  // the site has one public address.
   "workers_dev": true,
 
   // Each pull request gets its own preview address.
