@@ -44,14 +44,16 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 ## Design
 
 - [ ] Replace the placeholder name plate in the header with the SVSC logo (SVG if possible).
-- [ ] Add a share image (the picture shown when a link is posted to Facebook or a group chat).
 - [ ] Route maps: draw a simple map for each route from its GPX file, with a written description.
       Do not publish screenshots of Trailforks.
 
 ## Accessibility
 
-- [ ] Automated accessibility tests pass (`npm run test:a11y`).
-- [ ] A person goes through the main pages using only a keyboard.
+- [ ] Automated accessibility and keyboard tests pass (`npm run test:a11y`).
+- [ ] A person goes through the main pages using only a keyboard. The automated tests check that
+      every link and button can be reached and shows where you are; a person checks that the order
+      makes sense.
+- [ ] Print "Where can I park?" once on a real printer and check that the QR code scans.
 - [ ] A person goes through the main pages with a screen reader (NVDA on Windows, VoiceOver on
       Mac or iPhone), in English and in Spanish.
 - [ ] The pages are readable at 200% zoom and on a small phone.

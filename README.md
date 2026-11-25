@@ -35,7 +35,7 @@ Then open <http://localhost:3000>. English is at `/`, Spanish at `/es/`.
 | `npm run check:launch` | Like `check:content`, but fails if anything is unfinished. Run before going live. |
 | `npm run lint` | Checks the code for common mistakes. |
 | `npm run typecheck` | Checks the code's types. |
-| `npm run test:a11y` | Runs automated accessibility tests against `out/`. Run `npm run build` first. |
+| `npm run test:a11y` | Runs the automated accessibility, keyboard, print and share-image tests against `out/`. Run `npm run build` first. |
 
 To see content marked `draft: true` while you write it, run `SHOW_DRAFTS=1 npm run dev`.
 
@@ -53,8 +53,12 @@ To see content marked `draft: true` while you write it, run `SHOW_DRAFTS=1 npm r
   out of search results.
 - **Search engines.** Each page sets its own title, description and canonical address. The build
   writes `sitemap.xml`, `robots.txt`, structured data (organization, events, FAQ, articles,
-  breadcrumbs), an RSS feed (`/feed.xml`) and a calendar feed (`/calendar.ics`).
-- **Accessibility.** The target is WCAG 2.2 Level AA. Automated tests run on every proposed change.
+  breadcrumbs), an RSS feed (`/feed.xml`), a calendar feed (`/calendar.ics`), and a share image
+  for every page (`/og/`), which is the picture shown when a link is posted.
+- **Accessibility.** The target is WCAG 2.2 Level AA. Automated tests run on every proposed change:
+  accessibility rules, keyboard use (every Tab stop is visible and on screen), and no sideways
+  scrolling on a phone.
+- **Print.** "Where can I park?" prints as a one-page guide with a QR code back to the live page.
 - **Hosting.** Cloudflare Pages. See [docs/hosting.md](docs/hosting.md).
 
 ```text

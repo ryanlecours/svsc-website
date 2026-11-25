@@ -340,7 +340,7 @@
       },
       {
         "name": "reduced-motion",
-        "value": "animation and transition durations 0.01ms, smooth scrolling off",
+        "value": "animation and transition durations 0.01ms (the site never uses smooth scrolling)",
         "purpose": "Applied globally under prefers-reduced-motion: reduce."
       }
     ],
@@ -371,8 +371,7 @@
     },
     "knownGaps": [
       "The \"SVSC\" plate in the header is a stand-in until the real logo file arrives.",
-      "No photos or maps exist yet. Nothing in the system depends on them.",
-      "No share (Open Graph) image exists yet."
+      "No photos or maps exist yet. Nothing in the system depends on them."
     ]
   },
   "components": [

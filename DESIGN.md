@@ -74,6 +74,35 @@ typography:
     fontWeight: 700
     lineHeight: 1.25
     letterSpacing: "0.05em"
+  prose-heading:
+    fontFamily: "Overpass, Arial Narrow, system-ui, sans-serif"
+    fontSize: "clamp(1.55rem, 1.3rem + 1vw, 2rem)"
+    fontWeight: 790
+    lineHeight: 1.15
+    letterSpacing: "-0.01em"
+  road-notice:
+    fontFamily: "Overpass, Arial Narrow, system-ui, sans-serif"
+    fontSize: "clamp(1.5rem, 1.2rem + 1.2vw, 2rem)"
+    fontWeight: 820
+    lineHeight: 1.15
+    letterSpacing: "-0.01em"
+  numeral:
+    fontFamily: "Overpass, Arial Narrow, system-ui, sans-serif"
+    fontSize: "2rem"
+    fontWeight: 850
+    lineHeight: 1.1
+  home-headline:
+    fontFamily: "Overpass, Arial Narrow, system-ui, sans-serif"
+    fontSize: "clamp(2.15rem, 1.25rem + 3.2vw, 3.3rem)"
+    fontWeight: 800
+    lineHeight: 1.03
+    letterSpacing: "-0.022em"
+  home-headline-long:
+    fontFamily: "Overpass, Arial Narrow, system-ui, sans-serif"
+    fontSize: "2.9rem"
+    fontWeight: 800
+    lineHeight: 1.03
+    letterSpacing: "-0.022em"
 rounded:
   paper: "2px"
   decal: "0.3rem"
@@ -196,7 +225,6 @@ The system targets WCAG 2.2 Level AA. Meaning is never carried by color alone: t
 **Known gaps (state them, do not paper over them):**
 - The "SVSC" plate in the header is a stand-in until the real logo file arrives.
 - No photos or maps exist yet. Nothing in the system depends on them.
-- No share (Open Graph) image exists yet.
 
 ## Colors
 
@@ -380,6 +408,12 @@ How much of a route is trail, dirt road and pavement. A 0.95rem pill with a 2px 
 ### Editor notes and draft banner
 - **To-do note:** a 2px dashed Cedar Post border with faint cedar hatching, shown only while the site is a draft.
 - **Draft banner:** a Road-Sign Yellow strip with broad hatching across the top of every page while the site is a draft.
+
+### Share image
+The picture shown when a link to the site is posted. It is drawn at build time (`src/app/og/`), one per page per language, at 1200 by 630: the Sign Green board on the cream page with the routed cream line and four bolts, the name plate, the page title in Overpass 800 (58px to 100px, by length), and a one-line tagline in Road-Sign Yellow. On the home image the second sentence of the headline is yellow and the tagline is cream.
+
+### Printed parking guide
+The Where can I park? page prints as one sheet, on US Letter or A4: dark ink on plain paper, Overpass for the title and the table headings, a ruled table of every parking spot and route, and a QR code back to the live page. It is the one place the system leaves its colors behind, apart from a pale green tint (`--color-forest-100`) on the table head. Sizes are in points (9pt body, 22pt title). The screen layout is hidden in print and the guide is hidden on screen.
 
 ### Focus
 One ring for everything: a 3px Ink outline offset 3px with a 3px Paper Cream halo, so it shows on cream, green and brown. Inside a signboard or any green band it inverts to a cream line with a Board Edge Green halo.

@@ -5,6 +5,7 @@
 import type { Metadata } from "next";
 import { localePath, type Locale } from "@/i18n/config";
 import { getSite } from "@/lib/content/load";
+import { shareImageFile } from "@/lib/routes";
 import { absoluteUrl, siteUrl } from "@/lib/site";
 
 type PageSeo = {
@@ -49,6 +50,14 @@ export function pageMetadata({
 
   const hidden = site.draft || isFallback;
 
+  // The picture shown when this page's link is shared (see src/app/og/).
+  const image = {
+    url: absoluteUrl(`/og/${shareImageFile(locale, path)}`),
+    width: 1200,
+    height: 630,
+    alt: title,
+  };
+
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
@@ -63,12 +72,14 @@ export function pageMetadata({
       siteName: site.name,
       locale: locale === "es" ? "es_US" : "en_US",
       type,
+      images: [image],
       ...(type === "article" && publishedTime ? { publishedTime } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [image.url],
     },
     ...(hidden ? { robots: { index: false, follow: !site.draft } } : {}),
   };
