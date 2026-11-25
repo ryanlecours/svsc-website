@@ -12,7 +12,9 @@ looked at by a second person before it goes live.
    fails with a message that names the file and the problem. Fix it and the checks run again.
 4. The pull request gets a **preview link**: a private copy of the site with your change in it.
    Look at it.
-5. A reviewer approves, the change is merged, and the live site rebuilds within a few minutes.
+5. Claude, an AI assistant, reads the change and leaves a comment with notes. Treat them as
+   suggestions from a careful reader. It can be wrong, and it does not decide anything.
+6. A reviewer approves, the change is merged, and the live site rebuilds within a few minutes.
 
 ## How to edit a file in the browser
 
