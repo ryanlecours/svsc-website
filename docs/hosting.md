@@ -36,7 +36,8 @@ If the build fails because of the Node.js version, add a build variable named `N
 the value `22`.
 
 Cloudflare then builds and publishes the site every time `main` changes. The first deployment is
-reachable at a temporary address ending in `workers.dev`.
+reachable at the site's domain (see [The domain](#the-domain)) and at a temporary address ending
+in `workers.dev`.
 
 ## Preview links on pull requests
 
@@ -60,11 +61,20 @@ The site needs to know its own public address to write correct links for search 
 The site's address is **suddenvalleysafecycling.org**. It is registered at Cloudflare, so its DNS
 is already in the same account as the Worker.
 
-1. Open the Worker and go to the **Domains** tab.
-2. Add `suddenvalleysafecycling.org` as a custom domain, for production. Cloudflare creates the
-   DNS record for you.
-3. Optional: add `www.suddenvalleysafecycling.org` as well, then add a redirect rule that sends
-   the `www` address to the address without it, so the site has one address.
+The domain is written in `wrangler.jsonc` (the `routes` setting), so there is nothing to click.
+The first time Cloudflare publishes the site, it attaches the domain, creates the DNS record and
+issues the certificate. The certificate can take a few minutes.
+
+To check it, open the Worker, then **Settings**, then **Domains & Routes**. The domain should be
+listed there.
+
+If a build fails with a message about the domain or its zone, the domain is not in the Cloudflare
+account that owns the Worker. Move the domain into that account, or remove the `routes` setting
+and attach the domain by hand under **Domains & Routes**.
+
+Optional: to make `www.suddenvalleysafecycling.org` work too, add a DNS record for `www` (type
+`AAAA`, value `100::`, proxied) and a redirect rule that sends the `www` address to the address
+without it. The site then still has one address.
 
 Until the site is launched, the pages ask search engines not to list them, so it is safe to connect
 the domain early.
@@ -112,8 +122,8 @@ tests use it too.
 
 ## Files Cloudflare reads
 
-- `wrangler.jsonc`: where the built files are, what to show for a missing page, and whether
-  preview addresses are allowed.
+- `wrangler.jsonc`: where the built files are, what to show for a missing page, the site's domain,
+  and whether preview addresses are allowed.
 - `public/_headers`: security and caching headers.
 - `out/404.html`: shown for any address that does not exist. Next.js writes it during the build.
 
