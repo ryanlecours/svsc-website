@@ -61,6 +61,10 @@ To see content marked `draft: true` while you write it, run `SHOW_DRAFTS=1 npm r
 - **Print.** "Where can I park?" prints as a one-page guide with a QR code back to the live page.
 - **Hosting.** Cloudflare Workers, serving the built files. The settings are in `wrangler.jsonc`.
   See [docs/hosting.md](docs/hosting.md).
+- **Review.** A change reaches `main` only through a pull request whose checks pass. Claude, an AI
+  assistant, also reads each pull request and leaves a comment with notes. The notes are
+  suggestions: a person decides what is merged. The instructions it follows are in
+  `.github/workflows/claude-review.yml`.
 
 ```text
 content/            Everything the site says. Editors work here.
