@@ -72,6 +72,9 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       secret.
 - [x] Turn on branch protection for `main`: pull request required, checks must pass.
 - [ ] Once a second person can approve changes, also require one approval on `main`.
+- [ ] Set up sign-in for the editor at /admin: register the GitHub OAuth app and add
+      `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` to the Worker (see
+      [editor-setup.md](editor-setup.md)). Then save a test entry.
 - [ ] Fill in `.github/CODEOWNERS` with the real team names.
 - [ ] Turn on secret scanning with push protection, and Dependabot alerts.
 - [ ] Move the Claude review to an account SVSC controls. Its `CLAUDE_CODE_OAUTH_TOKEN` secret

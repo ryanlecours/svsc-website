@@ -36,3 +36,20 @@ test("feeds are served as files", async ({ request }) => {
     expect((await request.get(path)).status(), path).toBe(200);
   }
 });
+
+test("the editor page is served and kept out of search engines", async ({ request }) => {
+  const response = await request.get("/admin/");
+  expect(response.status()).toBe(200);
+  expect(await response.text()).toContain('name="robots" content="noindex, nofollow"');
+  expect((await request.get("/admin/config.yml")).status()).toBe(200);
+});
+
+test("editor sign-in refuses a return from GitHub that it did not start", async ({ request }) => {
+  // worker/index.ts. Without the cookie set at the start of sign-in, no code
+  // is ever traded for a token.
+  const response = await request.get("/oauth/callback?code=made-up&state=made-up");
+  expect(response.status()).toBe(400);
+  const text = await response.text();
+  expect(text).toContain("authorization:github:error");
+  expect(text).not.toContain("token");
+});

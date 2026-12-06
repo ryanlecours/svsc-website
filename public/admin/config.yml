@@ -1,0 +1,236 @@
+# Settings for the editor at /admin (Decap CMS, https://decapcms.org/docs/).
+#
+# The editor writes the same files a person would write by hand in content/,
+# so CONTRIBUTING.md and the content check still apply. If you add or rename a
+# field in src/lib/content/schemas.ts, change it here too.
+
+backend:
+  name: github
+  repo: ryanlecours/svsc-website
+  branch: main
+  # Sign-in runs on this site (worker/index.ts). base_url is set to the
+  # address the editor is opened on, in admin/index.html.
+  auth_endpoint: oauth/auth
+  auth_scope: public_repo
+  # Volunteers without write access to the repository can still propose
+  # changes: the editor makes a copy (a "fork") for them and opens the pull
+  # request from it.
+  open_authoring: true
+  commit_messages:
+    create: "Add {{collection}}: {{slug}}"
+    update: "Update {{collection}}: {{slug}}"
+    delete: "Remove {{collection}}: {{slug}}"
+
+# Every change becomes a pull request. It gets the usual checks, preview link
+# and review, and goes live only when it is merged.
+publish_mode: editorial_workflow
+
+# The editor's own buttons and menus, in English.
+locale: en
+
+site_url: https://suddenvalleysafecycling.org
+display_url: https://suddenvalleysafecycling.org
+logo_url: /icon.svg
+
+# Required by the editor. No collection below has a picture field, so nothing
+# is uploaded. Photos need consent first (CONTRIBUTING.md).
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+# Long texts come as a pair of files: name.en.md and name.es.md.
+i18n:
+  structure: multiple_files
+  locales: [en, es]
+  default_locale: en
+
+collections:
+  # ---------------------------------------------------------------------------
+  - name: updates
+    label: Updates
+    label_singular: Update
+    description: >-
+      News for the Updates page, for example a County decision or a meeting
+      result. Facts first, and every update needs at least one source link.
+      Write the English first. The Spanish tab is optional: if you leave it
+      empty, the Spanish site shows the English until someone translates it.
+    folder: content/updates
+    extension: md
+    format: frontmatter
+    create: true
+    i18n: true
+    identifier_field: title
+    # The file name: the date, then the title, for example
+    # 2027-01-20-county-parks-meeting.en.md
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}}: {{title}}"
+    sortable_fields: [date, title]
+    fields:
+      - name: title
+        label: Title
+        hint: A short headline that says what happened.
+        widget: string
+        i18n: true
+      - name: date
+        label: Date
+        hint: The day it happened.
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
+        time_format: false
+        picker_utc: true
+        i18n: duplicate
+      - name: summary
+        label: One-sentence summary
+        hint: Shown in lists of updates. Keep it under 240 characters.
+        widget: text
+        i18n: true
+        pattern: ['^[\s\S]{1,240}$', "Keep the summary under 240 characters."]
+      - name: sources
+        label: Sources
+        label_singular: source
+        hint: Every update needs at least one. In Spanish, you can add "(en inglés)" to a label.
+        widget: list
+        min: 1
+        i18n: true
+        summary: "{{fields.label}}"
+        fields:
+          - { name: label, label: Name of the source, widget: string }
+          - { name: url, label: Web address, widget: string, pattern: ['^https?://\S+$', "Start with https://"] }
+      - name: nextDecision
+        label: Next decision
+        hint: Optional. A decision or deadline that is coming up.
+        widget: object
+        required: false
+        collapsed: true
+        i18n: true
+        fields:
+          - name: date
+            label: Date
+            widget: datetime
+            format: YYYY-MM-DD
+            date_format: YYYY-MM-DD
+            time_format: false
+            picker_utc: true
+            required: false
+          - { name: text, label: What happens then, widget: string, required: false }
+      - name: translation
+        label: Spanish review
+        hint: >-
+          Spanish side only, and only for a fluent speaker: choose "reviewed" once
+          you have checked the Spanish text. Until then the Spanish page shows a
+          "pending review" tag. Leave this empty on the English side.
+        widget: select
+        options: [reviewed]
+        required: false
+        i18n: true
+      - name: draft
+        label: Keep hidden on the site for now
+        widget: boolean
+        default: false
+        required: false
+        i18n: duplicate
+      - name: body
+        label: The update
+        hint: >-
+          Write for a neighbor who knows nothing about SVSC. Say what was decided,
+          by whom and when.
+        widget: markdown
+        buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
+        editor_components: []
+        i18n: true
+
+  # ---------------------------------------------------------------------------
+  - name: events
+    label: Events
+    label_singular: Event
+    description: >-
+      Work parties, meetings and deadlines for the calendar. Past events move
+      to the archive on their own. Each text has an English box and an optional
+      Spanish box.
+    folder: content/events
+    extension: yaml
+    format: yaml
+    create: true
+    identifier_field: title.en
+    slug: "{{year}}-{{month}}-{{day}}-{{fields.title.en}}"
+    summary: "{{date}}: {{title.en}}"
+    sortable_fields: [date]
+    fields:
+      - name: title
+        label: Title
+        widget: object
+        fields:
+          - { name: en, label: English, widget: string, hint: 'For example, "Work party on Rufus Creek".' }
+          - { name: es, label: Spanish, widget: string, required: false }
+      - name: kind
+        label: Kind of event
+        widget: select
+        options:
+          - { label: Work party, value: work-party }
+          - { label: SVSC meeting, value: svsc-meeting }
+          - { label: Public meeting, value: public-meeting }
+          - { label: Deadline, value: deadline }
+          - { label: Community event, value: community }
+      - name: date
+        label: Date
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
+        time_format: false
+        picker_utc: true
+      - name: startTime
+        label: Start time
+        hint: Leave both times empty for an all-day event or a deadline.
+        widget: datetime
+        format: HH:mm
+        date_format: false
+        time_format: HH:mm
+        required: false
+      - name: endTime
+        label: End time
+        widget: datetime
+        format: HH:mm
+        date_format: false
+        time_format: HH:mm
+        required: false
+      - name: place
+        label: Where
+        widget: object
+        required: false
+        fields:
+          - { name: en, label: English, widget: string, required: false, hint: 'For example, "Meet at the Lookout Mountain trailhead lot".' }
+          - { name: es, label: Spanish, widget: string, required: false }
+      - name: meetingUrl
+        label: Online meeting link
+        widget: string
+        required: false
+        pattern: ['^(https?://\S+)?$', "Start with https://"]
+      - name: purpose
+        label: What is it for?
+        widget: object
+        fields:
+          - { name: en, label: English, widget: text }
+          - { name: es, label: Spanish, widget: text, required: false }
+      - name: howToTakePart
+        label: How to take part
+        widget: object
+        required: false
+        fields:
+          - { name: en, label: English, widget: text, required: false, hint: 'For example, "Bring gloves, water and sturdy shoes. Tools are provided."' }
+          - { name: es, label: Spanish, widget: text, required: false }
+      - name: agendaUrl
+        label: Official agenda or record
+        widget: string
+        required: false
+        pattern: ['^(https?://\S+)?$', "Start with https://"]
+      - name: tentative
+        label: The date or time is not settled yet
+        hint: Shows a "Tentative" tag.
+        widget: boolean
+        default: false
+        required: false
+      - name: draft
+        label: Keep hidden on the site for now
+        widget: boolean
+        default: false
+        required: false

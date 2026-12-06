@@ -52,8 +52,31 @@ function rel(file: string): string {
   return path.relative(CONTENT_DIR, file).split(path.sep).join("/");
 }
 
+/**
+ * Leaves out empty answers, so an optional box someone typed in and then
+ * cleared ("" in the file, which the editor at /admin can write) counts as
+ * not filled in. A required box left empty is still reported as missing.
+ */
+export function dropBlanks(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(dropBlanks);
+  if (value && typeof value === "object" && !(value instanceof Date)) {
+    const kept: Record<string, unknown> = {};
+    for (const [key, inner] of Object.entries(value)) {
+      const cleaned = dropBlanks(inner);
+      const blank =
+        cleaned === null ||
+        cleaned === undefined ||
+        (typeof cleaned === "string" && cleaned.trim() === "") ||
+        (typeof cleaned === "object" && !Array.isArray(cleaned) && Object.keys(cleaned).length === 0);
+      if (!blank) kept[key] = cleaned;
+    }
+    return kept;
+  }
+  return value;
+}
+
 function validate<S extends z.ZodType>(schema: S, data: unknown, file: string): z.infer<S> {
-  const result = schema.safeParse(data);
+  const result = schema.safeParse(dropBlanks(data));
   if (result.success) return result.data;
   const issues = result.error.issues.map((issue) => {
     const where = issue.path.length ? issue.path.join(".") : "(top of file)";
@@ -128,7 +151,7 @@ function readDoc<S extends z.ZodType>(
   const en = path.join(CONTENT_DIR, dir, `${slug}.en.md`);
   const es = path.join(CONTENT_DIR, dir, `${slug}.es.md`);
   if (!fs.existsSync(en)) return null;
-  const hasSpanish = fs.existsSync(es);
+  const hasSpanish = fs.existsSync(es) && !isPlaceholder(es);
   if (locale === "es" && hasSpanish) {
     return { slug, ...readMarkdown(es, schema), lang: "es", fallback: false, hasSpanish };
   }
@@ -139,6 +162,25 @@ function readDoc<S extends z.ZodType>(
     fallback: locale === "es",
     hasSpanish,
   };
+}
+
+/**
+ * The editor at /admin always saves a Spanish file next to the English one.
+ * When nobody has written the Spanish yet, that file has no title and no
+ * text. It is treated as missing, so the Spanish site shows the English.
+ */
+export function isPlaceholder(file: string): boolean {
+  let parsed: matter.GrayMatterFile<string>;
+  try {
+    parsed = matter(fs.readFileSync(file, "utf8"), {
+      engines: { yaml: (s: string) => YAML.parse(s) as object },
+    });
+  } catch {
+    return false; // A broken file is reported by readMarkdown.
+  }
+  const title = (parsed.data as { title?: unknown }).title;
+  const noTitle = title === undefined || title === null || String(title).trim() === "";
+  return noTitle && parsed.content.trim() === "";
 }
 
 function listSlugs(dir: string): string[] {
