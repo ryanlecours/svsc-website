@@ -85,29 +85,50 @@ At launch, set `workers_dev` to `false` in `wrangler.jsonc`. That switches off t
 ## The nightly rebuild
 
 The calendar decides what is "coming up" at build time, so the site should rebuild once a day.
+Deploy hooks only work once the repository is connected (see [Connect the repository](#connect-the-repository)).
 
-1. Open the Worker, then **Settings**, then **Builds**, then **Deploy Hooks**. Create a hook for
-   the `main` branch and copy its address.
-2. In this repository on GitHub, open **Settings**, then **Secrets and variables**, then
-   **Actions**. Add a secret named `CLOUDFLARE_DEPLOY_HOOK` whose value is the hook's address.
+1. In the Cloudflare dashboard, go to **Workers & Pages** and open the `svsc-website` Worker.
+2. Open **Settings**, then **Builds**, then **Deploy Hooks**.
+3. Enter a name such as `nightly-rebuild`, choose the `main` branch, and select **Create**.
+4. Copy the address it shows. It looks like
+   `https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/...`.
+5. In this repository on GitHub, open **Settings**, then **Secrets and variables**, then
+   **Actions**, and select **New repository secret**.
+6. Name it `CLOUDFLARE_DEPLOY_HOOK`, paste the address as the value, and select **Add secret**.
+7. Check it: on GitHub, open **Actions**, then **Nightly rebuild**, then **Run workflow**. The run
+   should show the step "Ask Cloudflare to rebuild the site" as done, not skipped, and a new build
+   should appear in the Worker's build history marked as started by a deploy hook.
 
-The workflow in `.github/workflows/nightly-rebuild.yml` does the rest. Treat the hook's address
-like a password: anyone who has it can start a build.
+The workflow in `.github/workflows/nightly-rebuild.yml` does the rest. Until the secret exists, the
+workflow still finishes without an error but shows a warning that no rebuild was requested.
+
+Treat the hook's address like a password: anyone who has it can start a build. If it leaks, delete
+the hook in Cloudflare, create a new one, and replace the secret.
 
 ## Email at the domain
 
-In the Cloudflare dashboard, go to **Compute**, then **Email Service**, then **Email Routing**.
+All of these steps are in the Cloudflare dashboard, under **Compute**, then **Email Service**, then
+**Email Routing**.
 
-1. Add the SVSC Gmail address as a destination address, and click the link in the verification
-   email Cloudflare sends to it.
-2. Create a routing rule that sends an address such as `hello@suddenvalleysafecycling.org` to that
-   destination.
-3. Test it by sending a message from a different email account.
+1. **Add the inbox.** Open **Destination Addresses** and add the SVSC Gmail address. Cloudflare
+   sends a verification email to it: open it and select **Verify email address**. Rules that point
+   to an unverified address stay switched off.
+2. **Turn on routing for the domain.** Select **Onboard Domain** and choose
+   suddenvalleysafecycling.org. Cloudflare adds the mail records (MX, SPF and DKIM) to the domain's
+   DNS for you. The domain has no other email provider, so nothing needs to be removed first.
+3. **Create the address.** Open **Routing Rules**, select **Create routing rule**, enter `hello`
+   (or the name SVSC prefers) as the email pattern, choose **Send to an email** as the action and
+   the Gmail address as the destination, then **Save**. Do this right after step 2: once the domain
+   receives mail, mail to an address with no rule is rejected.
+4. Optional: turn on the **Catch-all rule** to the same inbox, so a mistyped address still arrives.
+5. **Test it** by sending a message from a different email account (not the Gmail itself), and
+   check the spam folder if it does not show up.
+6. Once it works, change `contactEmail` in `content/site.yaml` to the new address.
 
 Two things to know:
 
 - Forwarding only receives. A reply still goes out from the Gmail address, not from the domain.
-- The site keeps showing the Gmail address until forwarding is set up and tested.
+- The site keeps showing the Gmail address until step 6.
 
 ## Trying the site the way Cloudflare serves it
 

@@ -64,7 +64,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 
 - [ ] Connect the repository to Cloudflare Workers (see [hosting.md](hosting.md)).
 - [ ] Turn on preview builds, so each pull request gets a preview link.
-- [ ] After the first deployment, check that suddenvalleysafecycling.org shows the site. The
+- [x] After the first deployment, check that suddenvalleysafecycling.org shows the site. The
       domain is set in `wrangler.jsonc`, so Cloudflare attaches it without a dashboard step.
 - [x] Set `url` in `content/site.yaml` to the real address.
 - [ ] Set up email forwarding so an address at the domain reaches the SVSC inbox.
