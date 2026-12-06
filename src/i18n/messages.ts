@@ -175,6 +175,9 @@ const en = {
     upcoming: "Coming up",
     past: "Past events",
     none: "Nothing is scheduled yet. Check back soon.",
+    photoAlt:
+      "A group of volunteers and a dog, seen from behind, walk up a dirt trail through green forest toward the day's work.",
+    photoCaption: "Walking in at a Bottoms Up trail day. Dogs help too.",
     subscribe: "Subscribe to this calendar",
     subscribeHint:
       "Adds SVSC events to the calendar on your phone or computer and keeps them up to date.",
@@ -199,6 +202,9 @@ const en = {
     description:
       "What Sudden Valley Safe Cycling is working on, from a pumptrack and new trails to safer crossings on Lake Louise Road, with the current status of each project.",
     lead: "Every project shows where it stands. An idea is something people have suggested. A proposal has been formally put forward. Neither is a promise.",
+    photoAlt:
+      "A few volunteers, small among tall mossy trees, carry buckets and tools along a muddy trail.",
+    photoCaption: "Alongside these projects, volunteers keep up the trails. This is a trail day on Bottoms Up.",
     status: "Status",
     where: "Where",
     involved: "Who is involved",
@@ -429,6 +435,9 @@ const es: Messages = {
     upcoming: "Lo que viene",
     past: "Eventos pasados",
     none: "Todavía no hay nada programado. Vuelve pronto.",
+    photoAlt:
+      "Un grupo de personas voluntarias y un perro, vistos de espaldas, suben por un sendero de tierra entre el bosque verde hacia el trabajo del día.",
+    photoCaption: "Llegando a una jornada de trabajo en Bottoms Up. Los perros también ayudan.",
     subscribe: "Suscríbete a este calendario",
     subscribeHint:
       "Agrega los eventos de SVSC al calendario de tu teléfono o computadora y los mantiene al día.",
@@ -453,6 +462,10 @@ const es: Messages = {
     description:
       "En qué trabaja Sudden Valley Safe Cycling, desde un pumptrack y nuevos senderos hasta cruces más seguros en Lake Louise Road, con la etapa actual de cada proyecto.",
     lead: "Cada proyecto muestra en qué etapa está. Una idea es algo que la gente ha sugerido. Una propuesta ya se presentó formalmente. Ninguna de las dos es una promesa.",
+    photoAlt:
+      "Varias personas voluntarias, pequeñas entre árboles altos cubiertos de musgo, llevan cubetas y herramientas por un sendero lodoso.",
+    photoCaption:
+      "Además de estos proyectos, el voluntariado cuida los senderos. Esta es una jornada de trabajo en Bottoms Up.",
     status: "Etapa",
     where: "Dónde",
     involved: "Quiénes participan",

@@ -37,6 +37,8 @@ SVSC is the official maintainer of these trails. Each name links to the trail's 
 
 To report trail work that is needed, on these trails or any other, use [Trailforks](https://www.trailforks.com/). Find the trail on the Trailforks website or app and add a trail report, for example for a downed tree or a washout.
 
+![A close view of rocks fitted together across a muddy dip in a trail. Two volunteers' boots stand at the far edge.](/images/trail-rock-armoring.jpg "Rock set into a soft spot on Cougar Ridge.")
+
 ## Who we are
 
 SVSC is run by volunteers.
@@ -49,6 +51,8 @@ Anyone can take part. SVSC is an SVCA club, and SVCA's [list of groups and clubs
 
 - **Meetings.** SVSC meets on the first Monday of the month at 7 PM at El Agave. Everyone is welcome, whatever part of our work interests you.
 - **How to join.** Come to a meeting or a [work party](/get-involved/#work-parties), or write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com) and ask to be added to our updates.
+
+![A volunteer in a plaid shirt and a cap smooths fresh dirt on a forest trail with a wide rake. The cap hides their face.](/images/work-party-raking.jpg "Raking a fresh stretch of Bottoms Up at a trail day.")
 
 > TODO: SVSC to add El Agave's address, and to say how decisions are made, for example by consensus or a vote, and who can vote. Then add the meetings to the calendar.
 

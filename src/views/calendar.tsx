@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DateLeaf, JsonLd, Tag } from "@/components/bits";
+import { DateLeaf, JsonLd, Photo, Tag } from "@/components/bits";
 import { PageHeader } from "@/components/page-header";
 import { t, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/messages";
@@ -69,6 +69,13 @@ export function CalendarView({ locale }: { locale: Locale }) {
             </a>
           </p>
         </section>
+
+        <Photo
+          src="/images/work-party-walking-in.jpg"
+          alt={m.calendar.photoAlt}
+          caption={m.calendar.photoCaption}
+          className="mt-16 max-w-[44rem]"
+        />
 
         {past.length ? (
           <section aria-labelledby="past" className="mt-16 max-w-[52rem]">

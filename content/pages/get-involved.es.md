@@ -19,6 +19,8 @@ Recibe las novedades de SVSC por correo electrónico. Escribe a [svsafecycling@g
 
 En las jornadas de trabajo se construyen y se cuidan los senderos. Las próximas aparecen en el [calendario](/calendar/), con el lugar, la tarea y lo que hay que llevar.
 
+![Vistas de lejos entre los árboles, unas seis personas voluntarias trabajan repartidas en una ladera de tierra, cavando y rastrillando un tramo nuevo de sendero.](/images/work-party-hillside.jpg "Muchas manos en un tramo nuevo durante una jornada de trabajo en Bottoms Up.")
+
 > TODO: SVSC debe agregar qué puede esperar alguien que viene por primera vez: herramientas, edad mínima, accesibilidad y cómo inscribirse.
 
 ## Opina sobre Lake Louise Road {#speak-up}
