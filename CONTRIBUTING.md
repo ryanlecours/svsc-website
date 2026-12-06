@@ -133,7 +133,9 @@ involved? What can the public do? Where can I read more?
 2. Make it small before you upload it: 1600 pixels wide and 1067 tall (a 3:2 shape), saved as a
    JPG, plus a second copy 800 wide whose name ends in `-800`. For example `trail-day.jpg` and
    `trail-day-800.jpg`. Use lowercase letters, numbers and hyphens in the name. Saving a fresh
-   copy this way also removes the hidden location data that phones add.
+   copy this way also removes the hidden location data that phones add. The photo app on most
+   computers can do this (Preview on a Mac, Photos on Windows). If you get stuck, do not upload
+   the original. Write to svsafecycling@gmail.com and someone will resize it for you.
 3. Upload both files to `public/images/`.
 4. In a page (a `.md` file), put the photo on a line of its own:
 

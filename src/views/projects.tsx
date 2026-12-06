@@ -58,7 +58,7 @@ export function ProjectsIndexView({ locale }: { locale: Locale }) {
         </ul>
 
         <Photo
-          src="/images/work-party-crew-in-forest.jpg"
+          src="/images/trail-bottoms-up.jpg"
           alt={m.projects.photoAlt}
           caption={m.projects.photoCaption}
           className="mt-14 max-w-[44rem]"

@@ -211,8 +211,8 @@ const en = {
       "What Sudden Valley Safe Cycling is working on, from a pumptrack and new trails to safer crossings on Lake Louise Road, with the current status of each project.",
     lead: "Every project shows where it stands. An idea is something people have suggested. A proposal has been formally put forward. Neither is a promise.",
     photoAlt:
-      "A few volunteers, small among tall mossy trees, carry buckets and tools along a muddy trail.",
-    photoCaption: "Alongside these projects, volunteers keep up the trails. This is a trail day on Bottoms Up.",
+      "A smooth dirt trail curves in a wide banked turn around a mossy mound, under tall dark trees.",
+    photoCaption: "Alongside these projects, volunteers keep up trails like this one, Bottoms Up.",
     status: "Status",
     where: "Where",
     involved: "Who is involved",
@@ -479,9 +479,8 @@ const es: Messages = {
       "En qué trabaja Sudden Valley Safe Cycling, desde un pumptrack y nuevos senderos hasta cruces más seguros en Lake Louise Road, con la etapa actual de cada proyecto.",
     lead: "Cada proyecto muestra en qué etapa está. Una idea es algo que la gente ha sugerido. Una propuesta ya se presentó formalmente. Ninguna de las dos es una promesa.",
     photoAlt:
-      "Varias personas voluntarias, pequeñas entre árboles altos cubiertos de musgo, llevan cubetas y herramientas por un sendero lodoso.",
-    photoCaption:
-      "Además de estos proyectos, el voluntariado cuida los senderos. Esta es una jornada de trabajo en Bottoms Up.",
+      "Un sendero liso de tierra traza una curva amplia e inclinada alrededor de un montículo cubierto de musgo, bajo árboles altos y oscuros.",
+    photoCaption: "Además de estos proyectos, el voluntariado cuida senderos como este, Bottoms Up.",
     status: "Etapa",
     where: "Dónde",
     involved: "Quiénes participan",
