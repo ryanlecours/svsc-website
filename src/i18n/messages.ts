@@ -33,6 +33,7 @@ const en = {
     blurb:
       "An official Sudden Valley club of volunteers working on recreation, access and safety in and around Sudden Valley, Washington.",
     contact: "Contact",
+    follow: "Follow SVSC",
     find: "Find your way",
     site: "About this site",
     updates: "Updates",
@@ -283,6 +284,7 @@ const es: Messages = {
     blurb:
       "Un club oficial de Sudden Valley, formado por voluntarios, que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.",
     contact: "Contacto",
+    follow: "Sigue a SVSC",
     find: "Encuentra tu camino",
     site: "Sobre este sitio",
     updates: "Novedades",

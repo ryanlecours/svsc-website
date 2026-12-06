@@ -3,7 +3,7 @@ title: About SVSC
 seoTitle: About Sudden Valley Safe Cycling (SVSC)
 description: Sudden Valley Safe Cycling is an official Sudden Valley club, a volunteer group focused on recreation, access and safety in and around Sudden Valley, Washington.
 lead: Sudden Valley Safe Cycling (SVSC) is an official Sudden Valley club, a volunteer group focused on recreation opportunities, access and safety in and around Sudden Valley.
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 
 ## What we do
@@ -12,7 +12,11 @@ We work on projects like trails and safer crossings, hold work parties, and shar
 
 See [what we are working on](/projects/) and [what is coming up](/calendar/).
 
-> TODO: SVSC to add its mission in two or three sentences.
+## Our mission
+
+We want more ways to enjoy the outdoors in and around Sudden Valley, and safer ways to get there. We work with neighbors, the Sudden Valley Community Association (SVCA), Whatcom County and other groups on trails, crossings and access, and we share clear, checked information so everyone can plan their visit.
+
+> TODO: Proposed mission wording, drafted from how SVSC describes itself elsewhere on this site. SVSC to approve or rewrite it, then delete this note.
 
 ## An official Sudden Valley club
 
@@ -31,11 +35,19 @@ To report trail work that is needed, on these trails or any other, use [Trailfor
 
 ## Who we are
 
-> TODO: SVSC to add the steering committee: names, roles and a short bio for each person who wants to be listed.
+SVSC is run by volunteers who live in and around Sudden Valley. A small steering committee keeps the projects moving between meetings.
+
+> TODO: SVSC to confirm that it has a steering committee and who is on it. For each person who agrees to be listed, add their name, role and a one or two sentence bio to content/people.yaml. List only people who have said yes.
 
 ## How SVSC works
 
-> TODO: SVSC to describe how decisions are made, when meetings happen, and how someone joins.
+Anyone can take part. SVCA says its clubs are free to join and open to all ages, and SVSC is no different: you do not need a bike, a membership or any experience.
+
+- **Meetings.** SVCA's club list says SVSC meets on the first Monday of the month at 7 PM at El Agave. Meetings are open to anyone who wants to come.
+- **How decisions are made.** Members talk ideas through at meetings and by email, and the steering committee follows up on what is agreed.
+- **How to join.** Come to a meeting or a [work party](/get-involved/#work-parties), or write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com) and ask to be added to our updates.
+
+> TODO: SVSC to confirm the meeting day, time and place (and add El Agave's address), and to say how decisions are really made, for example by consensus or a vote, and who can vote. The lines above about decisions, the steering committee and meetings being open to anyone are guesses. Then add the meetings to the calendar.
 
 ## SVSC and other organizations
 

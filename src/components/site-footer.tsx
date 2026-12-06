@@ -24,6 +24,24 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               {site.contactEmail}
             </a>
           </p>
+          {/* Social links appear only once they are filled in, in content/site.yaml. */}
+          {(site.social?.instagram || site.social?.facebook) && (
+            <p className="mt-5">
+              <span className="font-display block text-[0.95rem] font-bold">{m.footer.follow}</span>
+              <span className="flex flex-wrap gap-x-5 gap-y-1">
+                {site.social?.instagram && (
+                  <a href={site.social.instagram} className={link} rel="me">
+                    Instagram
+                  </a>
+                )}
+                {site.social?.facebook && (
+                  <a href={site.social.facebook} className={link} rel="me">
+                    Facebook
+                  </a>
+                )}
+              </span>
+            </p>
+          )}
         </div>
 
         <nav aria-label={m.footer.find}>
