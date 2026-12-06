@@ -10,6 +10,8 @@ updated: 2026-12-06
 
 We work on projects like trails and safer crossings, hold work parties, and share reliable information about parking and getting to the trails. When a decision about roads or recreation affects Sudden Valley, we show up, listen, and say what we think.
 
+![Two volunteers dig a new stretch of trail on a steep, ferny hillside under tall trees. They are seen from above with their heads down.](/images/trail-work-cougar-ridge.jpg "Trail work on Cougar Ridge.")
+
 See [what we are working on](/projects/) and [what is coming up](/calendar/).
 
 ## Our mission
@@ -28,6 +30,8 @@ SVSC is the official maintainer of these trails. Each name links to the trail's 
 
 - [Bottoms Up](https://www.trailforks.com/trails/bottoms-up-162512/)
 - [Cougar Ridge](https://www.trailforks.com/trails/cougar-ridge-50246/)
+
+![A trail sign lying on the forest floor next to a cordless drill, ready to be put up. It reads "Bottoms Up, adopted by Sudden Valley Safe Cycling" and shows the round SVSC logo, a smiling face with a bicycle for eyes.](/images/trail-sign-bottoms-up.jpg "The Bottoms Up trail sign, about to go up at the March 2025 trail day.")
 
 > TODO: SVSC to add the other trails it maintains, say in words where each one is, and say who SVSC maintains them for or with, for example under a trail adoption agreement.
 

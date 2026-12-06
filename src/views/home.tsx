@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Contours, DateLeaf, JsonLd, PlankLink, Tag } from "@/components/bits";
+import { Contours, DateLeaf, JsonLd, Photo, PlankLink, Tag } from "@/components/bits";
 import { localePath, t, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/messages";
 import {
@@ -263,6 +263,27 @@ export function HomeView({ locale }: { locale: Locale }) {
           </ul>
         </div>
       </section>
+
+      {/* A few photos of the trails and the work. */}
+      {home.photos.length > 0 && (
+        <section className="wrap pb-20 lg:pb-28" aria-labelledby="photos-title">
+          <h2 id="photos-title" className="section-title">
+            {m.home.photosTitle}
+          </h2>
+          <ul className="mt-8 grid gap-6 md:grid-cols-3">
+            {home.photos.map((photo) => (
+              <li key={photo.src}>
+                <Photo
+                  src={photo.src}
+                  alt={t(locale, photo.alt)}
+                  caption={t(locale, photo.caption)}
+                  className="h-full"
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* The close: come take part. */}
       <section className="on-green relative isolate overflow-hidden bg-forest-700 text-cream-50">

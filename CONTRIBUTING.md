@@ -125,6 +125,27 @@ Copy an existing file in `content/projects/`. Answer the same six questions on e
 What is proposed or happening? Where is it? What is its current status? Who is responsible or
 involved? What can the public do? Where can I read more?
 
+### Add a photo
+
+1. Pick a photo where nobody can be recognized (people seen from behind or far away, hands, tools,
+   the trail itself). If a face can be recognized, get that person's yes first, or a parent's yes
+   for a child.
+2. Make it small before you upload it: 1600 pixels wide and 1067 tall (a 3:2 shape), saved as a
+   JPG, plus a second copy 800 wide whose name ends in `-800`. For example `trail-day.jpg` and
+   `trail-day-800.jpg`. Use lowercase letters, numbers and hyphens in the name. Saving a fresh
+   copy this way also removes the hidden location data that phones add.
+3. Upload both files to `public/images/`.
+4. In a page (a `.md` file), put the photo on a line of its own:
+
+   ```markdown
+   ![What the photo shows, for someone who cannot see it.](/images/trail-day.jpg "A short caption.")
+   ```
+
+   Write the description and caption in the page's language. The homepage photos are listed in
+   `content/home.yaml` instead, with an English and a Spanish line for each.
+
+Do not upload original, full-size photos. Keep those somewhere else.
+
 ### Leave a note for other editors
 
 Start a quoted line with `TODO:` and it becomes a visible "to do" note on the draft site. These

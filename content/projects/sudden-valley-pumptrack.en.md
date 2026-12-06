@@ -10,6 +10,8 @@ updated: 2026-12-06
 
 A pumptrack is a short loop of dirt or paved rollers and banked turns. Riders keep moving by pushing down and pulling up with their body, "pumping" instead of pedaling. It is a fun, low-risk place for kids and adults to build skills on bikes, scooters, skateboards and balance bikes, and it fits in a small space.
 
+![Three small children in helmets ride balance bikes around a low mound of sand inside a wooden frame, a tiny homemade pumptrack.](/images/kids-mini-pumptrack.jpg "Kids riding a homemade mini pumptrack in Sudden Valley.")
+
 ## What is proposed?
 
 SVSC would like a pumptrack in Sudden Valley, so neighbors have a place to ride and practice without driving to a trailhead.

@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import { localePath, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/messages";
 import { getSite } from "@/lib/content/load";
+import { Photo } from "@/components/bits";
 
 type HastNode = {
   type: string;
@@ -51,6 +52,21 @@ function components(locale: Locale): Components {
         return <Link href={localePath(locale, href)}>{children}</Link>;
       }
       return <a href={href}>{children}</a>;
+    },
+
+    // A photo: `![What the photo shows](/images/name.jpg "Caption")`.
+    // The words in the square brackets are read aloud to people who cannot
+    // see the photo, so describe what is in it. The caption is optional.
+    img({ src, alt = "", title }) {
+      if (typeof src !== "string") return null;
+      return <Photo src={src} alt={alt} caption={title} />;
+    },
+
+    // A photo on a line of its own must not sit inside a paragraph.
+    p({ node, children }) {
+      const kids = (node as HastNode | undefined)?.children ?? [];
+      const onlyPhoto = kids.length === 1 && kids[0].tagName === "img";
+      return onlyPhoto ? <>{children}</> : <p>{children}</p>;
     },
 
     // Wide tables scroll sideways inside their own box on small screens.

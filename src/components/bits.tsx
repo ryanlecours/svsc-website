@@ -173,3 +173,40 @@ export function Contours({ className = "", seed = 1 }: { className?: string; see
     </svg>
   );
 }
+
+/**
+ * A photo, shown like a print pinned to the board, with an optional caption.
+ *
+ * Every photo in `public/images/` is saved at 3:2 in two sizes: `name.jpg`
+ * (1600 wide) and `name-800.jpg` (800 wide, for phones). Give this the big
+ * one and it finds the small one by its name.
+ */
+export function Photo({
+  src,
+  alt,
+  caption,
+  className = "",
+}: {
+  src: string;
+  alt: string;
+  caption?: string;
+  className?: string;
+}) {
+  const small = src.replace(/\.jpg$/, "-800.jpg");
+  return (
+    <figure className={`photo ${className}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={src}
+        srcSet={`${small} 800w, ${src} 1600w`}
+        sizes="(min-width: 60rem) 44rem, 100vw"
+        alt={alt}
+        width={1600}
+        height={1067}
+        loading="lazy"
+        decoding="async"
+      />
+      {caption ? <figcaption>{caption}</figcaption> : null}
+    </figure>
+  );
+}

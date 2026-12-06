@@ -80,6 +80,7 @@ const en = {
     projectsLead:
       "Trails, crossings and places to ride. Each project shows where it stands, so an idea is never mistaken for a done deal.",
     allProjects: "All projects",
+    photosTitle: "Out on the trails",
     involveWork: "Come to a work party",
     involveSpeak: "Write to the County",
     involveMore: "All the ways to take part",
@@ -331,6 +332,7 @@ const es: Messages = {
     projectsLead:
       "Senderos, cruces y lugares para pedalear. Cada proyecto muestra en qué etapa está, para que una idea nunca se confunda con algo ya decidido.",
     allProjects: "Todos los proyectos",
+    photosTitle: "En los senderos",
     involveWork: "Ven a una jornada de trabajo",
     involveSpeak: "Escribe al Condado",
     involveMore: "Todas las formas de participar",

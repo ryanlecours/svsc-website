@@ -80,6 +80,21 @@ export const HomeSchema = z.object({
     title: Localized,
     text: Localized,
   }),
+  /**
+   * The row of photos above the closing section. Each file lives in
+   * `public/images/`. `alt` says what is in the photo, for people who
+   * cannot see it.
+   */
+  photos: z
+    .array(
+      z.object({
+        src: z.string().regex(/^\/images\/[a-z0-9-]+\.jpg$/),
+        alt: Localized,
+        caption: Localized,
+      }),
+    )
+    .max(3)
+    .default([]),
   involve: z.object({
     title: Localized,
     text: Localized,

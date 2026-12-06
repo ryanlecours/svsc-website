@@ -35,6 +35,33 @@ gate13:
     en: Whatcom County has set a no-parking zone on Lake Louise Road near Western Lane, where many people parked to reach Galbraith Mountain. The County is also looking at options for access, parking and safety, due by April 1, 2027.
     es: El Condado de Whatcom estableció una zona donde se prohíbe estacionar en Lake Louise Road, cerca de Western Lane, donde mucha gente se estacionaba para llegar a Galbraith Mountain. El Condado también estudia opciones de acceso, estacionamiento y seguridad, que deben presentarse antes del 1 de abril de 2027.
 
+# The row of photos near the bottom of the homepage. Up to three.
+# The files are in public/images/. "alt" describes the photo for people who
+# cannot see it. Use only photos where nobody can be recognized, unless the
+# people in them (or a parent, for children) have said yes.
+photos:
+  - src: /images/rider-cougar-ridge.jpg
+    alt:
+      en: A mountain biker, seen from behind, rides a narrow dirt trail down through tall, mossy forest.
+      es: Una persona en bicicleta de montaña, vista de espaldas, baja por un sendero angosto de tierra entre árboles altos cubiertos de musgo.
+    caption:
+      en: Riding Cougar Ridge, one of the trails SVSC looks after.
+      es: Rodando por Cougar Ridge, uno de los senderos que cuida SVSC.
+  - src: /images/work-party-gravel.jpg
+    alt:
+      en: A freshly dug stretch of trail filled with gray gravel. A few volunteers stand talking at the far end, among the trees.
+      es: Un tramo de sendero recién excavado y relleno de grava gris. Al fondo, entre los árboles, conversan varias personas voluntarias.
+    caption:
+      en: Fresh gravel on Bottoms Up at the September 2025 trail day.
+      es: Grava nueva en Bottoms Up durante la jornada de trabajo de septiembre de 2025.
+  - src: /images/work-party-bucket.jpg
+    alt:
+      en: An orange bucket printed with the words "Let's do this" held above rocks that have been set into a muddy trail. Only the volunteer's legs and boots are in view.
+      es: Una cubeta anaranjada con la frase "Let's do this" (en español, "Hagámoslo") sobre piedras colocadas en un sendero lodoso. Solo se ven las piernas y las botas de la persona voluntaria.
+    caption:
+      en: Setting rock into a muddy spot, one bucket at a time.
+      es: Colocando piedra en un tramo lodoso, una cubeta a la vez.
+
 involve:
   title:
     en: This valley runs on neighbors

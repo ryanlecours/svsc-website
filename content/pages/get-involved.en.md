@@ -3,7 +3,7 @@ title: Get involved
 seoTitle: Get involved with Sudden Valley Safe Cycling
 description: Ways to take part with Sudden Valley Safe Cycling, including work parties, email updates, and telling the County what you think about Lake Louise Road.
 lead: You do not need a bike, a membership or any experience. Pick whatever fits your week.
-updated: 2026-11-24
+updated: 2026-12-06
 ---
 
 ## Stay in the loop {#updates}
@@ -13,6 +13,8 @@ Get SVSC updates by email. Write to [svsafecycling@gmail.com](mailto:svsafecycli
 > TODO: SVSC to confirm how often updates go out.
 
 ## Come to a work party {#work-parties}
+
+![A volunteer, seen from behind, walks up a forest trail carrying a bucket in each hand. Trail tools are laid out on the bank beside the path.](/images/work-party-carrying-buckets.jpg "Carrying gravel up Bottoms Up at the September 2025 trail day.")
 
 Work parties are where trails get built and looked after. Upcoming ones are listed on the [calendar](/calendar/) with the place, the task and what to bring.
 

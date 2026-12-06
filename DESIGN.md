@@ -219,12 +219,12 @@ The system targets WCAG 2.2 Level AA. Meaning is never carried by color alone: t
 - Signs are lettered in Overpass at heavy weights. Reading text is Atkinson Hyperlegible Next at 18px.
 - Depth comes from thick board edges (a hard 4px offset in a darker shade), not from soft floating shadows.
 - Lists are rows divided by dashed trail lines, not grids of cards.
-- Light theme only. No photos or maps ship today.
+- Light theme only. No maps ship today. Photos are SVSC's own, shown as pinned prints (`.photo`).
 - One authored animation: the three planks swing and settle on the signpost when the page opens. Reduced motion turns it off.
 
 **Known gaps (state them, do not paper over them):**
 - The "SVSC" plate in the header is a stand-in until the real logo file arrives.
-- No photos or maps exist yet. Nothing in the system depends on them.
+- No maps exist yet. Photos live in `public/images/` at 3:2, in two sizes (1600 and 800 wide).
 
 ## Colors
 
@@ -435,7 +435,7 @@ One ring for everything: a 3px Ink outline offset 3px with a 3px Paper Cream hal
 - **Do** say plainly that the header plate is a stand-in until the logo file arrives.
 
 ### Don't:
-- **Don't** use photos as decoration, and don't add a stock hero photo. No photos are cleared for publishing yet.
+- **Don't** use photos as decoration, and don't add a stock hero photo. Use SVSC's own photos, each with a description, and only ones where nobody can be recognized unless they have agreed.
 - **Don't** build grids of icon cards. Use rows, notices or a signpost.
 - **Don't** use color-fade gradients, gradient text, glass or blur. CSS gradients are only for drawing grain, hatching, dots, bolts and pins.
 - **Don't** add a dark theme. The site is light only, for reading outdoors on a phone.

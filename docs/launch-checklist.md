@@ -45,7 +45,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 
 ## Design
 
-- [ ] Replace the placeholder name plate in the header with the SVSC logo (SVG if possible).
+- [x] Replace the placeholder name plate in the header with the SVSC logo (`public/logo-mark.svg`).
 - [ ] Route maps: draw a simple map for each route from its GPX file, with a written description.
       Do not publish screenshots of Trailforks.
 
