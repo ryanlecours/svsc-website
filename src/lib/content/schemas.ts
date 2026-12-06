@@ -45,6 +45,8 @@ export const SiteSchema = z.object({
       facebook: z.url().optional(),
     })
     .optional(),
+  /** Who to thank for the photos, shown in the footer. Leave out for no credit. */
+  photoCredit: z.string().min(1).optional(),
   /**
    * While true, every page shows a "draft" banner and tells search engines
    * not to index it. Set to false only when the launch checklist is done.
@@ -80,6 +82,35 @@ export const HomeSchema = z.object({
     title: Localized,
     text: Localized,
   }),
+  /**
+   * The slideshow under the signpost at the top of the homepage. Same shape
+   * as `photos` below. Keep the captions short: they sit in a narrow column.
+   */
+  slideshow: z
+    .array(
+      z.object({
+        src: z.string().regex(/^\/images\/[a-z0-9-]+\.jpg$/),
+        alt: Localized,
+        caption: Localized,
+      }),
+    )
+    .max(20)
+    .default([]),
+  /**
+   * The row of photos above the closing section. Each file lives in
+   * `public/images/`. `alt` says what is in the photo, for people who
+   * cannot see it.
+   */
+  photos: z
+    .array(
+      z.object({
+        src: z.string().regex(/^\/images\/[a-z0-9-]+\.jpg$/),
+        alt: Localized,
+        caption: Localized,
+      }),
+    )
+    .max(3)
+    .default([]),
   involve: z.object({
     title: Localized,
     text: Localized,

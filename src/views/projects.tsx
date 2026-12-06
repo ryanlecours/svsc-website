@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Tag } from "@/components/bits";
+import { Photo, Tag } from "@/components/bits";
 import { Markdown } from "@/components/markdown";
 import { PageHeader } from "@/components/page-header";
 import { localePath, type Locale } from "@/i18n/config";
@@ -56,6 +56,13 @@ export function ProjectsIndexView({ locale }: { locale: Locale }) {
             </li>
           ))}
         </ul>
+
+        <Photo
+          src="/images/trail-bottoms-up.jpg"
+          alt={m.projects.photoAlt}
+          caption={m.projects.photoCaption}
+          className="mt-14 max-w-[44rem]"
+        />
       </div>
     </>
   );

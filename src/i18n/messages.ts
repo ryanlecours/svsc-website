@@ -33,6 +33,7 @@ const en = {
     blurb:
       "An official Sudden Valley club of volunteers working on recreation, access and safety in and around Sudden Valley, Washington.",
     contact: "Contact",
+    follow: "Follow SVSC",
     find: "Find your way",
     site: "About this site",
     updates: "Updates",
@@ -41,6 +42,7 @@ const en = {
     accessibility: "Accessibility",
     wave: "Built by neighbors in Sudden Valley. Wave at each other out there.",
     license: "Text on this site is free to share with credit (CC BY 4.0).",
+    photos: "Photos by {name}.",
   },
   common: {
     updated: "Last updated",
@@ -79,6 +81,15 @@ const en = {
     projectsLead:
       "Trails, crossings and places to ride. Each project shows where it stands, so an idea is never mistaken for a done deal.",
     allProjects: "All projects",
+    photosTitle: "Out on the trails",
+    slideshow: {
+      label: "Photos from SVSC trail days",
+      previous: "Previous photo",
+      next: "Next photo",
+      pause: "Pause",
+      play: "Play",
+      count: "Photo {n} of {total}",
+    },
     involveWork: "Come to a work party",
     involveSpeak: "Write to the County",
     involveMore: "All the ways to take part",
@@ -173,6 +184,9 @@ const en = {
     upcoming: "Coming up",
     past: "Past events",
     none: "Nothing is scheduled yet. Check back soon.",
+    photoAlt:
+      "A group of volunteers and a dog, seen from behind, walk up a dirt trail through green forest toward the day's work.",
+    photoCaption: "Walking in at an SVSC trail day on Bottoms Up. Dogs help too.",
     subscribe: "Subscribe to this calendar",
     subscribeHint:
       "Adds SVSC events to the calendar on your phone or computer and keeps them up to date.",
@@ -197,6 +211,9 @@ const en = {
     description:
       "What Sudden Valley Safe Cycling is working on, from a pumptrack and new trails to safer crossings on Lake Louise Road, with the current status of each project.",
     lead: "Every project shows where it stands. An idea is something people have suggested. A proposal has been formally put forward. Neither is a promise.",
+    photoAlt:
+      "A smooth dirt trail curves in a wide banked turn around a mossy mound, under tall dark trees.",
+    photoCaption: "Alongside these projects, SVSC volunteers keep up trails like this one, Bottoms Up.",
     status: "Status",
     where: "Where",
     involved: "Who is involved",
@@ -283,6 +300,7 @@ const es: Messages = {
     blurb:
       "Un club oficial de Sudden Valley, formado por voluntarios, que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.",
     contact: "Contacto",
+    follow: "Sigue a SVSC",
     find: "Encuentra tu camino",
     site: "Sobre este sitio",
     updates: "Novedades",
@@ -291,6 +309,7 @@ const es: Messages = {
     accessibility: "Accesibilidad",
     wave: "Hecho por vecinos de Sudden Valley. Salúdense allá afuera.",
     license: "El texto de este sitio se puede compartir dando crédito (CC BY 4.0).",
+    photos: "Fotos de {name}.",
   },
   common: {
     updated: "Última actualización",
@@ -329,6 +348,15 @@ const es: Messages = {
     projectsLead:
       "Senderos, cruces y lugares para pedalear. Cada proyecto muestra en qué etapa está, para que una idea nunca se confunda con algo ya decidido.",
     allProjects: "Todos los proyectos",
+    photosTitle: "En los senderos",
+    slideshow: {
+      label: "Fotos de las jornadas de trabajo de SVSC",
+      previous: "Foto anterior",
+      next: "Foto siguiente",
+      pause: "Pausar",
+      play: "Reproducir",
+      count: "Foto {n} de {total}",
+    },
     involveWork: "Ven a una jornada de trabajo",
     involveSpeak: "Escribe al Condado",
     involveMore: "Todas las formas de participar",
@@ -425,6 +453,9 @@ const es: Messages = {
     upcoming: "Lo que viene",
     past: "Eventos pasados",
     none: "Todavía no hay nada programado. Vuelve pronto.",
+    photoAlt:
+      "Un grupo de personas voluntarias y un perro, vistos de espaldas, suben por un sendero de tierra entre el bosque verde hacia el trabajo del día.",
+    photoCaption: "Llegando a una jornada de trabajo de SVSC en Bottoms Up. Los perros también ayudan.",
     subscribe: "Suscríbete a este calendario",
     subscribeHint:
       "Agrega los eventos de SVSC al calendario de tu teléfono o computadora y los mantiene al día.",
@@ -449,6 +480,9 @@ const es: Messages = {
     description:
       "En qué trabaja Sudden Valley Safe Cycling, desde un pumptrack y nuevos senderos hasta cruces más seguros en Lake Louise Road, con la etapa actual de cada proyecto.",
     lead: "Cada proyecto muestra en qué etapa está. Una idea es algo que la gente ha sugerido. Una propuesta ya se presentó formalmente. Ninguna de las dos es una promesa.",
+    photoAlt:
+      "Un sendero liso de tierra traza una curva amplia e inclinada alrededor de un montículo cubierto de musgo, bajo árboles altos y oscuros.",
+    photoCaption: "Además de estos proyectos, el voluntariado de SVSC cuida senderos como este, Bottoms Up.",
     status: "Etapa",
     where: "Dónde",
     involved: "Quiénes participan",

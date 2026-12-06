@@ -35,6 +35,179 @@ gate13:
     en: Whatcom County has set a no-parking zone on Lake Louise Road near Western Lane, where many people parked to reach Galbraith Mountain. The County is also looking at options for access, parking and safety, due by April 1, 2027.
     es: El Condado de Whatcom estableció una zona donde se prohíbe estacionar en Lake Louise Road, cerca de Western Lane, donde mucha gente se estacionaba para llegar a Galbraith Mountain. El Condado también estudia opciones de acceso, estacionamiento y seguridad, que deben presentarse antes del 1 de abril de 2027.
 
+# The slideshow under the signpost at the top of the homepage. The photos
+# fade from one to the next. Up to twenty. Keep each caption to a few words.
+# The same rules as the photos below: files in public/images/, "alt" says what
+# is in the photo, and nobody recognizable unless they have said yes.
+slideshow:
+  - src: /images/volunteers-group.jpg
+    alt:
+      en: Seven volunteers stand and kneel together on a forest trail and smile at the camera. Trail tools, a bucket and their bikes are around them.
+      es: Siete personas voluntarias, de pie y agachadas, posan juntas en un sendero del bosque y sonríen a la cámara. A su alrededor hay herramientas, una cubeta y sus bicicletas.
+    caption:
+      en: SVSC volunteers at a Bottoms Up trail day.
+      es: Personas voluntarias de SVSC en una jornada de trabajo en Bottoms Up.
+  - src: /images/work-party-hillside.jpg
+    alt:
+      en: Seen through the trees from a distance, about six volunteers spread along a steep dirt bank, digging and raking a new line of trail.
+      es: Vistas de lejos entre los árboles, unas seis personas voluntarias trabajan repartidas en una ladera de tierra, cavando y rastrillando un tramo nuevo de sendero.
+    caption:
+      en: Many hands on a new line of trail at an SVSC trail day.
+      es: Muchas manos en un tramo nuevo, en una jornada de trabajo de SVSC.
+  - src: /images/riders-cougar-ridge-ferns.jpg
+    alt:
+      en: Three riders, small and far off, follow a winding dirt trail through sword ferns under tall, mossy trees.
+      es: Tres ciclistas, pequeños y a lo lejos, siguen un sendero de tierra con curvas entre helechos, bajo árboles altos cubiertos de musgo.
+    caption:
+      en: Riding Cougar Ridge, a trail SVSC maintains.
+      es: Rodando por Cougar Ridge, un sendero que mantiene SVSC.
+  - src: /images/work-party-wheelbarrow.jpg
+    alt:
+      en: A volunteer pushes a wheelbarrow full of gravel around a bend in a trail between sword ferns. A second volunteer walks behind.
+      es: Una persona voluntaria empuja una carretilla llena de grava por una curva del sendero, entre helechos. Otra persona voluntaria camina detrás.
+    caption:
+      en: Moving gravel at an SVSC trail day on Bottoms Up.
+      es: Llevando grava en una jornada de trabajo de SVSC en Bottoms Up.
+  - src: /images/work-party-carrying-buckets.jpg
+    alt:
+      en: A volunteer, seen from behind, walks up a forest trail carrying a bucket in each hand. Trail tools are laid out on the bank beside the path.
+      es: Una persona voluntaria, vista de espaldas, sube por un sendero del bosque con una cubeta en cada mano. A un lado del camino hay herramientas para trabajar el sendero.
+    caption:
+      en: Two buckets at a time at an SVSC trail day.
+      es: Dos cubetas a la vez en una jornada de trabajo de SVSC.
+  - src: /images/rider-cougar-ridge-descent.jpg
+    alt:
+      en: A rider in a white helmet comes down a narrow dirt trail on a steep, mossy slope between tall tree trunks.
+      es: Una persona en bicicleta, con casco blanco, baja por un sendero angosto de tierra en una ladera empinada y musgosa, entre troncos altos.
+    caption:
+      en: Coming down Cougar Ridge, which SVSC volunteers keep up.
+      es: Bajando por Cougar Ridge, que mantiene el voluntariado de SVSC.
+  - src: /images/trail-rock-armoring.jpg
+    alt:
+      en: A close view of rocks fitted together across a muddy dip in a trail. Two volunteers' boots stand at the far edge.
+      es: Vista de cerca de piedras encajadas sobre un tramo lodoso de un sendero. Al fondo se ven las botas de dos personas voluntarias.
+    caption:
+      en: SVSC volunteers set rock into a soft spot in the trail.
+      es: El voluntariado de SVSC colocó piedra en un tramo blando del sendero.
+  - src: /images/trail-cougar-ridge-fresh.jpg
+    alt:
+      en: A wide, freshly shaped dirt trail curves uphill between sword ferns and tall trees.
+      es: Un sendero de tierra ancho y recién formado sube en curva entre helechos y árboles altos.
+    caption:
+      en: Cougar Ridge, one of the trails SVSC maintains.
+      es: Cougar Ridge, uno de los senderos que mantiene SVSC.
+  - src: /images/rider-cougar-ridge-close.jpg
+    alt:
+      en: A rider in a white helmet and a plaid shirt leans a blue mountain bike through a turn, close to the camera. Ferns fill the front of the photo and tall trees stand behind.
+      es: Una persona con casco blanco y camisa a cuadros inclina una bicicleta de montaña azul en una curva, cerca de la cámara. Hay helechos al frente y árboles altos al fondo.
+    caption:
+      en: SVSC volunteers keep up turns like this one on Cougar Ridge.
+      es: El voluntariado de SVSC mantiene curvas como esta en Cougar Ridge.
+  - src: /images/rider-cougar-ridge-bend.jpg
+    alt:
+      en: Seen from far away between two big tree trunks, a rider rounds a bend on a trail that winds through ferns.
+      es: Vista de lejos entre dos troncos grandes, una persona en bicicleta toma una curva en un sendero que serpentea entre helechos.
+    caption:
+      en: Around a bend on Cougar Ridge, a trail SVSC maintains.
+      es: Tomando una curva en Cougar Ridge, un sendero que mantiene SVSC.
+  - src: /images/work-party-walking-in.jpg
+    alt:
+      en: A group of volunteers and a dog, seen from behind, walk up a dirt trail through green forest toward the day's work.
+      es: Un grupo de personas voluntarias y un perro, vistos de espaldas, suben por un sendero de tierra entre el bosque verde hacia el trabajo del día.
+    caption:
+      en: Heading in to an SVSC trail day. Dogs help too.
+      es: Rumbo a una jornada de trabajo de SVSC. Los perros también ayudan.
+  - src: /images/rider-cougar-ridge-tall-trees.jpg
+    alt:
+      en: A rider looks tiny on a trail at the foot of very tall, straight trees. Ferns cover the forest floor.
+      es: Una persona en bicicleta se ve diminuta en un sendero al pie de árboles muy altos y rectos. Los helechos cubren el suelo del bosque.
+    caption:
+      en: Tall trees on Cougar Ridge, a trail SVSC maintains.
+      es: Árboles altos en Cougar Ridge, un sendero que mantiene SVSC.
+  - src: /images/work-party-placing-rock.jpg
+    alt:
+      en: Two volunteers build up a trail. One bends down to fit a rock into a row of stones. The other digs with a shovel beside a tree.
+      es: Dos personas voluntarias refuerzan un sendero. Una se agacha para encajar una piedra en una hilera de piedras. La otra cava con una pala junto a un árbol.
+    caption:
+      en: SVSC volunteers fit rock into the trail on Cougar Ridge.
+      es: El voluntariado de SVSC encaja piedra en el sendero de Cougar Ridge.
+  - src: /images/trail-cougar-ridge-rock.jpg
+    alt:
+      en: A patch of broken rock packed into dark, freshly dug soil on a trail. Nobody is in the photo.
+      es: Un tramo de piedra partida colocada sobre tierra oscura recién cavada en un sendero. No hay personas en la foto.
+    caption:
+      en: Rock laid by SVSC volunteers to firm up the trail.
+      es: Piedra que colocó el voluntariado de SVSC para dar firmeza al sendero.
+  - src: /images/rider-cougar-ridge-passing.jpg
+    alt:
+      en: A rider, seen from the side and blurred by speed, passes behind thin tree trunks. A mossy bank rises behind.
+      es: Una persona en bicicleta, vista de lado y borrosa por la velocidad, pasa detrás de unos troncos delgados. Al fondo sube una ladera con musgo.
+    caption:
+      en: Riding through the trees on Cougar Ridge, which SVSC maintains.
+      es: Entre los árboles en Cougar Ridge, que mantiene SVSC.
+  - src: /images/trail-bottoms-up-mist.jpg
+    alt:
+      en: A dirt trail bends through bright green moss and ferns. Mist hangs between the dark tree trunks behind.
+      es: Un sendero de tierra hace una curva entre musgo verde brillante y helechos. Al fondo hay neblina entre los troncos oscuros.
+    caption:
+      en: Mist on Bottoms Up, a trail SVSC has adopted.
+      es: Neblina en Bottoms Up, un sendero adoptado por SVSC.
+  - src: /images/rider-cougar-ridge-berm.jpg
+    alt:
+      en: A rider in a white helmet comes around a banked dirt turn that wraps around a patch of sword ferns.
+      es: Una persona en bicicleta, con casco blanco, sale de una curva peraltada de tierra que rodea un grupo de helechos.
+    caption:
+      en: A banked turn on Cougar Ridge, kept up by SVSC volunteers.
+      es: Una curva peraltada en Cougar Ridge, que mantiene el voluntariado de SVSC.
+  - src: /images/rider-cougar-ridge-far.jpg
+    alt:
+      en: A rider, far off, comes along a trail above a slope thick with ferns, fallen branches and a mossy stump.
+      es: A lo lejos, una persona en bicicleta avanza por un sendero sobre una ladera llena de helechos, ramas caídas y un tocón con musgo.
+    caption:
+      en: Out on Cougar Ridge, one of the trails SVSC looks after.
+      es: En Cougar Ridge, uno de los senderos que cuida SVSC.
+  - src: /images/trail-cougar-ridge-forest.jpg
+    alt:
+      en: A dark dirt trail runs uphill into a forest of tall, straight trees.
+      es: Un sendero de tierra oscura sube y se pierde en un bosque de árboles altos y rectos.
+    caption:
+      en: The Cougar Ridge trail. SVSC volunteers keep it in shape.
+      es: El sendero de Cougar Ridge. El voluntariado de SVSC lo mantiene en buen estado.
+  - src: /images/trail-sign-bottoms-up.jpg
+    alt:
+      en: A trail sign lying on the forest floor next to a cordless drill, ready to be put up. It reads "Bottoms Up, adopted by Sudden Valley Safe Cycling" and shows the round SVSC logo.
+      es: Un letrero de sendero en el suelo del bosque junto a un taladro inalámbrico, listo para colocarse. Dice "Bottoms Up, adopted by Sudden Valley Safe Cycling" (adoptado por SVSC) y muestra el logotipo redondo de SVSC.
+    caption:
+      en: SVSC's adopted-trail sign for Bottoms Up, ready to go up.
+      es: El letrero de Bottoms Up, sendero adoptado por SVSC, listo para colocarse.
+
+# The row of photos near the bottom of the homepage. Up to three.
+# The files are in public/images/. "alt" describes the photo for people who
+# cannot see it. Use only photos where nobody can be recognized, unless the
+# people in them (or a parent, for children) have said yes.
+photos:
+  - src: /images/rider-cougar-ridge.jpg
+    alt:
+      en: A mountain biker, seen from behind, rides a narrow dirt trail down through tall, mossy forest.
+      es: Una persona en bicicleta de montaña, vista de espaldas, baja por un sendero angosto de tierra entre árboles altos cubiertos de musgo.
+    caption:
+      en: Riding Cougar Ridge, one of the trails SVSC looks after.
+      es: Rodando por Cougar Ridge, uno de los senderos que cuida SVSC.
+  - src: /images/work-party-gravel.jpg
+    alt:
+      en: A freshly dug stretch of trail filled with gray gravel. A few volunteers stand talking at the far end, among the trees.
+      es: Un tramo de sendero recién excavado y relleno de grava gris. Al fondo, entre los árboles, conversan varias personas voluntarias.
+    caption:
+      en: Fresh gravel on Bottoms Up at an SVSC trail day.
+      es: Grava nueva en Bottoms Up durante una jornada de trabajo de SVSC.
+  - src: /images/work-party-bucket.jpg
+    alt:
+      en: An orange bucket printed with the words "Let's do this" held above rocks that have been set into a muddy trail. Only the volunteer's legs and boots are in view.
+      es: Una cubeta anaranjada con la frase "Let's do this" (en español, "Hagámoslo") sobre piedras colocadas en un sendero lodoso. Solo se ven las piernas y las botas de la persona voluntaria.
+    caption:
+      en: SVSC volunteers set rock into a muddy spot, one bucket at a time.
+      es: El voluntariado de SVSC coloca piedra en un tramo lodoso, una cubeta a la vez.
+
 involve:
   title:
     en: This valley runs on neighbors

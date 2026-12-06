@@ -15,4 +15,4 @@ The County is looking at options for this stretch of road, due by April 1, 2027.
 
 [Take action](/gate-13/take-action/) has an email to the County that you can edit and send.
 
-> TODO: SVSC to confirm this project's status and add who is involved and where to read more.
+> TODO: SVSC to confirm this is still one of its three main projects, give its current status (for example "asking the County" or "waiting for the County's options"), then change `status` above from `to-confirm`. Add who is leading it for SVSC and any other group involved, with their permission.
