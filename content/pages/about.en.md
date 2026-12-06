@@ -16,9 +16,11 @@ See [what we are working on](/projects/) and [what is coming up](/calendar/).
 
 ## Our mission
 
-We want more ways to enjoy the outdoors in and around Sudden Valley, and safer ways to get there. We work with neighbors, the Sudden Valley Community Association (SVCA), Whatcom County and other groups on trails, crossings and access, and we share clear, checked information so everyone can plan their visit.
-
-> TODO: Proposed mission wording, drafted from how SVSC describes itself elsewhere on this site. SVSC to approve or rewrite it, then delete this note.
+> TODO: SVSC has not approved a mission statement yet. Below is proposed wording, drafted from how SVSC describes itself elsewhere on this site, for SVSC to approve or rewrite.
+>
+> "We want more ways to enjoy the outdoors in and around Sudden Valley, and safer ways to get there. We work with neighbors, the Sudden Valley Community Association (SVCA), Whatcom County and other groups on trails, crossings and access, and we share clear, checked information so everyone can plan their visit."
+>
+> Once SVSC agrees on the wording, put it here as plain text and delete this note.
 
 ## An official Sudden Valley club
 
