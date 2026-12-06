@@ -85,7 +85,9 @@ At launch, set `workers_dev` to `false` in `wrangler.jsonc`. That switches off t
 ## The nightly rebuild
 
 The calendar decides what is "coming up" at build time, so the site should rebuild once a day.
-Deploy hooks only work once the repository is connected (see [Connect the repository](#connect-the-repository)).
+The steps follow Cloudflare's
+[Deploy Hooks guide](https://developers.cloudflare.com/workers/ci-cd/builds/deploy-hooks/) as of
+2026-12. Deploy hooks only work once the repository is connected (see [Connect the repository](#connect-the-repository)).
 
 1. In the Cloudflare dashboard, go to **Workers & Pages** and open the `svsc-website` Worker.
 2. Open **Settings**, then **Builds**, then **Deploy Hooks**.
@@ -108,14 +110,17 @@ the hook in Cloudflare, create a new one, and replace the secret.
 ## Email at the domain
 
 All of these steps are in the Cloudflare dashboard, under **Compute**, then **Email Service**, then
-**Email Routing**.
+**Email Routing**. The screen names below follow Cloudflare's
+[Email Routing guide](https://developers.cloudflare.com/email-service/get-started/route-emails/) as of
+2026-12. If a screen looks different, that guide has the current names.
 
 1. **Add the inbox.** Open **Destination Addresses** and add the SVSC Gmail address. Cloudflare
    sends a verification email to it: open it and select **Verify email address**. Rules that point
    to an unverified address stay switched off.
 2. **Turn on routing for the domain.** Select **Onboard Domain** and choose
    suddenvalleysafecycling.org. Cloudflare adds the mail records (MX, SPF and DKIM) to the domain's
-   DNS for you. The domain has no other email provider, so nothing needs to be removed first.
+   DNS for you. First check **DNS**, then **Records** for existing `MX` records. If another email
+   provider's records are there, follow Cloudflare's guide to moving them before you continue.
 3. **Create the address.** Open **Routing Rules**, select **Create routing rule**, enter `hello`
    (or the name SVSC prefers) as the email pattern, choose **Send to an email** as the action and
    the Gmail address as the destination, then **Save**. Do this right after step 2: once the domain
