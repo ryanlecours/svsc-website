@@ -186,7 +186,7 @@ const en = {
     none: "Nothing is scheduled yet. Check back soon.",
     photoAlt:
       "A group of volunteers and a dog, seen from behind, walk up a dirt trail through green forest toward the day's work.",
-    photoCaption: "Walking in at a Bottoms Up trail day. Dogs help too.",
+    photoCaption: "Walking in at an SVSC trail day on Bottoms Up. Dogs help too.",
     subscribe: "Subscribe to this calendar",
     subscribeHint:
       "Adds SVSC events to the calendar on your phone or computer and keeps them up to date.",
@@ -213,7 +213,7 @@ const en = {
     lead: "Every project shows where it stands. An idea is something people have suggested. A proposal has been formally put forward. Neither is a promise.",
     photoAlt:
       "A smooth dirt trail curves in a wide banked turn around a mossy mound, under tall dark trees.",
-    photoCaption: "Alongside these projects, volunteers keep up trails like this one, Bottoms Up.",
+    photoCaption: "Alongside these projects, SVSC volunteers keep up trails like this one, Bottoms Up.",
     status: "Status",
     where: "Where",
     involved: "Who is involved",
@@ -455,7 +455,7 @@ const es: Messages = {
     none: "Todavía no hay nada programado. Vuelve pronto.",
     photoAlt:
       "Un grupo de personas voluntarias y un perro, vistos de espaldas, suben por un sendero de tierra entre el bosque verde hacia el trabajo del día.",
-    photoCaption: "Llegando a una jornada de trabajo en Bottoms Up. Los perros también ayudan.",
+    photoCaption: "Llegando a una jornada de trabajo de SVSC en Bottoms Up. Los perros también ayudan.",
     subscribe: "Suscríbete a este calendario",
     subscribeHint:
       "Agrega los eventos de SVSC al calendario de tu teléfono o computadora y los mantiene al día.",
@@ -482,7 +482,7 @@ const es: Messages = {
     lead: "Cada proyecto muestra en qué etapa está. Una idea es algo que la gente ha sugerido. Una propuesta ya se presentó formalmente. Ninguna de las dos es una promesa.",
     photoAlt:
       "Un sendero liso de tierra traza una curva amplia e inclinada alrededor de un montículo cubierto de musgo, bajo árboles altos y oscuros.",
-    photoCaption: "Además de estos proyectos, el voluntariado cuida senderos como este, Bottoms Up.",
+    photoCaption: "Además de estos proyectos, el voluntariado de SVSC cuida senderos como este, Bottoms Up.",
     status: "Etapa",
     where: "Dónde",
     involved: "Quiénes participan",
