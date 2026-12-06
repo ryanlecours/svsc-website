@@ -8,7 +8,7 @@ updated: 2026-12-06
 
 ## What is a pumptrack?
 
-A pumptrack is a short loop of dirt or paved rollers and banked turns. Riders keep moving by pushing down and pulling up with their body, "pumping" instead of pedaling. People ride pumptracks on bikes, scooters, skateboards and balance bikes.
+A pumptrack is a short loop of dirt or paved rollers and banked turns. Riders keep moving by pushing down and pulling up with their body, "pumping" instead of pedaling.
 
 ## What is proposed?
 
