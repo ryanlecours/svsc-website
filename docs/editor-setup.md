@@ -47,6 +47,13 @@ site: `worker/index.ts`, reached only at addresses under `/oauth/` (see `run_wor
 `wrangler.jsonc`). It trades GitHub's one-time code for a token and hands the token to the
 volunteer's browser. It stores nothing.
 
+When GitHub asks a volunteer to allow access, it asks for permission to change **public
+repositories**. GitHub has no narrower choice for this kind of sign-in, so in principle the token
+could change any public repository that volunteer can already change, not just this one. The
+editor only uses it on this repository, and the token lives only in that browser. Signing out of
+the editor forgets it, and a volunteer can remove the access at any time under GitHub
+**Settings**, **Applications**, **Authorized OAuth Apps**.
+
 Sign-in only works on the address registered with GitHub (below), so not on preview links or the
 `workers.dev` address. Preview links still show the site; just use the main address to edit.
 

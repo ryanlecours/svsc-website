@@ -12,9 +12,10 @@
  *      then close the small window. The token stays in the volunteer's browser:
  *      it is never stored here.
  *
- * Settings, made once in the Cloudflare dashboard (docs/editor-setup.md):
- *   GITHUB_CLIENT_ID      The ID of the GitHub OAuth app (a plain variable).
- *   GITHUB_CLIENT_SECRET  Its secret (an encrypted secret).
+ * Settings, made once in the Cloudflare dashboard (docs/editor-setup.md). Add
+ * both as secrets: plain variables are removed on the next deploy.
+ *   GITHUB_CLIENT_ID      The ID of the GitHub OAuth app.
+ *   GITHUB_CLIENT_SECRET  Its secret.
  */
 
 type Env = {
@@ -25,8 +26,8 @@ type Env = {
 
 const STATE_COOKIE = "svsc_oauth_state";
 
-/** The only access the editor may ask for: changing public repositories. */
-const ALLOWED_SCOPES = new Set(["public_repo", "repo"]);
+/** The only access the editor asks for: changing public repositories. */
+const SCOPE = "public_repo";
 
 const worker = {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -49,14 +50,12 @@ function start(url: URL, env: Env): Response {
   if (!env.GITHUB_CLIENT_ID || !env.GITHUB_CLIENT_SECRET) {
     return page("Sign-in is not set up yet. A maintainer needs to follow docs/editor-setup.md.", 500);
   }
-  const requested = url.searchParams.get("scope") ?? "public_repo";
-  const scope = ALLOWED_SCOPES.has(requested) ? requested : "public_repo";
   const state = crypto.randomUUID();
 
   const github = new URL("https://github.com/login/oauth/authorize");
   github.searchParams.set("client_id", env.GITHUB_CLIENT_ID);
   github.searchParams.set("redirect_uri", callbackAddress(url));
-  github.searchParams.set("scope", scope);
+  github.searchParams.set("scope", SCOPE);
   github.searchParams.set("state", state);
 
   return new Response(null, {
