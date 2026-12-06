@@ -40,6 +40,13 @@ gate13:
 # The same rules as the photos below: files in public/images/, "alt" says what
 # is in the photo, and nobody recognizable unless they have said yes.
 slideshow:
+  - src: /images/volunteers-group.jpg
+    alt:
+      en: Seven volunteers stand and kneel together on a forest trail and smile at the camera. Trail tools, a bucket and their bikes are around them.
+      es: Siete personas voluntarias, de pie y agachadas, posan juntas en un sendero del bosque y sonríen a la cámara. A su alrededor hay herramientas, una cubeta y sus bicicletas.
+    caption:
+      en: Volunteers at a Bottoms Up trail day.
+      es: Personas voluntarias en una jornada de trabajo en Bottoms Up.
   - src: /images/work-party-hillside.jpg
     alt:
       en: Seen through the trees from a distance, about six volunteers spread along a steep dirt bank, digging and raking a new line of trail.
@@ -54,6 +61,13 @@ slideshow:
     caption:
       en: Riding Cougar Ridge together.
       es: Rodando juntos por Cougar Ridge.
+  - src: /images/work-party-wheelbarrow.jpg
+    alt:
+      en: A volunteer pushes a wheelbarrow full of gravel around a bend in a trail between sword ferns. A second volunteer walks behind.
+      es: Una persona voluntaria empuja una carretilla llena de grava por una curva del sendero, entre helechos. Otra persona voluntaria camina detrás.
+    caption:
+      en: Moving gravel at a Bottoms Up trail day.
+      es: Llevando grava en una jornada de trabajo en Bottoms Up.
   - src: /images/work-party-carrying-buckets.jpg
     alt:
       en: A volunteer, seen from behind, walks up a forest trail carrying a bucket in each hand. Trail tools are laid out on the bank beside the path.
@@ -82,6 +96,13 @@ slideshow:
     caption:
       en: Freshly shaped trail on Cougar Ridge.
       es: Sendero recién formado en Cougar Ridge.
+  - src: /images/rider-cougar-ridge-close.jpg
+    alt:
+      en: A rider in a white helmet and a plaid shirt leans a blue mountain bike through a turn, close to the camera. Ferns fill the front of the photo and tall trees stand behind.
+      es: Una persona con casco blanco y camisa a cuadros inclina una bicicleta de montaña azul en una curva, cerca de la cámara. Hay helechos al frente y árboles altos al fondo.
+    caption:
+      en: Leaning into a turn on Cougar Ridge.
+      es: Inclinándose en una curva de Cougar Ridge.
   - src: /images/rider-cougar-ridge-bend.jpg
     alt:
       en: Seen from far away between two big tree trunks, a rider rounds a bend on a trail that winds through ferns.
@@ -103,6 +124,13 @@ slideshow:
     caption:
       en: Small rider, tall trees.
       es: Una bicicleta pequeña entre árboles altos.
+  - src: /images/work-party-placing-rock.jpg
+    alt:
+      en: Two volunteers build up a trail. One bends down to fit a rock into a row of stones. The other digs with a shovel beside a tree.
+      es: Dos personas voluntarias refuerzan un sendero. Una se agacha para encajar una piedra en una hilera de piedras. La otra cava con una pala junto a un árbol.
+    caption:
+      en: Fitting rock into the trail on Cougar Ridge.
+      es: Encajando piedra en el sendero de Cougar Ridge.
   - src: /images/trail-cougar-ridge-rock.jpg
     alt:
       en: A patch of broken rock packed into dark, freshly dug soil on a trail. Nobody is in the photo.
@@ -124,6 +152,13 @@ slideshow:
     caption:
       en: Mist on Bottoms Up.
       es: Neblina en Bottoms Up.
+  - src: /images/rider-cougar-ridge-berm.jpg
+    alt:
+      en: A rider in a white helmet comes around a banked dirt turn that wraps around a patch of sword ferns.
+      es: Una persona en bicicleta, con casco blanco, sale de una curva peraltada de tierra que rodea un grupo de helechos.
+    caption:
+      en: A banked turn on Cougar Ridge.
+      es: Una curva peraltada en Cougar Ridge.
   - src: /images/rider-cougar-ridge-far.jpg
     alt:
       en: A rider, far off, comes along a trail above a slope thick with ferns, fallen branches and a mossy stump.

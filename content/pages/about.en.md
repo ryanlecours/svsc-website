@@ -43,6 +43,8 @@ To report trail work that is needed, on these trails or any other, use [Trailfor
 
 SVSC is run by volunteers.
 
+![Seven volunteers stand and kneel together on a forest trail and smile at the camera. Trail tools, a bucket and their bikes are around them.](/images/volunteers-group.jpg "Volunteers at a Bottoms Up trail day.")
+
 > TODO: SVSC to say whether it has a steering committee and who is on it. For each person who agrees to be listed, add their name, role and a one or two sentence bio to content/people.yaml. List only people who have said yes.
 
 ## How SVSC works
@@ -51,6 +53,8 @@ Anyone can take part. SVSC is an SVCA club, and SVCA's [list of groups and clubs
 
 - **Meetings.** SVSC meets on the first Monday of the month at 7 PM at El Agave. Everyone is welcome, whatever part of our work interests you.
 - **How to join.** Come to a meeting or a [work party](/get-involved/#work-parties), or write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com) and ask to be added to our updates.
+
+![A volunteer in a plaid shirt and a cap smooths fresh dirt on a forest trail with a wide rake.](/images/work-party-raking.jpg "Raking a fresh stretch of Bottoms Up at a trail day.")
 
 > TODO: SVSC to add El Agave's address, and to say how decisions are made, for example by consensus or a vote, and who can vote. Then add the meetings to the calendar.
 
