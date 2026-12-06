@@ -9,9 +9,9 @@ translation: pending
 
 ## Mantente al tanto {#updates}
 
-Recibe las novedades de SVSC por correo electrónico. Escribe a [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Quiero%20recibir%20las%20novedades%20de%20SVSC) y pide que te agreguen. Pronto habrá un formulario de inscripción.
+Recibe las novedades de SVSC por correo electrónico. Escribe a [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Quiero%20recibir%20las%20novedades%20de%20SVSC) y pide que te agreguen. Pronto habrá un formulario de inscripción. También puedes seguir a [@suddenvalleysafecycling en Instagram](https://www.instagram.com/suddenvalleysafecycling/).
 
-> TODO: SVSC debe confirmar cada cuánto se envían las novedades y agregar los enlaces de Instagram y Facebook.
+> TODO: SVSC debe confirmar cada cuánto se envían las novedades.
 
 ## Ven a una jornada de trabajo {#work-parties}
 

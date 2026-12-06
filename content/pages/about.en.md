@@ -43,11 +43,11 @@ SVSC is run by volunteers who live in and around Sudden Valley. A small steering
 
 Anyone can take part. SVCA says its clubs are free to join and open to all ages, and SVSC is no different: you do not need a bike, a membership or any experience.
 
-- **Meetings.** SVCA's club list says SVSC meets on the first Monday of the month at 7 PM at El Agave. Meetings are open to anyone who wants to come.
+- **Meetings.** SVCA's club list says SVSC meets on the first Monday of the month at 7 PM at El Agave. Everyone is welcome, whatever part of our work interests you.
 - **How decisions are made.** Members talk ideas through at meetings and by email, and the steering committee follows up on what is agreed.
 - **How to join.** Come to a meeting or a [work party](/get-involved/#work-parties), or write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com) and ask to be added to our updates.
 
-> TODO: SVSC to confirm the meeting day, time and place (and add El Agave's address), and to say how decisions are really made, for example by consensus or a vote, and who can vote. The lines above about decisions, the steering committee and meetings being open to anyone are guesses. Then add the meetings to the calendar.
+> TODO: SVSC to add El Agave's address, and to say how decisions are really made, for example by consensus or a vote, and who can vote. The lines above about decisions and the steering committee are guesses. Then add the meetings to the calendar.
 
 ## SVSC and other organizations
 

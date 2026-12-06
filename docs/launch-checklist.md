@@ -34,7 +34,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       `confirmed: true`.
 - [ ] **WMBC.** Confirm that WMBC agrees with how it is described in the FAQ, on the Resources
       page, and on the project page about new trails from Galbraith Mountain.
-- [ ] **Social links.** Add the Instagram and Facebook addresses in `content/site.yaml`.
+- [x] **Social links.** Instagram added in `content/site.yaml`. SVSC has no Facebook page.
 - [ ] Remove every `TODO` note.
 
 ## Spanish

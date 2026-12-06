@@ -8,9 +8,9 @@ updated: 2026-11-24
 
 ## Stay in the loop {#updates}
 
-Get SVSC updates by email. Write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Add%20me%20to%20SVSC%20updates) and ask to be added. A sign-up form is on the way.
+Get SVSC updates by email. Write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Add%20me%20to%20SVSC%20updates) and ask to be added. A sign-up form is on the way. You can also follow [@suddenvalleysafecycling on Instagram](https://www.instagram.com/suddenvalleysafecycling/).
 
-> TODO: SVSC to confirm how often updates go out, and to add the Instagram and Facebook links.
+> TODO: SVSC to confirm how often updates go out.
 
 ## Come to a work party {#work-parties}
 
