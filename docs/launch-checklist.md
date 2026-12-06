@@ -42,6 +42,9 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 - [ ] A fluent Spanish speaker reviews every page marked `translation: pending` and changes it to
       `translation: reviewed`.
 - [ ] The same person reviews the Spanish texts in the YAML files and in `src/i18n/messages.ts`.
+- [ ] Write Spanish versions of the pages that only exist in English so far: `content/pages/about.en.md`
+      and the three project pages in `content/projects/` (pumptrack, safer crossings, new trails from
+      Galbraith). Until then the Spanish site shows these pages in English.
 
 ## Design
 
