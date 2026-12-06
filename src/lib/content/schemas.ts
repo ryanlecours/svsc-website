@@ -45,6 +45,8 @@ export const SiteSchema = z.object({
       facebook: z.url().optional(),
     })
     .optional(),
+  /** Who to thank for the photos, shown in the footer. Leave out for no credit. */
+  photoCredit: z.string().min(1).optional(),
   /**
    * While true, every page shows a "draft" banner and tells search engines
    * not to index it. Set to false only when the launch checklist is done.

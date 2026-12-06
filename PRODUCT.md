@@ -60,7 +60,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on recreati
 - **Voice:** useful, welcoming, informative, and lighthearted. Humor is warm and occasional. Safety instructions and important facts come first. Plain language at about a grade 8 reading level. Abbreviations are spelled out on first use. No em dashes in copy.
 - **Facts and positions are kept apart.** Official decisions, observations, proposals, and SVSC's own position are labeled as what they are.
 - **Must not feel like** (confirmed 2026-11-24): a mountain-bike brand, an angry campaign, a government site, or a slick startup. It should feel like neighbors made it.
-- **Assets:** SVSC has a logo (`public/logo-mark.svg`, `public/logo-wide.svg`) and photos of its trail days and trails, supplied by the project lead on 2026-12-06. Photos on the site show nobody who can be recognized, until the people in them (or a parent, for children) have said yes. It has no set brand colors.
+- **Assets:** SVSC has a logo (`public/logo-mark.svg`, `public/logo-wide.svg`) and photos of its trail days and trails, supplied by the project lead on 2026-12-06. K. Badash shared the photos with SVSC for its use and is credited in the footer. Photos on the site show nobody who can be recognized, until the people in them (or a parent, for children) have said yes. It has no set brand colors.
 - **Pinned visual direction** (chosen by the project lead 2026-11-24): "trailhead kiosk". Forest green, cedar brown, cream, dark ink. Headings in Overpass, body text in Atkinson Hyperlegible. Light theme only. A few real SVSC photos, shown as pinned prints; never stock photos.
 
 ## Evidence on Hand

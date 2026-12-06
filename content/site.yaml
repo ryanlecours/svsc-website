@@ -17,6 +17,9 @@ description:
 social:
   instagram: https://www.instagram.com/suddenvalleysafecycling/
 
+# Who to thank for the photos. Shown at the bottom of every page.
+photoCredit: K. Badash
+
 # While this is true, every page shows a "draft" banner and asks search
 # engines not to list the site. Change it to false only when the launch
 # checklist in docs/launch-checklist.md is complete.

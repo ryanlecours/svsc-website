@@ -42,6 +42,7 @@ const en = {
     accessibility: "Accessibility",
     wave: "Built by neighbors in Sudden Valley. Wave at each other out there.",
     license: "Text on this site is free to share with credit (CC BY 4.0).",
+    photos: "Photos courtesy of {name}.",
   },
   common: {
     updated: "Last updated",
@@ -308,6 +309,7 @@ const es: Messages = {
     accessibility: "Accesibilidad",
     wave: "Hecho por vecinos de Sudden Valley. Salúdense allá afuera.",
     license: "El texto de este sitio se puede compartir dando crédito (CC BY 4.0).",
+    photos: "Fotos cortesía de {name}.",
   },
   common: {
     updated: "Última actualización",

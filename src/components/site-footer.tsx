@@ -92,7 +92,10 @@ export function SiteFooter({ locale }: { locale: Locale }) {
       <div className="border-t border-cream-50/25">
         <div className="wrap flex flex-wrap justify-between gap-x-8 gap-y-2 py-5 text-[0.98rem] text-cream-50/90">
           <p>{m.footer.wave}</p>
-          <p>{m.footer.license}</p>
+          <p>
+            {m.footer.license}
+            {site.photoCredit ? ` ${m.footer.photos.replace("{name}", site.photoCredit)}` : null}
+          </p>
         </div>
       </div>
     </footer>
