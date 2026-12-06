@@ -15,7 +15,7 @@ Recibe las novedades de SVSC por correo electrónico. Escribe a [svsafecycling@g
 
 ## Ven a una jornada de trabajo {#work-parties}
 
-![Una persona voluntaria, vista de espaldas, sube por un sendero del bosque con una cubeta en cada mano. A un lado del camino hay herramientas para trabajar el sendero.](/images/work-party-carrying-buckets.jpg "Subiendo grava por Bottoms Up durante la jornada de trabajo de septiembre de 2025.")
+![Una persona voluntaria, vista de espaldas, sube por un sendero del bosque con una cubeta en cada mano. A un lado del camino hay herramientas para trabajar el sendero.](/images/work-party-carrying-buckets.jpg "Subiendo cubetas por Bottoms Up durante una jornada de trabajo.")
 
 En las jornadas de trabajo se construyen y se cuidan los senderos. Las próximas aparecen en el [calendario](/calendar/), con el lugar, la tarea y lo que hay que llevar.
 

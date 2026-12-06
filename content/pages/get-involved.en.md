@@ -14,7 +14,7 @@ Get SVSC updates by email. Write to [svsafecycling@gmail.com](mailto:svsafecycli
 
 ## Come to a work party {#work-parties}
 
-![A volunteer, seen from behind, walks up a forest trail carrying a bucket in each hand. Trail tools are laid out on the bank beside the path.](/images/work-party-carrying-buckets.jpg "Carrying gravel up Bottoms Up at the September 2025 trail day.")
+![A volunteer, seen from behind, walks up a forest trail carrying a bucket in each hand. Trail tools are laid out on the bank beside the path.](/images/work-party-carrying-buckets.jpg "Carrying buckets up Bottoms Up at a trail day.")
 
 Work parties are where trails get built and looked after. Upcoming ones are listed on the [calendar](/calendar/) with the place, the task and what to bring.
 

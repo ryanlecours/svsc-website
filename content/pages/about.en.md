@@ -31,7 +31,7 @@ SVSC is the official maintainer of these trails. Each name links to the trail's 
 - [Bottoms Up](https://www.trailforks.com/trails/bottoms-up-162512/)
 - [Cougar Ridge](https://www.trailforks.com/trails/cougar-ridge-50246/)
 
-![A trail sign lying on the forest floor next to a cordless drill, ready to be put up. It reads "Bottoms Up, adopted by Sudden Valley Safe Cycling" and shows the round SVSC logo, a smiling face with a bicycle for eyes.](/images/trail-sign-bottoms-up.jpg "The Bottoms Up trail sign, about to go up at the March 2025 trail day.")
+![A trail sign lying on the forest floor next to a cordless drill, ready to be put up. It reads "Bottoms Up, adopted by Sudden Valley Safe Cycling" and shows the round SVSC logo, a smiling face with a bicycle for eyes.](/images/trail-sign-bottoms-up.jpg "The Bottoms Up trail sign, about to go up at a trail day.")
 
 > TODO: SVSC to add the other trails it maintains, say in words where each one is, and say who SVSC maintains them for or with, for example under a trail adoption agreement.
 
@@ -39,19 +39,18 @@ To report trail work that is needed, on these trails or any other, use [Trailfor
 
 ## Who we are
 
-SVSC is run by volunteers who live in and around Sudden Valley. A small steering committee keeps the projects moving between meetings.
+SVSC is run by volunteers.
 
-> TODO: SVSC to confirm that it has a steering committee and who is on it. For each person who agrees to be listed, add their name, role and a one or two sentence bio to content/people.yaml. List only people who have said yes.
+> TODO: SVSC to say whether it has a steering committee and who is on it. For each person who agrees to be listed, add their name, role and a one or two sentence bio to content/people.yaml. List only people who have said yes.
 
 ## How SVSC works
 
-Anyone can take part. SVCA says its clubs are free to join and open to all ages, and SVSC is no different: you do not need a bike, a membership or any experience.
+Anyone can take part. SVSC is an SVCA club, and SVCA's [list of groups and clubs](https://www.suddenvalley.com/resident-resources/groups-and-clubs/) says its clubs are free to join and open to all ages.
 
-- **Meetings.** SVCA's club list says SVSC meets on the first Monday of the month at 7 PM at El Agave. Everyone is welcome, whatever part of our work interests you.
-- **How decisions are made.** Members talk ideas through at meetings and by email, and the steering committee follows up on what is agreed.
+- **Meetings.** SVSC meets on the first Monday of the month at 7 PM at El Agave. Everyone is welcome, whatever part of our work interests you.
 - **How to join.** Come to a meeting or a [work party](/get-involved/#work-parties), or write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com) and ask to be added to our updates.
 
-> TODO: SVSC to add El Agave's address, and to say how decisions are really made, for example by consensus or a vote, and who can vote. The lines above about decisions and the steering committee are guesses. Then add the meetings to the calendar.
+> TODO: SVSC to add El Agave's address, and to say how decisions are made, for example by consensus or a vote, and who can vote. Then add the meetings to the calendar.
 
 ## SVSC and other organizations
 

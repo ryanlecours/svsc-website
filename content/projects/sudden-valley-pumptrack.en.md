@@ -1,6 +1,6 @@
 ---
 title: Sudden Valley pumptrack
-summary: SVSC would like to build a pumptrack in Sudden Valley, a place for riders of all ages to practice close to home. A location has not been chosen.
+summary: A pumptrack for Sudden Valley. A location has not been confirmed. Details are being written.
 status: to-confirm
 order: 2
 updated: 2026-12-06
@@ -8,19 +8,15 @@ updated: 2026-12-06
 
 ## What is a pumptrack?
 
-A pumptrack is a short loop of dirt or paved rollers and banked turns. Riders keep moving by pushing down and pulling up with their body, "pumping" instead of pedaling. It is a fun, low-risk place for kids and adults to build skills on bikes, scooters, skateboards and balance bikes, and it fits in a small space.
-
-![Three small children in helmets ride balance bikes around a low mound of sand inside a wooden frame, a tiny homemade pumptrack.](/images/kids-mini-pumptrack.jpg "Kids riding a homemade mini pumptrack in Sudden Valley.")
+A pumptrack is a short loop of dirt or paved rollers and banked turns. Riders keep moving by pushing down and pulling up with their body, "pumping" instead of pedaling. People ride pumptracks on bikes, scooters, skateboards and balance bikes.
 
 ## What is proposed?
 
-SVSC would like a pumptrack in Sudden Valley, so neighbors have a place to ride and practice without driving to a trailhead.
-
-> TODO: SVSC to say what is actually proposed: dirt or paved, roughly how big, and who it is for. The paragraph above is a guess from the page title.
+> TODO: SVSC to say what is proposed: dirt or paved, roughly how big, and who it is for.
 
 ## Where would it go?
 
-A location has not been chosen yet. We will share it here once it is confirmed and the landowner has agreed.
+A location has not been confirmed. We will share it here once it is.
 
 > TODO: Do not name a location until it is confirmed and allowed.
 
