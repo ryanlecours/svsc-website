@@ -20,7 +20,7 @@ description:
 # While this is true, every page shows a "draft" banner and asks search
 # engines not to list the site. Change it to false only when the launch
 # checklist in docs/launch-checklist.md is complete.
-draft: true
+draft: false
 
 # Switches for features that are built later or need a decision first.
 features:

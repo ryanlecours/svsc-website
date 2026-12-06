@@ -32,7 +32,7 @@
   // A second, temporary address ending in workers.dev. It is useful for
   // checking the site before the domain works. Set this to false at launch so
   // the site has one public address.
-  "workers_dev": true,
+  "workers_dev": false,
 
   // Each pull request gets its own preview address.
   "preview_urls": true,
