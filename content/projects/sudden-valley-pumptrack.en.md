@@ -30,7 +30,7 @@ A location has not been confirmed. We will share it here once it is.
 
 ## How you can help
 
-Tell us what you would want from a pumptrack, or offer to help: write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Sudden%20Valley%20pumptrack). When there are work parties for it, they will be on the [calendar](/calendar/).
+Tell us what you would want from a pumptrack, or offer to help: write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Sudden%20Valley%20pumptrack).
 
 > TODO: SVSC to confirm this is how it wants people to help. Keep the pumptrack's funding separate from other campaigns, and do not ask for money here until donations are switched on.
 

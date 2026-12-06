@@ -66,11 +66,13 @@ export function Slideshow({
 
   const running = total > 1 && !paused && !hover && !lessMotion;
 
+  // Each photo gets its full six seconds, even right after someone presses
+  // an arrow: the timer starts again whenever the photo changes.
   useEffect(() => {
     if (!running) return;
-    const timer = window.setInterval(() => move(1), HOLD);
-    return () => window.clearInterval(timer);
-  }, [running, total]);
+    const timer = window.setTimeout(() => move(1), HOLD);
+    return () => window.clearTimeout(timer);
+  }, [running, index]);
 
   if (total === 0) return null;
   const current = slides[index];
