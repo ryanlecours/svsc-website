@@ -66,11 +66,8 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       2026-12-06: pull request 18 ran a "Workers Builds: svsc-website" check.
 - [x] Turn on preview builds, so each pull request gets a preview link. Checked 2026-12-06:
       Cloudflare posted a preview link on pull request 18.
-- [x] After the first deployment, check that suddenvalleysafecycling.org shows the site. The
+- [ ] After the first deployment, check that suddenvalleysafecycling.org shows the site. The
       domain is set in `wrangler.jsonc`, so Cloudflare attaches it without a dashboard step.
-      Checked 2026-12-06 by Claude, working for Ryan, in
-      Ryan's browser: the home page loaded at the domain, in draft
-      mode, and robots.txt blocked search engines.
 - [x] Set `url` in `content/site.yaml` to the real address.
 - [ ] Set up email forwarding so an address at the domain reaches the SVSC inbox.
 - [ ] Create the deploy hook for the nightly rebuild and save it as the `CLOUDFLARE_DEPLOY_HOOK`

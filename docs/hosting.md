@@ -117,10 +117,12 @@ All of these steps are in the Cloudflare dashboard, under **Compute**, then **Em
 1. **Add the inbox.** Open **Destination Addresses** and add the SVSC Gmail address. Cloudflare
    sends a verification email to it: open it and select **Verify email address**. Rules that point
    to an unverified address stay switched off.
-2. **Turn on routing for the domain.** Select **Onboard Domain** and choose
-   suddenvalleysafecycling.org. Cloudflare adds the mail records (MX, SPF and DKIM) to the domain's
-   DNS for you. First check **DNS**, then **Records** for existing `MX` records. If another email
-   provider's records are there, follow Cloudflare's guide to moving them before you continue.
+2. **Turn on routing for the domain.** First open **DNS**, then **Records**, and look for
+   existing `MX` (mail exchange) records. If another email provider's records are there, follow
+   Cloudflare's guide to moving them before you continue. Then go back to Email Routing, select
+   **Onboard Domain** and choose suddenvalleysafecycling.org. Cloudflare adds the DNS (Domain Name
+   System) records that tell other mail servers where to deliver the domain's mail and show that
+   forwarded mail is genuine (the MX, SPF and DKIM records).
 3. **Create the address.** Open **Routing Rules**, select **Create routing rule**, enter `hello`
    (or the name SVSC prefers) as the email pattern, choose **Send to an email** as the action and
    the Gmail address as the destination, then **Save**. Do this right after step 2: once the domain
