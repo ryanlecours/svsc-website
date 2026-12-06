@@ -223,7 +223,7 @@ The system targets WCAG 2.2 Level AA. Meaning is never carried by color alone: t
 - One authored animation: the three planks swing and settle on the signpost when the page opens. Reduced motion turns it off.
 
 **Known gaps (state them, do not paper over them):**
-- The "SVSC" plate in the header is a stand-in until the real logo file arrives.
+- The header shows the round SVSC logo (`public/logo-mark.svg`, from the logo PDF SVSC supplied).
 - No maps exist yet. Photos live in `public/images/` at 3:2, in two sizes (1600 and 800 wide).
 
 ## Colors
@@ -380,7 +380,7 @@ The day's news, pinned up.
 A flat printed sign on a reading page: a 2px Ink border, square corners, an Ink board edge (`0 4px 0`), on Road-Sign Yellow for warnings and key road facts or on Paper Cream for a neutral call to action. It is composed from utilities in three views today and has no class of its own yet.
 
 ### Navigation
-- **Brand:** a 3.1rem green plate reading "SVSC" (a stand-in for the logo) beside the full name in Overpass 800 on two lines.
+- **Brand:** the round SVSC logo (`public/logo-mark.svg`, `.logo-mark`) beside the full name in Overpass 800 on two lines.
 - **Nav links:** Overpass 650 at 1.04rem in Ink, 2.75rem minimum height, no underline at rest. Hover adds a 3px Cedar Post underline. The current page gets a 3px Sign Green underline and the red "you are here" dot, with `aria-current="page"`.
 - **Language switch:** "English / Español" above the brand row. The current language is plain Ink text; the other is an underlined Link Forest link.
 - **Narrow screens:** below 64rem the links move into a list opened by a line-dark menu button. Escape closes it.
@@ -432,7 +432,6 @@ One ring for everything: a 3px Ink outline offset 3px with a 3px Paper Cream hal
 - **Do** keep nav links at 2.75rem minimum height and buttons at 3.1rem.
 - **Do** keep the two-tone focus ring on every interactive element, inverted on green.
 - **Do** wrap any new motion in `prefers-reduced-motion: no-preference`, and keep hover transitions between 0.16s and 0.25s on the settle curve.
-- **Do** say plainly that the header plate is a stand-in until the logo file arrives.
 
 ### Don't:
 - **Don't** use photos as decoration, and don't add a stock hero photo. Use SVSC's own photos, each with a description, and only ones where nobody can be recognized unless they have agreed.
