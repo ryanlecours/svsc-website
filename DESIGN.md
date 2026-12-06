@@ -219,7 +219,7 @@ The system targets WCAG 2.2 Level AA. Meaning is never carried by color alone: t
 - Signs are lettered in Overpass at heavy weights. Reading text is Atkinson Hyperlegible Next at 18px.
 - Depth comes from thick board edges (a hard 4px offset in a darker shade), not from soft floating shadows.
 - Lists are rows divided by dashed trail lines, not grids of cards.
-- Light theme only. No maps ship today. Photos are SVSC's own, shown as pinned prints (`.photo`). Under the homepage signpost, one print fades between trail day photos every six seconds (`.slideshow`). It has a pause button and arrows, stops while the pointer or keyboard is on it, and does not move on its own for people who ask for less motion.
+- Light theme only. No maps ship today. Photos are SVSC's own, shown as pinned prints (`.photo`). Under the homepage signpost, one print fades between trail day and riding photos every six seconds (`.slideshow`). It has a pause button and arrows, waits while a mouse pointer is on it, pauses when someone reaches it by keyboard, and does not move on its own for people who ask for less motion.
 - One authored animation: the three planks swing and settle on the signpost when the page opens. Reduced motion turns it off.
 
 **Known gaps (state them, do not paper over them):**

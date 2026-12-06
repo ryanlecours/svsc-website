@@ -94,7 +94,7 @@ export const HomeSchema = z.object({
         caption: Localized,
       }),
     )
-    .max(8)
+    .max(20)
     .default([]),
   /**
    * The row of photos above the closing section. Each file lives in

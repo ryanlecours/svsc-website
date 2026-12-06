@@ -29,8 +29,9 @@ function watchMotion(onChange: () => void) {
 
 /**
  * Photos that fade from one to the next, like prints being swapped on the
- * board. It stops while the pointer or the keyboard is on it, and it has a
- * pause button, so nobody is made to read a moving caption.
+ * board. It waits while a mouse pointer is on it, it pauses when someone
+ * reaches it with the keyboard, and it has a pause button, so nobody is made
+ * to read a moving caption.
  *
  * Without JavaScript the first photo simply stays up.
  */
@@ -55,14 +56,15 @@ export function Slideshow({
     { index: 0, fetched: new Set([0, 1 % total]) },
   );
   const [paused, setPaused] = useState(false);
-  const [busy, setBusy] = useState(false);
+  // True while a mouse pointer rests on the photos.
+  const [hover, setHover] = useState(false);
   const lessMotion = useSyncExternalStore(
     watchMotion,
     () => window.matchMedia(motionQuery).matches,
     () => false,
   );
 
-  const running = total > 1 && !paused && !busy && !lessMotion;
+  const running = total > 1 && !paused && !hover && !lessMotion;
 
   useEffect(() => {
     if (!running) return;
@@ -78,10 +80,18 @@ export function Slideshow({
       role="group"
       aria-label={strings.label}
       className={`photo slideshow ${className}`}
-      onMouseEnter={() => setBusy(true)}
-      onMouseLeave={() => setBusy(false)}
-      onFocus={() => setBusy(true)}
-      onBlur={() => setBusy(false)}
+      // Only a mouse can hover. A finger tapping the photos must not leave
+      // them stuck.
+      onPointerEnter={(event) => {
+        if (event.pointerType === "mouse") setHover(true);
+      }}
+      onPointerLeave={() => setHover(false)}
+      // Someone arriving by keyboard gets a still photo. The Pause button
+      // then reads "Play", and pressing it starts the photos again.
+      onFocus={(event) => {
+        const cameFromOutside = !event.currentTarget.contains(event.relatedTarget);
+        if (cameFromOutside && event.target.matches(":focus-visible")) setPaused(true);
+      }}
     >
       <div className="slideshow-frame">
         {slides.map((slide, i) =>

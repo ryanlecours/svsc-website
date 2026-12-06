@@ -36,7 +36,7 @@ gate13:
     es: El Condado de Whatcom estableció una zona donde se prohíbe estacionar en Lake Louise Road, cerca de Western Lane, donde mucha gente se estacionaba para llegar a Galbraith Mountain. El Condado también estudia opciones de acceso, estacionamiento y seguridad, que deben presentarse antes del 1 de abril de 2027.
 
 # The slideshow under the signpost at the top of the homepage. The photos
-# fade from one to the next. Up to eight. Keep each caption to a few words.
+# fade from one to the next. Up to twenty. Keep each caption to a few words.
 # The same rules as the photos below: files in public/images/, "alt" says what
 # is in the photo, and nobody recognizable unless they have said yes.
 slideshow:
@@ -47,6 +47,13 @@ slideshow:
     caption:
       en: Many hands on a new line of trail.
       es: Muchas manos en un tramo nuevo de sendero.
+  - src: /images/riders-cougar-ridge-ferns.jpg
+    alt:
+      en: Three riders, small and far off, follow a winding dirt trail through sword ferns under tall, mossy trees.
+      es: Tres ciclistas, pequeños y a lo lejos, siguen un sendero de tierra con curvas entre helechos, bajo árboles altos cubiertos de musgo.
+    caption:
+      en: Riding Cougar Ridge together.
+      es: Rodando juntos por Cougar Ridge.
   - src: /images/work-party-carrying-buckets.jpg
     alt:
       en: A volunteer, seen from behind, walks up a forest trail carrying a bucket in each hand. Trail tools are laid out on the bank beside the path.
@@ -54,6 +61,13 @@ slideshow:
     caption:
       en: Two buckets at a time.
       es: Dos cubetas a la vez.
+  - src: /images/rider-cougar-ridge-descent.jpg
+    alt:
+      en: A rider in a white helmet comes down a narrow dirt trail on a steep, mossy slope between tall tree trunks.
+      es: Una persona en bicicleta, con casco blanco, baja por un sendero angosto de tierra en una ladera empinada y musgosa, entre troncos altos.
+    caption:
+      en: Coming down Cougar Ridge.
+      es: Bajando por Cougar Ridge.
   - src: /images/trail-rock-armoring.jpg
     alt:
       en: A close view of rocks fitted together across a muddy dip in a trail. Two volunteers' boots stand at the far edge.
@@ -61,6 +75,20 @@ slideshow:
     caption:
       en: Rock set into a soft spot.
       es: Piedra colocada en un tramo blando.
+  - src: /images/trail-cougar-ridge-fresh.jpg
+    alt:
+      en: A wide, freshly shaped dirt trail curves uphill between sword ferns and tall trees.
+      es: Un sendero de tierra ancho y recién formado sube en curva entre helechos y árboles altos.
+    caption:
+      en: Freshly shaped trail on Cougar Ridge.
+      es: Sendero recién formado en Cougar Ridge.
+  - src: /images/rider-cougar-ridge-bend.jpg
+    alt:
+      en: Seen from far away between two big tree trunks, a rider rounds a bend on a trail that winds through ferns.
+      es: Vista de lejos entre dos troncos grandes, una persona en bicicleta toma una curva en un sendero que serpentea entre helechos.
+    caption:
+      en: Around the bend.
+      es: Tomando la curva.
   - src: /images/work-party-walking-in.jpg
     alt:
       en: A group of volunteers and a dog, seen from behind, walk up a dirt trail through green forest toward the day's work.
@@ -68,6 +96,48 @@ slideshow:
     caption:
       en: Walking in. Dogs help too.
       es: Rumbo al trabajo. Los perros también ayudan.
+  - src: /images/rider-cougar-ridge-tall-trees.jpg
+    alt:
+      en: A rider looks tiny on a trail at the foot of very tall, straight trees. Ferns cover the forest floor.
+      es: Una persona en bicicleta se ve diminuta en un sendero al pie de árboles muy altos y rectos. Los helechos cubren el suelo del bosque.
+    caption:
+      en: Small rider, tall trees.
+      es: Una bicicleta pequeña entre árboles altos.
+  - src: /images/trail-cougar-ridge-rock.jpg
+    alt:
+      en: A patch of broken rock packed into dark, freshly dug soil on a trail. Nobody is in the photo.
+      es: Un tramo de piedra partida colocada sobre tierra oscura recién cavada en un sendero. No hay personas en la foto.
+    caption:
+      en: Rock laid down to firm up the trail.
+      es: Piedra colocada para dar firmeza al sendero.
+  - src: /images/rider-cougar-ridge-passing.jpg
+    alt:
+      en: A rider, seen from the side and blurred by speed, passes behind thin tree trunks. A mossy bank rises behind.
+      es: Una persona en bicicleta, vista de lado y borrosa por la velocidad, pasa detrás de unos troncos delgados. Al fondo sube una ladera con musgo.
+    caption:
+      en: Passing through the trees.
+      es: Pasando entre los árboles.
+  - src: /images/trail-bottoms-up-mist.jpg
+    alt:
+      en: A dirt trail bends through bright green moss and ferns. Mist hangs between the dark tree trunks behind.
+      es: Un sendero de tierra hace una curva entre musgo verde brillante y helechos. Al fondo hay neblina entre los troncos oscuros.
+    caption:
+      en: Mist on Bottoms Up.
+      es: Neblina en Bottoms Up.
+  - src: /images/rider-cougar-ridge-far.jpg
+    alt:
+      en: A rider, far off, comes along a trail above a slope thick with ferns, fallen branches and a mossy stump.
+      es: A lo lejos, una persona en bicicleta avanza por un sendero sobre una ladera llena de helechos, ramas caídas y un tocón con musgo.
+    caption:
+      en: Riding Cougar Ridge.
+      es: Rodando por Cougar Ridge.
+  - src: /images/trail-cougar-ridge-forest.jpg
+    alt:
+      en: A dark dirt trail runs uphill into a forest of tall, straight trees.
+      es: Un sendero de tierra oscura sube y se pierde en un bosque de árboles altos y rectos.
+    caption:
+      en: The trail on Cougar Ridge.
+      es: El sendero de Cougar Ridge.
   - src: /images/trail-sign-bottoms-up.jpg
     alt:
       en: A trail sign lying on the forest floor next to a cordless drill, ready to be put up. It reads "Bottoms Up, adopted by Sudden Valley Safe Cycling" and shows the round SVSC logo.
