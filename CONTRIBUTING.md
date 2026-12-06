@@ -142,7 +142,8 @@ involved? What can the public do? Where can I read more?
    ```
 
    Write the description and caption in the page's language. The homepage photos are listed in
-   `content/home.yaml` instead, with an English and a Spanish line for each.
+   `content/home.yaml` instead, with an English and a Spanish line for each: `slideshow` is the
+   fading set under the signpost, and `photos` is the row near the bottom.
 
 Do not upload original, full-size photos. Keep those somewhere else.
 

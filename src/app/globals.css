@@ -915,6 +915,73 @@
     color: var(--color-ink-700);
   }
 
+  /* The slideshow on the homepage: photos stacked on one spot, fading from
+     one to the next. */
+  .slideshow-frame {
+    position: relative;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 0.2rem;
+    background: var(--color-cream-200);
+  }
+
+  .slideshow-frame img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+  }
+
+  .slideshow-frame img[data-current="true"] {
+    opacity: 1;
+  }
+
+  .slideshow-caption {
+    /* Room for two lines, so the buttons below do not jump about. */
+    min-height: 3em;
+    padding: 0.55rem 0.35rem 0;
+    font-size: 0.98rem;
+    line-height: 1.4;
+    color: var(--color-ink-700);
+  }
+
+  .slideshow-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.35rem 0.2rem;
+  }
+
+  .slideshow-controls button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0.3rem 0.8rem 0.2rem;
+    border: 2px solid var(--color-ink-900);
+    border-radius: 0.5rem;
+    background: var(--color-cream-50);
+    color: var(--color-ink-900);
+    font-family: var(--font-display);
+    font-weight: 750;
+    font-size: 1rem;
+    line-height: 1.1;
+    cursor: pointer;
+  }
+
+  .slideshow-controls button:hover {
+    background: var(--color-forest-100);
+  }
+
+  .slideshow-count {
+    margin-left: auto;
+    font-size: 0.95rem;
+    color: var(--color-ink-700);
+  }
+
   .prose .photo {
     margin-top: 1.4em;
     margin-bottom: 1.6em;

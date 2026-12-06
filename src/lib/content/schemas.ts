@@ -81,6 +81,20 @@ export const HomeSchema = z.object({
     text: Localized,
   }),
   /**
+   * The slideshow under the signpost at the top of the homepage. Same shape
+   * as `photos` below. Keep the captions short: they sit in a narrow column.
+   */
+  slideshow: z
+    .array(
+      z.object({
+        src: z.string().regex(/^\/images\/[a-z0-9-]+\.jpg$/),
+        alt: Localized,
+        caption: Localized,
+      }),
+    )
+    .max(8)
+    .default([]),
+  /**
    * The row of photos above the closing section. Each file lives in
    * `public/images/`. `alt` says what is in the photo, for people who
    * cannot see it.

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Contours, DateLeaf, JsonLd, Photo, PlankLink, Tag } from "@/components/bits";
+import { Slideshow } from "@/components/slideshow";
 import { localePath, t, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/messages";
 import {
@@ -95,15 +96,28 @@ export function HomeView({ locale }: { locale: Locale }) {
             </div>
           </div>
 
-          <nav aria-label={m.home.answersLabel}>
-            <ul className="signpost">
-              {home.quickAnswers.map((answer) => (
-                <li key={answer.href}>
-                  <PlankLink href={href(answer.href)}>{t(locale, answer.question)}</PlankLink>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          <div>
+            <nav aria-label={m.home.answersLabel}>
+              <ul className="signpost">
+                {home.quickAnswers.map((answer) => (
+                  <li key={answer.href}>
+                    <PlankLink href={href(answer.href)}>{t(locale, answer.question)}</PlankLink>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            {/* Trail day photos, fading from one to the next. */}
+            <Slideshow
+              slides={home.slideshow.map((slide) => ({
+                src: slide.src,
+                alt: t(locale, slide.alt),
+                caption: t(locale, slide.caption),
+              }))}
+              strings={m.home.slideshow}
+              className="mt-2"
+            />
+          </div>
         </div>
 
         {locale === "es" ? (
