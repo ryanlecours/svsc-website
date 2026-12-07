@@ -28,4 +28,4 @@ jobs:
 
       - name: Explain why nothing happened
         if: ${{ env.HOOK == '' }}
-        run: echo "No CLOUDFLARE_DEPLOY_HOOK secret is set, so no rebuild was requested."
+        run: echo "::warning::No CLOUDFLARE_DEPLOY_HOOK secret is set, so no rebuild was requested. See docs/hosting.md."

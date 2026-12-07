@@ -65,8 +65,10 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 
 ## Hosting
 
-- [ ] Connect the repository to Cloudflare Workers (see [hosting.md](hosting.md)).
-- [ ] Turn on preview builds, so each pull request gets a preview link.
+- [x] Connect the repository to Cloudflare Workers (see [hosting.md](hosting.md)). Checked
+      2026-12-06: pull request 18 ran a "Workers Builds: svsc-website" check.
+- [x] Turn on preview builds, so each pull request gets a preview link. Checked 2026-12-06:
+      Cloudflare posted a preview link on pull request 18.
 - [ ] After the first deployment, check that suddenvalleysafecycling.org shows the site. The
       domain is set in `wrangler.jsonc`, so Cloudflare attaches it without a dashboard step.
 - [x] Set `url` in `content/site.yaml` to the real address.
