@@ -7,9 +7,12 @@ name: Link check
 # Links to our own address are skipped: they are checked by the build, and
 # the live site may be behind the code in this repository.
 #
-# Links to Trailforks are skipped too. Trailforks shows automated visitors a
-# "checking your browser" page instead of the trail, so every link to it would
-# look broken here. Check those links by hand now and then.
+# Some sites turn away automated visitors, so every link to them would look
+# broken here. They are skipped too. Check their links by hand now and then:
+# - Trailforks shows a "checking your browser" page instead of the trail.
+# - whatcomcounty.us answers 403 (forbidden).
+# - whatcom.legistar.com (the County Council calendar) resets the connection.
+# - The Bellingham Herald does not answer at all.
 #
 # Email addresses are not checked: lychee skips them unless told otherwise.
 
@@ -36,7 +39,10 @@ jobs:
       - run: npm ci
       - run: npm run build
 
+      # A dozen links take seconds. If a site stalls, fail fast instead of
+      # using up the whole job.
       - name: Check outside links
+        timeout-minutes: 5
         uses: lycheeverse/lychee-action@v2
         with:
           fail: true
@@ -45,5 +51,8 @@ jobs:
             --exclude-loopback
             --exclude 'suddenvalleysafecycling\.org'
             --exclude 'trailforks\.com'
+            --exclude 'whatcomcounty\.us'
+            --exclude 'whatcom\.legistar\.com'
+            --exclude 'bellinghamherald\.com'
             --max-retries 2
             './out/**/*.html'
