@@ -14,6 +14,7 @@ name: Link check
 # - whatcomcounty.us answers 403 (forbidden).
 # - whatcom.legistar.com (the County Council calendar) resets the connection.
 # - The Bellingham Herald does not answer at all.
+# - imba.com answers 403 to GitHub's servers, though it loads fine elsewhere.
 #
 # Email addresses are not checked: lychee skips them unless told otherwise.
 
@@ -57,5 +58,6 @@ jobs:
             --exclude 'whatcomcounty\.us'
             --exclude 'whatcom\.legistar\.com'
             --exclude 'bellinghamherald\.com'
+            --exclude 'imba\.com'
             --max-retries 2
             './out/**/*.html'
