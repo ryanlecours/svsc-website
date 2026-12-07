@@ -83,7 +83,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 ## Going live
 
 - [ ] `npm run check:launch` passes.
-- [ ] Set `draft: false` in `content/site.yaml`.
-- [ ] Set `workers_dev` to `false` in `wrangler.jsonc`, so the site has one public address.
+- [x] Set `draft: false` in `content/site.yaml`.
+- [x] Set `workers_dev` to `false` in `wrangler.jsonc`, so the site has one public address.
 - [ ] Add the site to Google Search Console and Bing Webmaster Tools and submit `sitemap.xml`.
 - [ ] Ask SVCA, County Parks and WMBC whether they will link to the parking page.
