@@ -10,6 +10,8 @@ name: Link check
 # Links to Trailforks are skipped too. Trailforks shows automated visitors a
 # "checking your browser" page instead of the trail, so every link to it would
 # look broken here. Check those links by hand now and then.
+#
+# Email addresses are not checked: lychee skips them unless told otherwise.
 
 on:
   schedule:
@@ -41,7 +43,6 @@ jobs:
           args: >-
             --no-progress
             --exclude-loopback
-            --exclude-mail
             --exclude 'suddenvalleysafecycling\.org'
             --exclude 'trailforks\.com'
             --max-retries 2
