@@ -3,7 +3,7 @@ title: Plan a visit
 seoTitle: Getting to Galbraith and Lookout Mountain from Sudden Valley
 description: How to reach Galbraith Mountain and Lookout Mountain from Sudden Valley, including where to park, routes from each parking area, and bus options.
 lead: The short version. Know where you will park before you leave home, and pick the route with the least time on the road.
-updated: 2026-11-24
+updated: 2026-12-09
 ---
 
 ## Parking {#parking}
@@ -16,13 +16,15 @@ For the story behind the change, see [Lake Louise Road: parking and safety at Ga
 
 Each parking area on [Where can I park?](/plan-a-visit/where-to-park/) comes with a route to Galbraith Mountain, with its distance, climbing and how much of it is on trail, dirt road or pavement. Where you have a choice, take the route that keeps you off Lake Louise Road the longest.
 
-> TODO: SVSC to add trail access notes: seasonal closures or trail dates, rules that apply at each gate, and a simple map with a written description.
+For trail conditions and closures, check [Trailforks](https://www.trailforks.com/) before you go. Riders post trail reports there, for example for a downed tree or a washout.
+
+> TODO: SVSC to add the rules that apply at each gate, and a simple map with a written description.
 
 ## By bus {#by-bus}
 
-> TODO: SVSC to confirm the bus route and the nearest stops, and whether the buses carry bikes.
+Whatcom Transportation Authority (WTA) Route 512, "Sudden Valley & Downtown", runs between Sudden Valley and downtown Bellingham. For stops and times, use the [WTA trip planner](https://schedules.ridewta.com/).
 
-Until we have confirmed the details, check the [Whatcom Transportation Authority (WTA)](https://www.ridewta.com/) for routes and schedules to Sudden Valley.
+WTA buses carry bikes on a rack on the front. Spaces are first come, first served. Electric bikes are allowed up to 50 pounds, but tandem and three-wheeled bikes are not. When it is safe and there is room, the driver may let up to two bikes on board. The full rules are on WTA's [bikes page](https://www.ridewta.com/bikes/).
 
 ## Rules to know {#rules}
 

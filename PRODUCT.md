@@ -51,7 +51,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on recreati
 - Nothing personal is stored in the repository or on the site: no subscriber lists, no private contact details, no photos of identifiable people without recorded consent.
 - Terminology: "Gate 13" and "Gate 9" are local shorthand and must be explained on first use. Use official place names: Lookout Mountain Forest Preserve, Stimpson Family Nature Reserve.
 
-**Undecided (do not invent):** the mission statement and steering committee bios; whether SVSC is a registered organization; the email service and postal address for the mailing list; which projects get pages and each project's status; bus guidance; the meaning of Gate 13 and Gate 9 in SVSC's own words.
+**Undecided (do not invent):** the mission statement and steering committee bios; whether SVSC is a registered organization; the email service and postal address for the mailing list; which projects get pages and each project's status; the meaning of Gate 13 and Gate 9 in SVSC's own words.
 
 ## Brand Commitments
 
