@@ -52,9 +52,22 @@ for example `18:30`.
 - A Spanish page marked `translation: pending` shows a "pending review" tag until a fluent speaker
   has checked it. After the review, change it to `translation: reviewed`.
 
+## The easy way: the editor
+
+To post an update or add an event, you do not need to touch any files. Open
+[suddenvalleysafecycling.org/admin](https://suddenvalleysafecycling.org/admin/), click **Login with
+GitHub**, pick **Updates** or **Events**, and click **New**. Fill in the boxes (English on the
+left, Spanish on the right if you can) and click **Save**. The editor opens the pull request for
+you, and the steps above happen as usual. You can come back to your entry under **Workflow**.
+
+If you leave the Spanish side empty, the Spanish site shows the English until someone translates
+it. [docs/editor-setup.md](docs/editor-setup.md) has the details.
+
 ## Recipes
 
 ### Add an event
+
+The quickest way is the editor (see above). To do it by hand:
 
 1. In `content/events/`, open an existing event and copy its contents.
 2. Create a new file in the same folder. Name it with the date first, then a few words:
@@ -85,12 +98,15 @@ Past events move to the archive on their own. You do not need to delete them.
 
 ### Post an update
 
+The quickest way is the editor (see above). To do it by hand:
+
 1. In `content/updates/`, copy an existing `.en.md` file.
 2. Name the new file with the date first: `2027-01-20-county-parks-meeting.en.md`.
 3. Fill in the block at the top (title, date, a one-sentence summary, source links) and write the
    update underneath. **Every update needs at least one source link.**
 4. If you can, add the Spanish twin with the same name ending in `.es.md` and
-   `translation: pending`.
+   `translation: pending`. A Spanish update shows a "pending review" tag until it says
+   `translation: reviewed`.
 
 ### Mark a parking spot as verified
 

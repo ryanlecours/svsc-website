@@ -84,8 +84,8 @@ if (errors.length === 0) {
   }
   for (const update of listUpdates("en")) {
     const es = getUpdate(update.slug, "es");
-    if (es?.meta.translation === "pending") {
-      warnings.push(`updates/${update.slug}.es.md: the translation is still marked "pending" review.`);
+    if (es && !es.fallback && es.meta.translation !== "reviewed") {
+      warnings.push(`updates/${update.slug}.es.md: the translation has not been marked "reviewed" yet.`);
     }
   }
 

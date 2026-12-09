@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Editor · Sudden Valley Safe Cycling</title>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <!--
+      The editor for updates and events (Decap CMS). Its settings are in
+      config.yml next to this file, and docs/editor-setup.md explains it.
+
+      The editor is loaded from unpkg at a fixed version. The integrity value
+      makes the browser refuse the file if it was ever changed. To upgrade, change
+      the version in both places and the integrity value (docs/editor-setup.md).
+    -->
+    <script>
+      // Sign-in runs on whichever address the editor was opened on.
+      window.CMS_MANUAL_INIT = true;
+    </script>
+    <script
+      src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"
+      integrity="sha384-MAdObDadoqoePDQvPhzv1agDE3KloGTIeks4xnidQUtcLLejonvqG0S6cAMuNa2D"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      var local = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+      CMS.init({
+        config: {
+          // On your own computer, `npx decap-server` lets the editor save
+          // straight to your copy of the files, with no sign-in.
+          local_backend: local,
+          backend: { name: "github", base_url: location.origin },
+        },
+      });
+    </script>
+  </body>
+</html>

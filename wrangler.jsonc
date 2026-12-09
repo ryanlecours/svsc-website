@@ -1,8 +1,11 @@
 // Settings for Cloudflare Workers, which hosts this site.
 //
 // The site is a folder of plain files (the `out` folder that `npm run build`
-// makes), so there is no server code here: Cloudflare just serves the files.
-// docs/hosting.md explains the one-time setup in the Cloudflare dashboard.
+// makes), and Cloudflare just serves the files. The one piece of server code,
+// worker/index.ts, handles GitHub sign-in for the editor at /admin and runs
+// only for addresses under /oauth/.
+// docs/hosting.md explains the one-time setup in the Cloudflare dashboard, and
+// docs/editor-setup.md the sign-in settings.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
 
@@ -11,9 +14,16 @@
 
   "compatibility_date": "2026-11-24",
 
+  // Sign-in for the editor at /admin. Everything else is served as plain files.
+  "main": "./worker/index.ts",
+
   "assets": {
     // The finished site.
     "directory": "./out",
+    // Lets worker/index.ts hand ordinary requests back to the plain files.
+    "binding": "ASSETS",
+    // Only these addresses reach worker/index.ts. All others skip it.
+    "run_worker_first": ["/oauth/*"],
     // An address that does not exist shows our own 404 page.
     "not_found_handling": "404-page",
     // /gate-13 is sent on to /gate-13/, which is how the site is built.

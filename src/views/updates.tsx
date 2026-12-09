@@ -95,7 +95,9 @@ export function UpdateView({ locale, slug }: { locale: Locale; slug: string }) {
         title={meta.title}
         lead={meta.summary}
         updated={meta.date}
-        translationPending={meta.translation === "pending"}
+        // A Spanish update counts as waiting for review until someone marks it
+        // `translation: reviewed`. The editor at /admin does not fill this in.
+        translationPending={update.lang === "es" && meta.translation !== "reviewed"}
         fallback={update.fallback}
       />
 
