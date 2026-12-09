@@ -130,8 +130,10 @@ finder:
           es: Escribe a SVSC
         href: mailto:svsafecycling@gmail.com
 
-# Every listing below was checked against its own website on 2026-12-09: the link
-# loads, and the organization handles what the description says.
+# Every listing below was checked against its own website on 2026-12-09 by
+# Claude Code (an AI assistant), at the project lead's request: each link was
+# opened, and the organization's own site shows it handles what the description
+# says. Confirming the WTA link does not settle the bus guidance on Plan a Visit.
 groups:
   - id: county
     title:
