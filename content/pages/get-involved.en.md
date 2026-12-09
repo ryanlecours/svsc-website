@@ -26,10 +26,7 @@ Work parties are where trails get built and looked after. Upcoming ones are list
 - **Who can help.** Anyone who is willing and physically able to help is welcome, at any age. Volunteers under 18 need approval from a parent or guardian.
 - **The work.** Depending on the job, you may be moving dirt, rocks, wood and other natural materials.
 - **Tools.** SVSC has a tool library with a Trail Boss tool package that volunteers can check out. Trail Boss tools pack down small: one handle takes different heads for digging, raking and other trail work. SVSC also keeps tools stored near the trails it maintains. Write to SVSC if you need tools or want to know where they are.
-
-> TODO: SVSC to say what is in its Trail Boss tool package.
-
-> TODO: SVSC to say how accessible work parties are.
+- **Access.** How easy a work party is to reach and take part in depends on the place and the job. If you have a disability or other needs, write to SVSC before the day to ask what the site and the work will be like.
 
 ## Speak up about Lake Louise Road {#speak-up}
 
