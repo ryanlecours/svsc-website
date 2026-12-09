@@ -14,6 +14,12 @@ We work on projects like trails and safer crossings, hold work parties, and shar
 
 See [what we are working on](/projects/) and [what is coming up](/calendar/).
 
+## Our focus
+
+SVSC's focus is cycling in and around Sudden Valley: mainly mountain biking and gravel riding, and road riding too. We advocate for the kinds of riding closest to our hearts, and we hope to build an environment and a community full of recreation that is accessible, fun and safe.
+
+We share the trails and roads with hikers, trail runners, horseback riders and many others, and we want to succeed together with them. We advocate for cycling, but never at the cost of other groups. The goal is safe ways for everyone to enjoy the outdoors.
+
 ## Our mission
 
 > TODO: SVSC has not approved a mission statement yet. Below is proposed wording, drafted from how SVSC describes itself elsewhere on this site, for SVSC to approve or rewrite.

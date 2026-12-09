@@ -18,6 +18,14 @@ items:
       en: No. Safer crossings, parking and trails matter to people who walk, run, push strollers and drive too. Our volunteers include mountain bikers, trail runners, hikers, engineers, environmentalists and neighbors, and there is no prerequisite for having your say. Everyone is welcome.
       es: No. Los cruces más seguros, el estacionamiento y los senderos también importan a quienes caminan, corren, empujan carriolas y manejan. Entre nuestros voluntarios hay ciclistas de montaña, corredores de sendero, excursionistas, ingenieros, ambientalistas y vecinos, y no hace falta ningún requisito para dar tu opinión. Todas las personas son bienvenidas.
 
+  - id: other-trail-users
+    question:
+      en: Is SVSC only for mountain bikers?
+      es: ¿SVSC es solo para ciclistas de montaña?
+    answer:
+      en: Our focus is cycling, mainly mountain biking and gravel riding, and road riding too. But we are not cyclists against everyone else. We share the trails and roads with hikers, trail runners, horseback riders and many others, and we want to succeed together with them. We advocate for cycling, but never at the cost of other groups, so that everyone has safe ways to enjoy the outdoors.
+      es: Nuestro enfoque es el ciclismo, sobre todo el ciclismo de montaña y de grava, y también el de carretera. Pero no somos ciclistas contra todos los demás. Compartimos los senderos y las carreteras con excursionistas, corredores de sendero, jinetes y muchas otras personas, y queremos salir adelante junto con ellos. Defendemos el ciclismo, pero nunca a costa de otros grupos, para que todos tengan formas seguras de disfrutar del aire libre.
+
   - id: gate-13
     question:
       en: What is Gate 13?
