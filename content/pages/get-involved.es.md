@@ -27,10 +27,7 @@ En las jornadas de trabajo se construyen y se cuidan los senderos. Las próximas
 - **Quién puede ayudar.** Es bienvenida cualquier persona, de cualquier edad, con ganas y con la capacidad física para ayudar. Quienes tengan menos de 18 años necesitan la aprobación de su madre, padre o tutor.
 - **El trabajo.** Según la tarea, puede que haya que mover tierra, piedras, madera y otros materiales naturales.
 - **Herramientas.** SVSC tiene una biblioteca de herramientas con un paquete de herramientas Trail Boss que se puede pedir prestado. Las herramientas Trail Boss ocupan poco espacio: un solo mango acepta distintos cabezales para cavar, rastrillar y hacer otros trabajos en el sendero. SVSC también guarda herramientas cerca de los senderos que cuida. Escribe a SVSC si necesitas herramientas o quieres saber dónde están.
-
-> TODO: SVSC debe decir qué incluye su paquete de herramientas Trail Boss.
-
-> TODO: SVSC debe decir qué tan accesibles son las jornadas de trabajo.
+- **Accesibilidad.** Qué tan fácil es llegar a una jornada de trabajo y participar depende del lugar y de la tarea. Si tienes una discapacidad u otras necesidades, escribe a SVSC antes de la jornada para preguntar cómo será el lugar y el trabajo.
 
 ## Opina sobre Lake Louise Road {#speak-up}
 
