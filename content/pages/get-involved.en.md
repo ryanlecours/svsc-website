@@ -3,14 +3,14 @@ title: Get involved
 seoTitle: Get involved with Sudden Valley Safe Cycling
 description: Ways to take part with Sudden Valley Safe Cycling, including work parties, email updates, and telling the County what you think about Lake Louise Road.
 lead: You do not need a bike, a membership or any experience. Pick whatever fits your week.
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 ## Stay in the loop {#updates}
 
-Get SVSC updates by email. Write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Add%20me%20to%20SVSC%20updates) and ask to be added. A sign-up form is on the way. You can also follow [@suddenvalleysafecycling on Instagram](https://www.instagram.com/suddenvalleysafecycling/).
+SVSC's email list is mainly for announcing meetings and sharing meeting minutes. To be added, write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Add%20me%20to%20SVSC%20updates) and ask. A sign-up form is on the way.
 
-> TODO: SVSC to confirm how often updates go out.
+Most of SVSC's day-to-day conversation happens in the [SVSC channel on Slack](https://suddenvalleytrails.slack.com/archives/C036LLURDLH). If you are not in that Slack workspace yet, ask for an invite in the same email. You can also follow [@suddenvalleysafecycling on Instagram](https://www.instagram.com/suddenvalleysafecycling/).
 
 ## Come to a work party {#work-parties}
 
@@ -20,7 +20,12 @@ Work parties are where trails get built and looked after. Upcoming ones are list
 
 ![Seen through the trees from a distance, about six volunteers spread along a steep dirt bank, digging and raking a new line of trail.](/images/work-party-hillside.jpg "Many hands on a new line at an SVSC trail day on Bottoms Up.")
 
-> TODO: SVSC to add what a first-timer should expect at a work party: tools, age limits, accessibility, and how to sign up.
+### What to expect
+
+- **Signing up.** RSVP by email to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Work%20party%20RSVP) so we know how many people to expect. Some work parties are big and some are small, depending on the job.
+- **Who can help.** There is no age limit. Anyone who is willing and physically able to help is welcome.
+- **The work.** Depending on the job, you may be moving dirt, rocks, wood and other natural materials.
+- **Tools.** SVSC has a tool library with a Trail Boss tool package that volunteers can check out, and tools stored near the trails we maintain. Write to us if you need tools or want to know where they are.
 
 ## Speak up about Lake Louise Road {#speak-up}
 
