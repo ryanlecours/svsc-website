@@ -23,6 +23,8 @@ El Concejo también votó 4 a 3 para pedir al Ejecutivo del Condado, a la Comisi
 - trabajar con propietarios vecinos, administradores de propiedades y grupos de usuarios recreativos para evaluar una conexión por sendero, fuera de la carretera, entre el portón de Galbraith Mountain Road 4000 y el estacionamiento del acceso a Lookout Mountain Forest Preserve, y
 - agregar estacionamiento para quienes usan los senderos de la zona.
 
+> TODO: SVSC debe confirmar las dos votaciones, el texto de la moción y el enlace al registro del Condado con el acta del 10 de noviembre. Claude Code (un asistente de IA) los comparó el 9 de diciembre de 2026; una persona todavía no los ha revisado.
+
 ## Por qué hay preocupación
 
 La preocupación del Condado es la visibilidad. Los autos estacionados dificultaban que quienes salen de Western Lane vieran el tráfico de Lake Louise Road.

@@ -22,6 +22,8 @@ The Council also voted 4 to 3 to ask the County Executive, the Parks and Recreat
 - working with neighboring landowners, property managers and recreation groups to assess an off-road trail connection between the Galbraith Mountain Road 4000 gate and the Lookout Mountain Forest Preserve trailhead parking lot, and
 - adding parking for trail use in the area.
 
+> TODO: SVSC to confirm the two votes, the motion wording and the County record link against the November 10 minutes. Claude Code (an AI assistant) compared them on December 9, 2026; a person has not checked them yet.
+
 ## Why people are concerned
 
 The County's concern is sight distance. Parked cars made it hard for drivers leaving Western Lane to see traffic on Lake Louise Road.
