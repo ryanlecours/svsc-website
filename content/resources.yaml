@@ -25,9 +25,12 @@ finder:
         href: https://www.whatcomcounty.us/
 
   - id: lookout-trail-plan
+    # Source: the plan PDF itself, checked 2026-12-09. Resolution 2016-040, approved by
+    # the County Council on October 25, 2016 (PDF pages 4 and 5). 160 pages in all.
+    # Four phases for each park (plan pages 53 and 54, PDF pages 59 and 60).
     question:
-      en: Read the County's trail plan for Lookout Mountain
-      es: Leer el plan de senderos del Condado para Lookout Mountain
+      en: Read the County's trail plan for Lookout Mountain Forest Preserve
+      es: Leer el plan de senderos del Condado para Lookout Mountain Forest Preserve
     answer:
       en: In October 2016 the Whatcom County Council approved a recreational trail plan for Lookout Mountain Forest Preserve and Lake Whatcom Park. It maps the trails the County proposes to build, in four phases, and says how they would be built, signed and looked after.
       es: En octubre de 2016, el Concejo del Condado de Whatcom aprobó un plan de senderos recreativos para Lookout Mountain Forest Preserve y Lake Whatcom Park. Muestra en mapas los senderos que el Condado propone construir, en cuatro fases, y explica cómo se construirían, señalizarían y mantendrían.
@@ -140,6 +143,9 @@ groups:
         url: https://www.whatcomcounty.us/
         confirmed: false
       - name: Lookout Mountain Forest Preserve and Lake Whatcom Park Recreational Trail Plan
+        # Source: the plan PDF itself, checked 2026-12-09. Resolution 2016-040, approved by
+        # the County Council on October 25, 2016 (PDF pages 4 and 5). 160 pages in all.
+        # Four phases for each park (plan pages 53 and 54, PDF pages 59 and 60).
         handles:
           en: The trail plan the County Council approved in October 2016 (Resolution 2016-040), with maps of the proposed trails and the order they would be built in. A 160-page PDF.
           es: El plan de senderos que aprobó el Concejo del Condado en octubre de 2016 (Resolución 2016-040), con mapas de los senderos propuestos y el orden en que se construirían. Un PDF de 160 páginas, en inglés.
