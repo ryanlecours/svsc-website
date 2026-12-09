@@ -11,7 +11,7 @@ inShort:
   - Para saber dónde puedes estacionarte hoy, consulta [¿Dónde puedo estacionarme?](/plan-a-visit/where-to-park/)
 ---
 
-> TODO: SVSC debe agregar una oración que explique qué es "Gate 13". Borrador: Gate 13 es la entrada de Sudden Valley donde Western Lane se une con Lake Louise Road, frente al camino con portón que sube a Galbraith Mountain.
+Gate 13 es la entrada de Sudden Valley donde Western Lane se une con Lake Louise Road, frente al camino con portón que sube a Galbraith Mountain.
 
 ## Qué pasó
 
