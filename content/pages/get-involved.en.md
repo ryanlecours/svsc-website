@@ -22,10 +22,14 @@ Work parties are where trails get built and looked after. Upcoming ones are list
 
 ### What to expect
 
-- **Signing up.** RSVP by email to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Work%20party%20RSVP) so we know how many people to expect. Some work parties are big and some are small, depending on the job.
-- **Who can help.** There is no age limit. Anyone who is willing and physically able to help is welcome.
+- **Signing up.** RSVP by email to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Work%20party%20RSVP) so SVSC knows how many people to expect. Some work parties are big and some are small, depending on the job.
+- **Who can help.** Anyone who is willing and physically able to help is welcome, at any age. Volunteers under 18 need approval from a parent or guardian.
 - **The work.** Depending on the job, you may be moving dirt, rocks, wood and other natural materials.
-- **Tools.** SVSC has a tool library with a Trail Boss tool package that volunteers can check out, and tools stored near the trails we maintain. Write to us if you need tools or want to know where they are.
+- **Tools.** SVSC has a tool library with a Trail Boss tool package that volunteers can check out. Trail Boss tools pack down small: one handle takes different heads for digging, raking and other trail work. SVSC also keeps tools stored near the trails it maintains. Write to SVSC if you need tools or want to know where they are.
+
+> TODO: SVSC to say what is in its Trail Boss tool package.
+
+> TODO: SVSC to say how accessible work parties are.
 
 ## Speak up about Lake Louise Road {#speak-up}
 
