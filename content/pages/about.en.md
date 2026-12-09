@@ -60,7 +60,7 @@ SVSC is run by volunteers.
 Anyone can take part. SVSC is an SVCA club, and SVCA's [list of groups and clubs](https://www.suddenvalley.com/resident-resources/groups-and-clubs/) says its clubs are free to join and open to all ages.
 
 - **Meetings.** SVSC meets on the first Monday of the month at 7 PM at El Agave in Sudden Valley, 4 Clubhouse Circle, Bellingham. (There is more than one El Agave in Bellingham, so check that you are headed to the Sudden Valley one.) Everyone is welcome, whatever part of our work interests you. The next meetings are on the [calendar](/calendar/).
-- **How we decide.** We make decisions together, as a group. The group is made up of volunteers with many backgrounds: mountain bikers, trail runners, hikers, engineers, environmentalists, and neighbors who care deeply about Sudden Valley. There is no prerequisite for having your voice and opinions heard. SVSC is open to everyone who would like to contribute.
+- **How we decide.** We make decisions together, as a group. The group is made up of volunteers with many backgrounds: mountain bikers, trail runners, hikers, engineers, environmentalists, and neighbors who care deeply about Sudden Valley. Nothing is required to have your say. SVSC is open to everyone who would like to contribute.
 - **How to join.** Come to a meeting or a [work party](/get-involved/#work-parties), or write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com) and ask to be added to our updates.
 
 ![A volunteer in a plaid shirt and a cap smooths fresh dirt on a forest trail with a wide rake.](/images/work-party-raking.jpg "An SVSC volunteer rakes a fresh stretch of Bottoms Up at a trail day.")
