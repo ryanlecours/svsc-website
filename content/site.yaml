@@ -12,10 +12,13 @@ description:
   en: Sudden Valley Safe Cycling (SVSC) is an official Sudden Valley club of volunteers working on recreation, access and safety in and around Sudden Valley, Washington.
   es: Sudden Valley Safe Cycling (SVSC) es un club oficial de Sudden Valley, formado por voluntarios, que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.
 
-# TODO(SVSC): add the Instagram and Facebook addresses, then remove the # marks.
-# social:
-#   instagram: https://www.instagram.com/...
-#   facebook: https://www.facebook.com/...
+# Social media accounts, shown in the footer. SVSC has no Facebook page.
+# To add one later, add a line like:  facebook: https://www.facebook.com/...
+social:
+  instagram: https://www.instagram.com/suddenvalleysafecycling/
+
+# Who to thank for the photos. Shown at the bottom of every page.
+photoCredit: Eric Ashley Photography
 
 # While this is true, every page shows a "draft" banner and asks search
 # engines not to list the site. Change it to false only when the launch

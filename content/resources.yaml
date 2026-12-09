@@ -24,6 +24,22 @@ finder:
           es: Sitio web del Condado de Whatcom (en inglés)
         href: https://www.whatcomcounty.us/
 
+  - id: lookout-trail-plan
+    # Source: the plan PDF itself, checked 2026-12-09. Resolution 2016-040, approved by
+    # the County Council on October 25, 2016 (PDF pages 4 and 5). 160 pages in all.
+    # Four phases for each park (plan pages 53 and 54, PDF pages 59 and 60).
+    question:
+      en: Read the County's trail plan for Lookout Mountain Forest Preserve
+      es: Leer el plan de senderos del Condado para Lookout Mountain Forest Preserve
+    answer:
+      en: In October 2016 the Whatcom County Council approved a recreational trail plan for Lookout Mountain Forest Preserve and Lake Whatcom Park. It maps the trails the County proposes to build, in four phases, and says how they would be built, signed and looked after.
+      es: En octubre de 2016, el Concejo del Condado de Whatcom aprobó un plan de senderos recreativos para Lookout Mountain Forest Preserve y Lake Whatcom Park. Muestra en mapas los senderos que el Condado propone construir, en cuatro fases, y explica cómo se construirían, señalizarían y mantendrían.
+    links:
+      - label:
+          en: The trail plan (PDF, 160 pages)
+          es: El plan de senderos (PDF de 160 páginas, en inglés)
+        href: https://www.whatcomcounty.us/DocumentCenter/View/23920
+
   - id: parking-and-access
     question:
       en: Find parking, bus or trail access information
@@ -114,6 +130,10 @@ finder:
           es: Escribe a SVSC
         href: mailto:svsafecycling@gmail.com
 
+# Every listing below was confirmed on 2026-12-09 by the project lead, who opened
+# each link and checked its description against the organization's own site.
+# Claude Code (an AI assistant) pre-checked them the same day. Confirming the WTA
+# link does not settle the bus guidance on Plan a Visit.
 groups:
   - id: county
     title:
@@ -125,13 +145,22 @@ groups:
           en: County roads, County parks such as Lookout Mountain Forest Preserve, and the County Council that votes on ordinances.
           es: Las carreteras del Condado, los parques del Condado como Lookout Mountain Forest Preserve y el Concejo del Condado, que vota las ordenanzas.
         url: https://www.whatcomcounty.us/
-        confirmed: false
+        confirmed: true
+      - name: Lookout Mountain Forest Preserve and Lake Whatcom Park Recreational Trail Plan
+        # Source: the plan PDF itself, checked 2026-12-09. Resolution 2016-040, approved by
+        # the County Council on October 25, 2016 (PDF pages 4 and 5). 160 pages in all.
+        # Four phases for each park (plan pages 53 and 54, PDF pages 59 and 60).
+        handles:
+          en: The trail plan the County Council approved in October 2016 (Resolution 2016-040), with maps of the proposed trails and the order they would be built in. A 160-page PDF.
+          es: El plan de senderos que aprobó el Concejo del Condado en octubre de 2016 (Resolución 2016-040), con mapas de los senderos propuestos y el orden en que se construirían. Un PDF de 160 páginas, en inglés.
+        url: https://www.whatcomcounty.us/DocumentCenter/View/23920
+        confirmed: true
       - name: Whatcom County legislative calendar
         handles:
           en: Agendas, meeting dates and records for the County Council and its committees.
           es: Agendas, fechas de reuniones y registros del Concejo del Condado y sus comités.
         url: https://whatcom.legistar.com/Calendar.aspx
-        confirmed: false
+        confirmed: true
 
   - id: sudden-valley
     title:
@@ -143,7 +172,7 @@ groups:
           en: The neighborhood's streets, amenities, rules, board meetings and member feedback.
           es: Las calles, instalaciones, reglas, reuniones de la junta y comentarios de los miembros del vecindario.
         url: https://www.suddenvalley.com/
-        confirmed: false
+        confirmed: true
 
   - id: getting-around
     title:
@@ -155,7 +184,7 @@ groups:
           en: Bus routes, stops and schedules in Whatcom County.
           es: Rutas, paradas y horarios de autobús en el Condado de Whatcom.
         url: https://www.ridewta.com/
-        confirmed: false
+        confirmed: true
 
   - id: city
     title:
@@ -167,7 +196,7 @@ groups:
           en: City parks, trails and recreation projects in Bellingham.
           es: Parques, senderos y proyectos de recreación de la ciudad de Bellingham.
         url: https://cob.org/
-        confirmed: false
+        confirmed: true
 
   - id: trail-stewardship
     title:
@@ -179,4 +208,4 @@ groups:
           en: Builds and maintains mountain bike trails in Whatcom County, including on Galbraith Mountain. Listed here as a resource. SVSC is a separate group.
           es: Construye y mantiene senderos para bicicleta de montaña en el Condado de Whatcom, incluido Galbraith Mountain. Aparece aquí como recurso. SVSC es un grupo aparte.
         url: https://www.wmbcmtb.org/
-        confirmed: false
+        confirmed: true

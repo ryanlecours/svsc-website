@@ -45,6 +45,11 @@ next-env.d.ts
 /playwright-report/
 /blob-report/
 
+# Original, full-size photos. They are far too big for the website and may
+# show people who have not agreed to be published. Site-ready copies, made
+# small, go in public/images/ instead.
+/public/photos/
+
 # local Claude Code settings
 .claude/settings.local.json
 

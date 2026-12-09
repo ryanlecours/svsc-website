@@ -51,7 +51,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on recreati
 - Nothing personal is stored in the repository or on the site: no subscriber lists, no private contact details, no photos of identifiable people without recorded consent.
 - Terminology: "Gate 13" and "Gate 9" are local shorthand and must be explained on first use. Use official place names: Lookout Mountain Forest Preserve, Stimpson Family Nature Reserve.
 
-**Undecided (do not invent):** the mission statement and steering committee bios; whether SVSC is a registered organization; the email service and postal address for the mailing list; which projects get pages and each project's status; bus guidance; the meaning of Gate 13 and Gate 9 in SVSC's own words.
+**Undecided (do not invent):** the mission statement and steering committee bios; whether SVSC is a registered organization; the email service and postal address for the mailing list; which projects get pages and each project's status; the meaning of Gate 13 and Gate 9 in SVSC's own words.
 
 ## Brand Commitments
 
@@ -60,8 +60,8 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on recreati
 - **Voice:** useful, welcoming, informative, and lighthearted. Humor is warm and occasional. Safety instructions and important facts come first. Plain language at about a grade 8 reading level. Abbreviations are spelled out on first use. No em dashes in copy.
 - **Facts and positions are kept apart.** Official decisions, observations, proposals, and SVSC's own position are labeled as what they are.
 - **Must not feel like** (confirmed 2026-11-24): a mountain-bike brand, an angry campaign, a government site, or a slick startup. It should feel like neighbors made it.
-- **Assets:** SVSC has a logo (file not yet supplied). It has no set brand colors and no photos cleared for publishing.
-- **Pinned visual direction** (chosen by the project lead 2026-11-24): "trailhead kiosk". Forest green, cedar brown, cream, dark ink. Headings in Overpass, body text in Atkinson Hyperlegible. Light theme only. No photos at launch.
+- **Assets:** SVSC has a logo (`public/logo-mark.svg`, `public/logo-wide.svg`) and photos of its trail days and trails, supplied by the project lead on 2026-12-06. The photos are by Eric Ashley Photography, shared with SVSC for its use and credited in the footer. The project lead confirmed on 2026-12-06 that the trail day volunteers and riders shown in the photos have agreed to appear. A photo of anyone else who can be recognized needs that person's yes first, or a parent's yes for children. No photo of children is on the site yet. It has no set brand colors.
+- **Pinned visual direction** (chosen by the project lead 2026-11-24): "trailhead kiosk". Forest green, cedar brown, cream, dark ink. Headings in Overpass, body text in Atkinson Hyperlegible. Light theme only. A few real SVSC photos, shown as pinned prints; never stock photos.
 
 ## Evidence on Hand
 
@@ -69,7 +69,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on recreati
 - `website plan snippet` (SVSC): the site plan, page list, principles, and one written FAQ answer.
 - Route figures come from Trailforks route screenshots dated November 16, 2026.
 
-**Absent, never to be fabricated:** testimonials, member or user counts, verified parking permissions, project statuses, photos, a mission statement, staff or committee names. None of the facts about the ordinance or the vote have been checked against County records yet.
+**Absent, never to be fabricated:** testimonials, member or user counts, verified parking permissions, project statuses, photos, a mission statement, staff or committee names. No SVSC organizer has checked the facts about the ordinance or the votes against County records yet. Claude Code compared them with the November 10 minutes on 2026-12-09.
 
 ## Product Principles
 

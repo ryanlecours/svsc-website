@@ -23,6 +23,11 @@ locations:
     note:
       en: The County trailhead lot on Lake Louise Road. It is often full. Three routes lead from here to Galbraith.
       es: El estacionamiento del Condado en Lake Louise Road. Se llena con frecuencia. Desde aquí salen tres rutas hacia Galbraith.
+    links:
+      - label:
+          en: The County's trail plan for Lookout Mountain Forest Preserve (PDF)
+          es: El plan de senderos del Condado para Lookout Mountain Forest Preserve (PDF, en inglés)
+        url: https://www.whatcomcounty.us/DocumentCenter/View/23920
     verification:
       status: to-confirm
       toConfirm:

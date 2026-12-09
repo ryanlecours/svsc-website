@@ -1,0 +1,20 @@
+# One file per event. The file name starts with the date so the folder stays in order.
+
+title:
+  en: SVSC monthly meeting
+  es: Reunión mensual de SVSC
+kind: svsc-meeting
+date: 2027-04-05
+startTime: "19:00"
+
+place:
+  en: El Agave in Sudden Valley, 4 Clubhouse Circle, Bellingham
+  es: El Agave en Sudden Valley, 4 Clubhouse Circle, Bellingham
+
+purpose:
+  en: Our regular monthly meeting. We share news, plan projects and work parties, and decide together what to do next.
+  es: Nuestra reunión mensual de siempre. Compartimos novedades, planeamos proyectos y jornadas de trabajo, y decidimos juntos qué hacer después.
+
+howToTakePart:
+  en: Just come. Everyone is welcome, and you do not need to sign up. There is more than one El Agave in Bellingham, so make sure you go to the one in Sudden Valley.
+  es: Solo ven. Todas las personas son bienvenidas y no hace falta inscribirse. Hay más de un El Agave en Bellingham, así que asegúrate de ir al de Sudden Valley.

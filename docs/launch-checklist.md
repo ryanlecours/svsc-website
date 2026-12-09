@@ -10,7 +10,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       account that SVSC controls, with at least two administrators.
 - [ ] Name at least two administrators each for GitHub, Cloudflare, the domain and the email
       service.
-- [ ] Confirm the license for the site's text (`content/LICENSE.md` proposes CC BY 4.0).
+- [x] Confirm the license for the site's text: CC BY 4.0, confirmed by SVSC on 2026-12-09 (`content/LICENSE.md`).
 - [ ] Decide whether SVSC is a registered organization, an informal group, or under a fiscal
       sponsor. Donation wording depends on this. Donations stay off until it is settled.
 - [ ] Choose the email service for the mailing list, and the postal address that goes in its
@@ -34,7 +34,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       `confirmed: true`.
 - [ ] **WMBC.** Confirm that WMBC agrees with how it is described in the FAQ, on the Resources
       page, and on the project page about new trails from Galbraith Mountain.
-- [ ] **Social links.** Add the Instagram and Facebook addresses in `content/site.yaml`.
+- [x] **Social links.** Instagram added in `content/site.yaml`. SVSC has no Facebook page.
 - [ ] Remove every `TODO` note.
 
 ## Spanish
@@ -42,10 +42,13 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 - [ ] A fluent Spanish speaker reviews every page marked `translation: pending` and changes it to
       `translation: reviewed`.
 - [ ] The same person reviews the Spanish texts in the YAML files and in `src/i18n/messages.ts`.
+- [ ] Write Spanish versions of the pages that only exist in English so far: `content/pages/about.en.md`
+      and the three project pages in `content/projects/` (pumptrack, safer crossings, new trails from
+      Galbraith). Until then the Spanish site shows these pages in English.
 
 ## Design
 
-- [ ] Replace the placeholder name plate in the header with the SVSC logo (SVG if possible).
+- [x] Replace the placeholder name plate in the header with the SVSC logo (`public/logo-mark.svg`).
 - [ ] Route maps: draw a simple map for each route from its GPX file, with a written description.
       Do not publish screenshots of Trailforks.
 

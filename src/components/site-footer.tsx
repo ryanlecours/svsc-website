@@ -24,6 +24,24 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               {site.contactEmail}
             </a>
           </p>
+          {/* Social links appear only once they are filled in, in content/site.yaml. */}
+          {(site.social?.instagram || site.social?.facebook) && (
+            <p className="mt-5">
+              <span className="font-display block text-[0.95rem] font-bold">{m.footer.follow}</span>
+              <span className="flex flex-wrap gap-x-5 gap-y-1">
+                {site.social?.instagram && (
+                  <a href={site.social.instagram} className={link} rel="me">
+                    Instagram
+                  </a>
+                )}
+                {site.social?.facebook && (
+                  <a href={site.social.facebook} className={link} rel="me">
+                    Facebook
+                  </a>
+                )}
+              </span>
+            </p>
+          )}
         </div>
 
         <nav aria-label={m.footer.find}>
@@ -74,7 +92,10 @@ export function SiteFooter({ locale }: { locale: Locale }) {
       <div className="border-t border-cream-50/25">
         <div className="wrap flex flex-wrap justify-between gap-x-8 gap-y-2 py-5 text-[0.98rem] text-cream-50/90">
           <p>{m.footer.wave}</p>
-          <p>{m.footer.license}</p>
+          <p>
+            {m.footer.license}
+            {site.photoCredit ? ` ${m.footer.photos.replace("{name}", site.photoCredit)}` : null}
+          </p>
         </div>
       </div>
     </footer>

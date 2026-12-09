@@ -1,13 +1,11 @@
 import Link from "next/link";
 import { localePath, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/messages";
-import { getSite } from "@/lib/content/load";
 import { navItems } from "@/lib/site";
 import { LanguageSwitch, NavMenu } from "./header-nav";
 
 export function SiteHeader({ locale }: { locale: Locale }) {
   const m = getMessages(locale);
-  const site = getSite();
 
   const items = navItems.map((item) => ({
     href: item.href,
@@ -25,10 +23,10 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           href={localePath(locale, "/")}
           className="flex items-center gap-3 text-ink-900 no-underline"
         >
-          {/* TODO(SVSC): replace this plate with the real logo file. */}
-          <span className="wordmark-plate" aria-hidden="true">
-            {site.shortName}
-          </span>
+          {/* The round SVSC logo. The name is written out beside it, so the
+              picture itself is skipped by screen readers. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo-mark.svg" alt="" width={56} height={56} className="logo-mark" />
           <span className="font-display text-[1.12rem] leading-[1.08] font-extrabold tracking-[-0.01em] sm:text-[1.22rem]">
             Sudden Valley
             <br />
