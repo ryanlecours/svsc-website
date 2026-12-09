@@ -24,9 +24,9 @@ The Take action page helps you write an email, then opens it in your own email a
 
 When the sign-up for email updates opens, it will ask only for your email address. You will get a message asking you to confirm, and every update will include a link to unsubscribe. The list will be kept in an email service that only named SVSC volunteers can open. It will never be stored in this website's code.
 
-## This site's code
+## This site's code is public
 
-The text and code of this site are kept in a code repository that will be made public. It never contains subscriber lists, private contact details, or photos of identifiable people without their consent.
+The text and code of this site are kept in a public code repository on GitHub, [ryanlecours/svsc-website](https://github.com/ryanlecours/svsc-website). It never contains subscriber lists, private contact details, or photos of identifiable people without their consent.
 
 ## Questions
 
