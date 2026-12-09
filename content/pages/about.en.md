@@ -22,9 +22,9 @@ We share the trails and roads with hikers, trail runners, horseback riders and m
 
 ## Our mission
 
-> TODO: SVSC has not approved a mission statement yet. Below is proposed wording, drafted from how SVSC describes itself elsewhere on this site, for SVSC to approve or rewrite.
+> TODO: SVSC has not approved a mission statement yet. Below is proposed wording, revised on 2026-12-09 to focus on cycling and on a welcoming community, for SVSC to approve or rewrite at a meeting.
 >
-> "We want more ways to enjoy the outdoors in and around Sudden Valley, and safer ways to get there. We work with neighbors, the Sudden Valley Community Association (SVCA), Whatcom County and other groups on trails, crossings and access, and we share clear, checked information so everyone can plan their visit."
+> "Sudden Valley Safe Cycling grows a healthy, connected cycling community in and around Sudden Valley that welcomes everyone. We build and care for trails, push for safer roads and crossings, and work with neighbors, the Sudden Valley Community Association (SVCA), Whatcom County and other trail users so that riding here is accessible, fun and safe."
 >
 > Once SVSC agrees on the wording, put it here as plain text and delete this note.
 
@@ -41,7 +41,7 @@ SVSC is the official maintainer of these trails. Each name links to the trail's 
 
 ![A trail sign lying on the forest floor next to a cordless drill, ready to be put up. It reads "Bottoms Up, adopted by Sudden Valley Safe Cycling" and shows the round SVSC logo, a smiling face with a bicycle for eyes.](/images/trail-sign-bottoms-up.jpg "The sign that marks Bottoms Up as adopted by SVSC, about to go up at a trail day.")
 
-> TODO: SVSC to add the other trails it maintains, say in words where each one is, and say who SVSC maintains them for or with, for example under a trail adoption agreement.
+These are the two trails SVSC maintains today. We are scouting one new downhill trail, and we expect to help maintain more as Whatcom County approves new trails under its [Lookout Mountain trail plan](https://www.whatcomcounty.us/DocumentCenter/View/23920).
 
 To report trail work that is needed, on these trails or any other, use [Trailforks](https://www.trailforks.com/). Find the trail on the Trailforks website or app and add a trail report, for example for a downed tree or a washout.
 
