@@ -3,15 +3,15 @@ title: Participa
 seoTitle: Participa con Sudden Valley Safe Cycling
 description: Formas de participar con Sudden Valley Safe Cycling, como las jornadas de trabajo, las novedades por correo y decirle al Condado lo que piensas sobre Lake Louise Road.
 lead: No necesitas bicicleta, membresía ni experiencia. Elige lo que mejor se acomode a tu semana.
-updated: 2026-11-24
+updated: 2026-12-09
 translation: pending
 ---
 
 ## Mantente al tanto {#updates}
 
-Recibe las novedades de SVSC por correo electrónico. Escribe a [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Quiero%20recibir%20las%20novedades%20de%20SVSC) y pide que te agreguen. Pronto habrá un formulario de inscripción. También puedes seguir a [@suddenvalleysafecycling en Instagram](https://www.instagram.com/suddenvalleysafecycling/).
+La lista de correo de SVSC sirve sobre todo para anunciar las reuniones y compartir las actas. Para que te agreguen, escribe a [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Quiero%20recibir%20las%20novedades%20de%20SVSC) y pídelo. Pronto habrá un formulario de inscripción.
 
-> TODO: SVSC debe confirmar cada cuánto se envían las novedades.
+La mayor parte de la conversación diaria de SVSC ocurre en el [canal de SVSC en Slack](https://suddenvalleytrails.slack.com/archives/C036LLURDLH) (en inglés). Si todavía no estás en ese espacio de Slack, pide una invitación en el mismo correo. También puedes seguir a [@suddenvalleysafecycling en Instagram](https://www.instagram.com/suddenvalleysafecycling/).
 
 ## Ven a una jornada de trabajo {#work-parties}
 
@@ -21,7 +21,16 @@ En las jornadas de trabajo se construyen y se cuidan los senderos. Las próximas
 
 ![Vistas de lejos entre los árboles, unas seis personas voluntarias trabajan repartidas en una ladera de tierra, cavando y rastrillando un tramo nuevo de sendero.](/images/work-party-hillside.jpg "Muchas manos en un tramo nuevo, en una jornada de trabajo de SVSC en Bottoms Up.")
 
-> TODO: SVSC debe agregar qué puede esperar alguien que viene por primera vez: herramientas, edad mínima, accesibilidad y cómo inscribirse.
+### Qué esperar
+
+- **Inscripción.** Confirma tu asistencia por correo a [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Confirmo%20asistencia%20a%20la%20jornada%20de%20trabajo) para que SVSC sepa cuántas personas esperar. Algunas jornadas son grandes y otras pequeñas, según el trabajo.
+- **Quién puede ayudar.** Es bienvenida cualquier persona, de cualquier edad, con ganas y con la capacidad física para ayudar. Quienes tengan menos de 18 años necesitan la aprobación de su madre, padre o tutor.
+- **El trabajo.** Según la tarea, puede que haya que mover tierra, piedras, madera y otros materiales naturales.
+- **Herramientas.** SVSC tiene una biblioteca de herramientas con un paquete de herramientas Trail Boss que se puede pedir prestado. Las herramientas Trail Boss ocupan poco espacio: un solo mango acepta distintos cabezales para cavar, rastrillar y hacer otros trabajos en el sendero. SVSC también guarda herramientas cerca de los senderos que cuida. Escribe a SVSC si necesitas herramientas o quieres saber dónde están.
+
+> TODO: SVSC debe decir qué incluye su paquete de herramientas Trail Boss.
+
+> TODO: SVSC debe decir qué tan accesibles son las jornadas de trabajo.
 
 ## Opina sobre Lake Louise Road {#speak-up}
 
