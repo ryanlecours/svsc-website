@@ -23,11 +23,13 @@ terms:
       es: Whatcom Transportation Authority, el servicio público de autobuses del Condado de Whatcom.
 
   - term: BPAC
+    # Source: Whatcom County Code chapter 2.140 (Ord. 2001-013), checked 2026-12-09.
+    # Members are County residents appointed by the Executive and confirmed by the
+    # Council, and the committee makes recommendations on bicycle and pedestrian travel.
+    # https://ecode360.com/47926735
     definition:
-      en: Bicycle and Pedestrian Advisory Committee, a volunteer committee that advises Whatcom County.
-      es: Comité Asesor de Ciclistas y Peatones, un comité de voluntarios que asesora al Condado de Whatcom.
-    # TODO(SVSC): confirm this description, then remove the draft line.
-    draft: true
+      en: Bicycle and Pedestrian Advisory Committee, a committee of Whatcom County residents, appointed by the County Executive and confirmed by the County Council, that advises the County on bicycle and pedestrian travel.
+      es: Comité Asesor de Ciclistas y Peatones, un comité de residentes del Condado de Whatcom, nombrados por el Ejecutivo del Condado y confirmados por el Concejo del Condado, que asesora al Condado sobre los desplazamientos en bicicleta y a pie.
 
   - term: Gate 13
     definition:
