@@ -15,10 +15,8 @@ items:
       en: Do I need to ride a bike to take part?
       es: ¿Necesito andar en bicicleta para participar?
     answer:
-      en: No. Safer crossings, parking and trails matter to people who walk, run, push strollers and drive too. Everyone is welcome.
-      es: No. Los cruces más seguros, el estacionamiento y los senderos también importan a quienes caminan, corren, empujan carriolas y manejan. Todas las personas son bienvenidas.
-    # TODO(SVSC): confirm this answer before launch.
-    draft: true
+      en: No. Safer crossings, parking and trails matter to people who walk, run, push strollers and drive too. Our volunteers include mountain bikers, trail runners, hikers, engineers, environmentalists and neighbors, and there is no prerequisite for having your say. Everyone is welcome.
+      es: No. Los cruces más seguros, el estacionamiento y los senderos también importan a quienes caminan, corren, empujan carriolas y manejan. Entre nuestros voluntarios hay ciclistas de montaña, corredores de sendero, excursionistas, ingenieros, ambientalistas y vecinos, y no hace falta ningún requisito para dar tu opinión. Todas las personas son bienvenidas.
 
   - id: gate-13
     question:
