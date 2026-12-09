@@ -24,7 +24,7 @@ For trail conditions and closures, check Trailforks before you go: [Galbraith Mo
 
 Whatcom Transportation Authority (WTA) Route 512, "Sudden Valley & Downtown", runs between Sudden Valley and downtown Bellingham. For stops and times, use the [WTA trip planner](https://schedules.ridewta.com/).
 
-WTA buses carry bikes on a rack on the front. Spaces are first come, first served. Electric bikes are allowed up to 50 pounds, but tandem and three-wheeled bikes are not. When it is safe and there is room, the driver may let up to two bikes on board. The full rules are on WTA's [bikes page](https://www.ridewta.com/bikes/). These details were checked against WTA's website on December 9, 2026, and can change, so check WTA before you go.
+WTA buses carry bikes on a rack on the front. Spaces are first come, first served. Electric bikes are allowed up to 50 pounds, but tandem and three-wheeled bikes are not. When it is safe and there is room, the driver may let up to two bikes on board. The full rules are on WTA's [bikes page](https://www.ridewta.com/bikes/). These details are as listed on WTA's website on December 9, 2026. They can change, so check WTA before you go.
 
 ## Rules to know {#rules}
 
