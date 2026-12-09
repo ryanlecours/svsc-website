@@ -10,7 +10,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       account that SVSC controls, with at least two administrators.
 - [ ] Name at least two administrators each for GitHub, Cloudflare, the domain and the email
       service.
-- [ ] Confirm the license for the site's text (`content/LICENSE.md` proposes CC BY 4.0).
+- [x] Confirm the license for the site's text: CC BY 4.0, confirmed by SVSC on 2026-12-09 (`content/LICENSE.md`).
 - [ ] Decide whether SVSC is a registered organization, an informal group, or under a fiscal
       sponsor. Donation wording depends on this. Donations stay off until it is settled.
 - [ ] Choose the email service for the mailing list, and the postal address that goes in its
