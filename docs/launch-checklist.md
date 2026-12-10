@@ -25,7 +25,7 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       vote and the motion wording against the County's action summary and link the meeting item
       directly.
 - [ ] **Take action.** Confirm each recipient in `content/take-action.yaml` and their role.
-- [ ] **About.** Add the mission (two or three sentences) and how SVSC works. SVSC has no formal
+- [x] **About.** Mission published 2026-12-10; "How SVSC works" is written. SVSC has no formal
       board, so there are no officers to list.
 - [ ] **Projects.** Write each project page and set its real status.
 - [ ] **Calendar.** Add the meeting schedule and the next work party.

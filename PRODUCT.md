@@ -51,7 +51,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on safe cyc
 - Nothing personal is stored in the repository or on the site: no subscriber lists, no private contact details, no photos of identifiable people without recorded consent.
 - Terminology: "Gate 13" and "Gate 9" are local shorthand and must be explained on first use. Use official place names: Lookout Mountain Forest Preserve, Stimpson Family Nature Reserve.
 
-**Undecided (do not invent):** the mission statement; whether SVSC is a registered organization; the email service and postal address for the mailing list; which projects get pages and each project's status; the meaning of Gate 13 and Gate 9 in SVSC's own words.
+**Undecided (do not invent):** whether SVSC is a registered organization; the email service and postal address for the mailing list; which projects get pages and each project's status; the meaning of Gate 13 and Gate 9 in SVSC's own words.
 
 ## Brand Commitments
 
@@ -69,7 +69,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on safe cyc
 - `website plan snippet` (SVSC): the site plan, page list, principles, and one written FAQ answer.
 - Route figures come from Trailforks route screenshots dated November 16, 2026.
 
-**Absent, never to be fabricated:** testimonials, member or user counts, verified parking permissions, project statuses, photos, a mission statement, staff, board or officer names. SVSC has no formal board or officers (confirmed 2026-12-10), so never describe one. No SVSC organizer has checked the facts about the ordinance or the votes against County records yet. Claude Code compared them with the November 10 minutes on 2026-12-09.
+**Absent, never to be fabricated:** testimonials, member or user counts, verified parking permissions, project statuses, photos, staff, board or officer names. SVSC has no formal board or officers (confirmed 2026-12-10), so never describe one. No SVSC organizer has checked the facts about the ordinance or the votes against County records yet. Claude Code compared them with the November 10 minutes on 2026-12-09.
 
 ## Product Principles
 

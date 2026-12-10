@@ -22,11 +22,7 @@ We share the trails and roads with hikers, trail runners, horseback riders and m
 
 ## Our mission
 
-> TODO: SVSC has not approved a mission statement yet. Below is proposed wording, revised on 2026-12-09 to focus on cycling and on a welcoming community, for SVSC to approve or rewrite at a meeting.
->
-> "Sudden Valley Safe Cycling grows a healthy, connected cycling community in and around Sudden Valley that welcomes everyone. We build and care for trails, push for safer roads and crossings, and work with neighbors, the Sudden Valley Community Association (SVCA), Whatcom County and other trail users so that riding here is accessible, fun and safe."
->
-> Once SVSC agrees on the wording, put it here as plain text and delete this note.
+Sudden Valley Safe Cycling grows a healthy, connected cycling community in and around Sudden Valley that welcomes everyone. We build and care for trails, push for safer roads and crossings, and work with neighbors, the Sudden Valley Community Association (SVCA), Whatcom County and other trail users so that riding here is accessible, fun and safe.
 
 ## An official Sudden Valley club
 
