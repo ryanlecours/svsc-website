@@ -31,7 +31,7 @@ const en = {
   },
   footer: {
     blurb:
-      "An official Sudden Valley club of volunteers working on recreation, access and safety in and around Sudden Valley, Washington.",
+      "An official Sudden Valley club of volunteers working for safe, fun cycling and recreation on the roads and trails in and around Sudden Valley, Washington.",
     contact: "Contact",
     follow: "Follow SVSC",
     find: "Find your way",
@@ -268,7 +268,7 @@ const en = {
   },
   // The picture shown when a link to the site is shared.
   share: {
-    tagline: "Safe cycling and recreation on the roads and trails in and around Sudden Valley",
+    tagline: "Safe cycling on the roads and trails around Sudden Valley",
   },
 };
 
@@ -299,7 +299,7 @@ const es: Messages = {
   },
   footer: {
     blurb:
-      "Un club oficial de Sudden Valley, formado por voluntarios, que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.",
+      "Un club oficial de Sudden Valley, formado por voluntarios, que trabaja por un ciclismo y una recreación seguros y divertidos en las carreteras y los senderos de Sudden Valley, Washington, y sus alrededores.",
     contact: "Contacto",
     follow: "Sigue a SVSC",
     find: "Encuentra tu camino",
@@ -537,7 +537,7 @@ const es: Messages = {
     home: "Volver al inicio del sendero",
   },
   share: {
-    tagline: "Ciclismo seguro y recreación en las carreteras y los senderos de Sudden Valley y sus alrededores",
+    tagline: "Ciclismo seguro en las carreteras y senderos de Sudden Valley",
   },
 };
 
