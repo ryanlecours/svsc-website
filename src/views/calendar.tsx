@@ -101,7 +101,9 @@ export function CalendarView({ locale }: { locale: Locale }) {
             description: t(locale, event.purpose),
             startDate: event.startTime ? `${event.date}T${event.startTime}` : event.date,
             ...(event.endTime ? { endDate: `${event.date}T${event.endTime}` } : {}),
-            eventStatus: "https://schema.org/EventScheduled",
+            eventStatus: event.cancelled
+              ? "https://schema.org/EventCancelled"
+              : "https://schema.org/EventScheduled",
             eventAttendanceMode: event.meetingUrl
               ? "https://schema.org/OnlineEventAttendanceMode"
               : "https://schema.org/OfflineEventAttendanceMode",
@@ -134,9 +136,17 @@ function EventRow({ event, locale }: { event: EventItem; locale: Locale }) {
       <div className="min-w-0">
         <p className="flex flex-wrap items-center gap-2">
           <Tag>{m.calendar.kinds[event.kind]}</Tag>
-          {event.tentative ? <Tag variant="hatch">{m.calendar.tentative}</Tag> : null}
+          {event.cancelled ? (
+            <Tag variant="ink">{m.calendar.cancelled}</Tag>
+          ) : event.tentative ? (
+            <Tag variant="hatch">{m.calendar.tentative}</Tag>
+          ) : null}
         </p>
-        <h4 className="mt-2 text-[1.4rem] leading-tight font-extrabold">{t(locale, event.title)}</h4>
+        <h4
+          className={`mt-2 text-[1.4rem] leading-tight font-extrabold${event.cancelled ? " line-through decoration-2" : ""}`}
+        >
+          {t(locale, event.title)}
+        </h4>
         <p className="mt-1 text-ink-700">
           <time dateTime={event.startTime ? `${event.date}T${event.startTime}` : event.date}>
             {formatDateWithWeekday(event.date, locale)}
@@ -149,14 +159,14 @@ function EventRow({ event, locale }: { event: EventItem; locale: Locale }) {
           </p>
         ) : null}
         <p className="mt-3 max-w-[40rem]">{t(locale, event.purpose)}</p>
-        {event.howToTakePart ? (
+        {event.howToTakePart && !event.cancelled ? (
           <p className="mt-2 max-w-[40rem]">
             <span className="font-semibold">{m.calendar.takePart}:</span>{" "}
             {t(locale, event.howToTakePart)}
           </p>
         ) : null}
         <ul className="mt-4 flex flex-wrap gap-x-7 gap-y-2">
-          {event.meetingUrl ? (
+          {event.meetingUrl && !event.cancelled ? (
             <li>
               <a href={event.meetingUrl} className={link}>
                 {m.calendar.join}

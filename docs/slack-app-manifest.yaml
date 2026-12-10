@@ -13,6 +13,7 @@ features:
     - command: /workparty
       url: https://suddenvalleysafecycling.org/slack/command
       description: Plan a work party for the website calendar
+      usage_hint: "[cancel | help]"
       should_escape: false
 oauth_config:
   scopes:

@@ -229,6 +229,8 @@ export const EventSchema = z.object({
   /** The official agenda or record, when there is one. */
   agendaUrl: z.url().optional(),
   tentative: z.boolean().optional(),
+  /** Called off. It stays on the calendar with a "Cancelled" tag so nobody shows up for it. */
+  cancelled: z.boolean().optional(),
   draft: z.boolean().optional(),
 });
 export type EventMeta = z.infer<typeof EventSchema>;

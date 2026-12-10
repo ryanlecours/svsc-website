@@ -196,6 +196,7 @@ const en = {
     where: "Where",
     allDay: "All day",
     tentative: "Tentative",
+    cancelled: "Cancelled",
     join: "Meeting link",
     kinds: {
       "work-party": "Work party",
@@ -465,6 +466,7 @@ const es: Messages = {
     where: "Dónde",
     allDay: "Todo el día",
     tentative: "Por confirmar",
+    cancelled: "Cancelado",
     join: "Enlace de la reunión",
     kinds: {
       "work-party": "Jornada de trabajo",
