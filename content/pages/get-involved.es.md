@@ -35,7 +35,7 @@ El Condado está decidiendo qué hacer con el estacionamiento, la velocidad y lo
 
 ## Comparte una idea {#ideas}
 
-¿Tienes una idea para un sendero, un cruce, una parada de autobús o un estacionamiento para bicicletas? Escribe a [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Una%20idea%20para%20SVSC). Si tu pregunta es en realidad para el Condado o para la Asociación Comunitaria de Sudden Valley, en [Recursos y contactos](/resources/) te indicamos a dónde ir.
+¿Tienes una idea para un sendero, una carretera, un cruce, una parada de autobús o un estacionamiento para bicicletas? Escribe a [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=Una%20idea%20para%20SVSC). Si tu pregunta es en realidad para el Condado o para la Asociación Comunitaria de Sudden Valley, en [Recursos y contactos](/resources/) te indicamos a dónde ir.
 
 ## Ayuda con este sitio web {#website}
 
