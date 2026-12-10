@@ -27,8 +27,23 @@ calendar once someone merges it. To keep approvals in Slack instant, either leav
 or use a token from a repository administrator and leave **Do not allow bypassing the above
 settings** off, so the token can skip the rule.
 
-**After it is published.** To change or remove a work party, edit or delete its file in
-`content/events/`, by hand or in the editor at `/admin/`. Slack cannot change it yet.
+## Cancelling an event
+
+An organizer can cancel an event from Slack in two ways:
+
+- **Cancel this event** under a work party that was approved in Slack. Slack asks to confirm first.
+- **`/workparty cancel`** opens a list of every upcoming event on the website, including meetings
+  that were added by hand. Pick one, add a note for the channel if you like, and click
+  **Cancel event**. The channel is told who cancelled it.
+
+A cancelled event is not deleted. The website adds `cancelled: true` to its file, and the calendar
+keeps showing it with a **Cancelled** tag and its name crossed out, so anyone who saw it earlier
+knows not to come. Phones and computers that subscribed to the calendar mark it as cancelled too.
+It drops off the list of upcoming events after its date, like any other event.
+
+To undo a cancellation, remove the `cancelled: true` line from the file (or untick **Cancelled**
+in the editor at `/admin/`). To change other details, edit the file by hand or in the editor.
+Only the organizers in `SLACK_APPROVERS` can cancel. `/workparty help` lists the commands.
 
 The code is `worker/slack.ts`. It runs on the same Cloudflare Worker as the site, only for
 addresses under `/slack/`, and refuses any request that Slack did not sign.

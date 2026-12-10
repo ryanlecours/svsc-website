@@ -92,6 +92,7 @@ The quickest way is the editor (see above). To do it by hand:
      en: Bring gloves, water and sturdy shoes. Tools are provided.
      es: Trae guantes, agua y calzado resistente. Las herramientas se prestan.
    tentative: false # true shows a "Tentative" tag
+   cancelled: false # true keeps it on the calendar, marked "Cancelled"
    ```
 
 Past events move to the archive on their own. You do not need to delete them.

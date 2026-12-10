@@ -229,6 +229,12 @@ collections:
         widget: boolean
         default: false
         required: false
+      - name: cancelled
+        label: Cancelled
+        hint: Stays on the calendar with a "Cancelled" tag, so nobody shows up for it.
+        widget: boolean
+        default: false
+        required: false
       - name: draft
         label: Keep hidden on the site for now
         widget: boolean

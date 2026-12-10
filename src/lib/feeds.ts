@@ -70,11 +70,15 @@ function vevent(event: EventItem, locale: Locale, stamp: string): string[] {
     `UID:${event.id}@${host}`,
     `DTSTAMP:${stamp}`,
     ...when,
-    `SUMMARY:${icsText(t(locale, event.title))}`,
+    `SUMMARY:${icsText(
+      event.cancelled
+        ? `${getMessages(locale).calendar.cancelled}: ${t(locale, event.title)}`
+        : t(locale, event.title),
+    )}`,
     `DESCRIPTION:${icsText(description)}`,
     ...(event.place ? [`LOCATION:${icsText(t(locale, event.place))}`] : []),
     `URL:${page}`,
-    `STATUS:${event.tentative ? "TENTATIVE" : "CONFIRMED"}`,
+    `STATUS:${event.cancelled ? "CANCELLED" : event.tentative ? "TENTATIVE" : "CONFIRMED"}`,
     "END:VEVENT",
   ];
 }
