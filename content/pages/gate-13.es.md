@@ -3,7 +3,7 @@ title: "Lake Louise Road: estacionamiento y seguridad en Gate 13"
 seoTitle: "Cambio de estacionamiento en Lake Louise Road (Gate 13): qué pasó"
 description: El Condado de Whatcom prohibió estacionar en un tramo de Lake Louise Road cerca de Western Lane. Qué cambió, qué falta por decidir, dónde estacionarse ahora y cómo opinar.
 lead: El Condado de Whatcom cerró el estacionamiento a la orilla de la carretera que mucha gente usaba para llegar a Galbraith Mountain desde Sudden Valley. Aquí explicamos qué se decidió, qué sigue abierto y qué puedes hacer.
-updated: 2026-12-09
+updated: 2026-12-10
 translation: pending
 inShort:
   - El Condado de Whatcom aprobó el 10 de noviembre de 2026 una zona donde se prohíbe estacionar en Lake Louise Road, cerca de Western Lane.
@@ -22,8 +22,6 @@ El Concejo también votó 4 a 3 para pedir al Ejecutivo del Condado, a la Comisi
 - bajar el límite de velocidad a 25 millas por hora entre los dos accesos a los senderos,
 - trabajar con propietarios vecinos, administradores de propiedades y grupos de usuarios recreativos para evaluar una conexión por sendero, fuera de la carretera, entre el portón de Galbraith Mountain Road 4000 y el estacionamiento del acceso a Lookout Mountain Forest Preserve, y
 - agregar estacionamiento para quienes usan los senderos de la zona.
-
-> TODO: SVSC debe confirmar las dos votaciones, el texto de la moción y el enlace al registro del Condado con el acta del 10 de noviembre. Claude Code (un asistente de IA) los comparó el 9 de diciembre de 2026; una persona todavía no los ha revisado.
 
 ## Por qué hay preocupación
 
