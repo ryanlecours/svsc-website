@@ -1,13 +1,15 @@
 # The people shown under "Who we are" on the About page.
-# List only people who have agreed to be named.
+# SVSC has no formal board or officers, so this is for volunteers who want
+# to be named, for example someone who leads work parties. Leave it empty
+# if nobody does. List only people who have agreed to be named.
 #
 # Example:
 #
 # people:
 #   - name: Jane Doe
 #     role:
-#       en: Steering committee
-#       es: Comité directivo
+#       en: Volunteer, work party lead
+#       es: Voluntaria, encargada de jornadas de trabajo
 #     bio:
 #       en: Jane has lived in Sudden Valley since 2015 and rides to the lake most mornings.
 #       es: Jane vive en Sudden Valley desde 2015 y pedalea hasta el lago casi todas las mañanas.

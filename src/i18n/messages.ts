@@ -31,7 +31,7 @@ const en = {
   },
   footer: {
     blurb:
-      "An official Sudden Valley club of volunteers working on recreation, access and safety in and around Sudden Valley, Washington.",
+      "An official Sudden Valley club of volunteers working for safe, fun cycling and recreation on the roads and trails in and around Sudden Valley, Washington.",
     contact: "Contact",
     follow: "Follow SVSC",
     find: "Find your way",
@@ -79,7 +79,7 @@ const en = {
     workCta: "How to join in",
     projectsTitle: "What we are working on",
     projectsLead:
-      "Trails, crossings and places to ride. Each project shows where it stands, so an idea is never mistaken for a done deal.",
+      "Safer roads and crossings, trails and places to ride. Each project shows where it stands, so an idea is never mistaken for a done deal.",
     allProjects: "All projects",
     photosTitle: "Out on the trails",
     slideshow: {
@@ -268,7 +268,7 @@ const en = {
   },
   // The picture shown when a link to the site is shared.
   share: {
-    tagline: "Recreation, access and safety in and around Sudden Valley",
+    tagline: "Safe cycling on the roads and trails around Sudden Valley",
   },
 };
 
@@ -299,7 +299,7 @@ const es: Messages = {
   },
   footer: {
     blurb:
-      "Un club oficial de Sudden Valley, formado por voluntarios, que trabaja por la recreación, el acceso y la seguridad en Sudden Valley, Washington, y sus alrededores.",
+      "Un club oficial de Sudden Valley, formado por voluntarios, que trabaja por un ciclismo y una recreación seguros y divertidos en las carreteras y los senderos de Sudden Valley, Washington, y sus alrededores.",
     contact: "Contacto",
     follow: "Sigue a SVSC",
     find: "Encuentra tu camino",
@@ -347,7 +347,7 @@ const es: Messages = {
     workCta: "Cómo participar",
     projectsTitle: "En qué estamos trabajando",
     projectsLead:
-      "Senderos, cruces y lugares para pedalear. Cada proyecto muestra en qué etapa está, para que una idea nunca se confunda con algo ya decidido.",
+      "Carreteras y cruces más seguros, senderos y lugares para pedalear. Cada proyecto muestra en qué etapa está, para que una idea nunca se confunda con algo ya decidido.",
     allProjects: "Todos los proyectos",
     photosTitle: "En los senderos",
     slideshow: {
@@ -537,7 +537,7 @@ const es: Messages = {
     home: "Volver al inicio del sendero",
   },
   share: {
-    tagline: "Recreación, acceso y seguridad en Sudden Valley y sus alrededores",
+    tagline: "Ciclismo seguro en las carreteras y senderos de Sudden Valley",
   },
 };
 

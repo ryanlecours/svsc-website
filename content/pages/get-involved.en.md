@@ -34,7 +34,7 @@ The County is deciding what to do about parking, speed and crossings near Gate 1
 
 ## Share an idea {#ideas}
 
-Have an idea for a trail, a crossing, a bus stop or bike parking? Write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=An%20idea%20for%20SVSC). If your question is really for the County or the Sudden Valley Community Association, [Resources and contacts](/resources/) will point you to the right place.
+Have an idea for a trail, a road, a crossing, a bus stop or bike parking? Write to [svsafecycling@gmail.com](mailto:svsafecycling@gmail.com?subject=An%20idea%20for%20SVSC). If your question is really for the County or the Sudden Valley Community Association, [Resources and contacts](/resources/) will point you to the right place.
 
 ## Help with this website {#website}
 

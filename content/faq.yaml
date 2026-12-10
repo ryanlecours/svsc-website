@@ -7,24 +7,24 @@ items:
       en: Is SVSC just WMBC in disguise?
       es: ¿SVSC es en realidad WMBC con otro nombre?
     answer:
-      en: No. SVSC is a local group focused on recreation opportunities, access and safety in and around Sudden Valley. Some SVSC volunteers are also members of the Whatcom Mountain Bike Coalition (WMBC), but SVSC sets its own priorities and speaks for itself. When WMBC or another organization is involved in a specific project, we identify that role clearly.
-      es: No. SVSC es un grupo local dedicado a las oportunidades de recreación, el acceso y la seguridad en Sudden Valley y sus alrededores. Algunos voluntarios de SVSC también son miembros de la Whatcom Mountain Bike Coalition (WMBC), pero SVSC fija sus propias prioridades y habla por sí mismo. Cuando WMBC u otra organización participa en un proyecto específico, lo decimos con claridad.
+      en: No. SVSC is a local group focused on safe cycling and recreation on the roads and trails in and around Sudden Valley. Some SVSC volunteers are also members of the Whatcom Mountain Bike Coalition (WMBC), but SVSC sets its own priorities and speaks for itself. When WMBC or another organization is involved in a specific project, we identify that role clearly.
+      es: No. SVSC es un grupo local dedicado al ciclismo seguro y la recreación en las carreteras y los senderos de Sudden Valley y sus alrededores. Algunos voluntarios de SVSC también son miembros de la Whatcom Mountain Bike Coalition (WMBC), pero SVSC fija sus propias prioridades y habla por sí mismo. Cuando WMBC u otra organización participa en un proyecto específico, lo decimos con claridad.
 
   - id: need-a-bike
     question:
       en: Do I need to ride a bike to take part?
       es: ¿Necesito andar en bicicleta para participar?
     answer:
-      en: No. Safer crossings, parking and trails matter to people who walk, run, push strollers and drive too. Our volunteers include mountain bikers, trail runners, hikers, engineers, environmentalists and neighbors. Nothing is required to have your say. Everyone is welcome.
-      es: No. Los cruces más seguros, el estacionamiento y los senderos también importan a quienes caminan, corren, empujan carriolas y manejan. Entre nuestros voluntarios hay ciclistas de montaña, corredores de sendero, excursionistas, ingenieros, ambientalistas y vecinos. No se necesita nada para dar tu opinión. Todas las personas son bienvenidas.
+      en: No. Safer roads and crossings, parking and trails matter to people who walk, run, push strollers and drive too. Our volunteers include mountain bikers, trail runners, hikers, engineers, environmentalists and neighbors. Nothing is required to have your say. Everyone is welcome.
+      es: No. Las carreteras y los cruces más seguros, el estacionamiento y los senderos también importan a quienes caminan, corren, empujan carriolas y manejan. Entre nuestros voluntarios hay ciclistas de montaña, corredores de sendero, excursionistas, ingenieros, ambientalistas y vecinos. No se necesita nada para dar tu opinión. Todas las personas son bienvenidas.
 
   - id: other-trail-users
     question:
       en: Is SVSC only for mountain bikers?
       es: ¿SVSC es solo para ciclistas de montaña?
     answer:
-      en: Our focus is cycling, mainly mountain biking and gravel riding, and road riding too. But we are not cyclists against everyone else. We share the trails and roads with hikers, trail runners, horseback riders and many others, and we want to succeed together with them. We advocate for cycling, but never at the cost of other groups, so that everyone has safe ways to enjoy the outdoors.
-      es: Nuestro enfoque es el ciclismo, sobre todo el ciclismo de montaña y de grava, y también el de carretera. Pero no somos ciclistas contra todos los demás. Compartimos los senderos y las carreteras con excursionistas, corredores de sendero, jinetes y muchas otras personas, y queremos salir adelante junto con ellos. Defendemos el ciclismo, pero nunca a costa de otros grupos, para que todos tengan formas seguras de disfrutar del aire libre.
+      en: Our focus is cycling of all kinds, from mountain biking and gravel riding to road riding. But we are not cyclists against everyone else. We share the trails and roads with hikers, trail runners, horseback riders and many others, and we want to succeed together with them. We advocate for cycling, but never at the cost of other groups, so that everyone has safe ways to enjoy the outdoors.
+      es: Nuestro enfoque es el ciclismo en todas sus formas, desde el de montaña y de grava hasta el de carretera. Pero no somos ciclistas contra todos los demás. Compartimos los senderos y las carreteras con excursionistas, corredores de sendero, jinetes y muchas otras personas, y queremos salir adelante junto con ellos. Defendemos el ciclismo, pero nunca a costa de otros grupos, para que todos tengan formas seguras de disfrutar del aire libre.
 
   - id: gate-13
     question:

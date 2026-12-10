@@ -120,7 +120,7 @@ Parking guidance must be checked by a person before the site vouches for it.
    verification:
      status: verified
      date: 2027-01-15 # the day you checked
-     by: Jane D. # your name, or a role such as "SVSC steering committee"
+     by: Jane D. # your name, or a role such as "SVSC volunteers"
    ```
 
 3. Update the `updated:` date at the top of the file.
