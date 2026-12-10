@@ -16,7 +16,7 @@ See [what we are working on](/projects/) and [what is coming up](/calendar/).
 
 ## Our focus
 
-SVSC's focus is cycling in and around Sudden Valley, of every kind: mountain biking, gravel riding and road riding. Our work has changed over the years. A few years ago it was mostly about riding safely on Lake Louise Road. Today much of it is on the trails. Both still matter to us, and so does whatever comes next. We advocate for the kinds of riding closest to our hearts, and we hope to build an environment and a community full of recreation that is accessible, fun and safe.
+SVSC's focus is cycling in and around Sudden Valley, of every kind: mountain biking, gravel riding and road riding. We work on both roads and trails, from safer riding on Lake Louise Road to building and caring for trails, and we stay open to whatever comes next. We advocate for the kinds of riding closest to our hearts, and we hope to build an environment and a community full of recreation that is accessible, fun and safe.
 
 We share the trails and roads with hikers, trail runners, horseback riders and many others, and we want to succeed together with them. We advocate for cycling, but never at the cost of other groups. The goal is safe ways for everyone to enjoy the outdoors.
 

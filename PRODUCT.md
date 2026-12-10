@@ -31,7 +31,7 @@ Success is a neighbor who arrives knowing nothing about SVSC and leaves knowing 
 
 ## Positioning
 
-Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on safe cycling and recreation on the roads and trails in and around Sudden Valley. Its focus has shifted over time: a few years ago it was mostly road riding on Lake Louise Road; today much of the work is on trails. Copy should stay open to both, and not read as a trails-only group. (Asked for by a member, 2026-12-10.) It sets its own priorities and speaks for itself. Some volunteers are also members of the Whatcom Mountain Bike Coalition (WMBC), but SVSC is not WMBC. What a neighboring organization could not copy: this is neighbors' own sourced, dated, verified information about their own valley.
+Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on safe cycling and recreation on the roads and trails in and around Sudden Valley. It works on both roads (for example Lake Louise Road) and trails. Copy should present both as ongoing, open-ended focuses, without a "then vs now" story, and not read as a trails-only group. (Asked for by a member, 2026-12-10.) It sets its own priorities and speaks for itself. Some volunteers are also members of the Whatcom Mountain Bike Coalition (WMBC), but SVSC is not WMBC. What a neighboring organization could not copy: this is neighbors' own sourced, dated, verified information about their own valley.
 
 ## Operating Context
 
