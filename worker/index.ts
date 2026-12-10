@@ -1,8 +1,9 @@
 /**
- * The small piece of server code the site has: GitHub sign-in for the editor at /admin.
+ * The small piece of server code the site has: GitHub sign-in for the editor at /admin,
+ * and the /workparty command in Slack (worker/slack.ts).
  *
  * Everything else is plain files. Cloudflare serves those directly and only
- * sends addresses under /oauth/ here (see `run_worker_first` in wrangler.jsonc).
+ * sends addresses under /oauth/ and /slack/ here (see `run_worker_first` in wrangler.jsonc).
  *
  * How sign-in works:
  *   1. The editor opens a small window at /oauth/auth.
@@ -18,7 +19,9 @@
  *   GITHUB_CLIENT_SECRET  Its secret.
  */
 
-type Env = {
+import { handleSlack, type SlackEnv } from "./slack";
+
+type Env = SlackEnv & {
   ASSETS: { fetch: (request: Request) => Promise<Response> };
   GITHUB_CLIENT_ID?: string;
   GITHUB_CLIENT_SECRET?: string;
@@ -30,8 +33,9 @@ const STATE_COOKIE = "svsc_oauth_state";
 const SCOPE = "public_repo";
 
 const worker = {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx: { waitUntil: (promise: Promise<unknown>) => void }): Promise<Response> {
     const url = new URL(request.url);
+    if (url.pathname.startsWith("/slack/")) return handleSlack(request, env, ctx);
     if (url.pathname === "/oauth/auth") return start(url, env);
     if (url.pathname === "/oauth/callback") return finish(request, url, env);
     return env.ASSETS.fetch(request);

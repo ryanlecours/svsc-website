@@ -29,6 +29,8 @@ done. `npm run check:launch` checks most of the content items for you and lists 
       to be listed, and how SVSC works.
 - [ ] **Projects.** Write each project page and set its real status.
 - [ ] **Calendar.** Add the meeting schedule and the next work party.
+- [ ] **Slack.** Optional: set up `/workparty` so organizers can add work parties from Slack
+      (`docs/slack-setup.md`).
 - [ ] **Bus.** Add the bus route, the nearest stops, and whether buses carry bikes.
 - [ ] **Resources.** Check each organization's link and one-sentence description, then set
       `confirmed: true`.

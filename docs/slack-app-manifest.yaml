@@ -1,0 +1,28 @@
+# The Slack app for /workparty. Paste this into Slack when you create the app
+# (api.slack.com/apps, Create New App, From a manifest). docs/slack-setup.md
+# has the rest of the steps.
+display_information:
+  name: SVSC Calendar
+  description: Plan a work party in Slack and put it on the SVSC website calendar.
+  background_color: "#2f5d3a"
+features:
+  bot_user:
+    display_name: SVSC Calendar
+    always_online: false
+  slash_commands:
+    - command: /workparty
+      url: https://suddenvalleysafecycling.org/slack/command
+      description: Plan a work party for the website calendar
+      should_escape: false
+oauth_config:
+  scopes:
+    bot:
+      - commands
+      - chat:write
+settings:
+  interactivity:
+    is_enabled: true
+    request_url: https://suddenvalleysafecycling.org/slack/interactions
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false

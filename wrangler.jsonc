@@ -2,8 +2,9 @@
 //
 // The site is a folder of plain files (the `out` folder that `npm run build`
 // makes), and Cloudflare just serves the files. The one piece of server code,
-// worker/index.ts, handles GitHub sign-in for the editor at /admin and runs
-// only for addresses under /oauth/.
+// worker/index.ts, handles GitHub sign-in for the editor at /admin (under
+// /oauth/) and the /workparty command in Slack (under /slack/), and runs only
+// for those addresses.
 // docs/hosting.md explains the one-time setup in the Cloudflare dashboard, and
 // docs/editor-setup.md the sign-in settings.
 {
@@ -14,7 +15,7 @@
 
   "compatibility_date": "2026-11-24",
 
-  // Sign-in for the editor at /admin. Everything else is served as plain files.
+  // Sign-in for the editor at /admin, and Slack. Everything else is plain files.
   "main": "./worker/index.ts",
 
   "assets": {
@@ -23,7 +24,7 @@
     // Lets worker/index.ts hand ordinary requests back to the plain files.
     "binding": "ASSETS",
     // Only these addresses reach worker/index.ts. All others skip it.
-    "run_worker_first": ["/oauth/*"],
+    "run_worker_first": ["/oauth/*", "/slack/*"],
     // An address that does not exist shows our own 404 page.
     "not_found_handling": "404-page",
     // /gate-13 is sent on to /gate-13/, which is how the site is built.

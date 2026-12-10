@@ -63,8 +63,11 @@ To see content marked `draft: true` while you write it, run `SHOW_DRAFTS=1 npm r
 - **Print.** "Where can I park?" prints as a one-page guide with a QR code back to the live page.
 - **Hosting.** Cloudflare Workers, serving the built files. The settings are in `wrangler.jsonc`.
   See [docs/hosting.md](docs/hosting.md). The only server code is GitHub sign-in for the editor
-  at `/admin/` (`worker/index.ts`).
-- **Review.** A change reaches `main` only through a pull request whose checks pass. Claude, an AI
+  at `/admin/` (`worker/index.ts`) and the `/workparty` command in Slack (`worker/slack.ts`, see
+  [docs/slack-setup.md](docs/slack-setup.md)).
+- **Review.** A change reaches `main` only through a pull request whose checks pass. The one
+  exception is a work party an organizer approves in Slack, which is checked against the event
+  rules and then added directly. Claude, an AI
   assistant, also reads each pull request and leaves a comment with notes. The notes are
   suggestions: a person decides what is merged. The instructions it follows are in
   `.github/workflows/claude-review.yml`.
