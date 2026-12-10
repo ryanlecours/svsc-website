@@ -1,7 +1,7 @@
 # Sudden Valley Safe Cycling website
 
-The public website for Sudden Valley Safe Cycling (SVSC), a local volunteer group working on
-recreation, access and safety in and around Sudden Valley, Washington.
+The public website for Sudden Valley Safe Cycling (SVSC), a local volunteer group working for
+safe cycling and recreation on the roads and trails in and around Sudden Valley, Washington.
 
 > **Status: draft.** The site shows a "draft" banner and asks search engines not to list it until
 > the items in [docs/launch-checklist.md](docs/launch-checklist.md) are done.
