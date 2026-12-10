@@ -1,0 +1,12 @@
+# Added from Slack with /workparty and approved there by an organizer.
+# Spanish can be added under each "en:" as "es:".
+
+title:
+  en: Test work party (not an actual work party)
+kind: work-party
+date: 2026-12-25
+startTime: 09:00
+place:
+  en: Gate 13 parking lot
+purpose:
+  en: Test out the work party bot
