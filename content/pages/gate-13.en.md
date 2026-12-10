@@ -3,7 +3,7 @@ title: "Lake Louise Road: parking and safety at Gate 13"
 seoTitle: "Lake Louise Road parking change at Gate 13: what happened"
 description: Whatcom County set a no-parking zone on Lake Louise Road near Western Lane. What changed, what is still being decided, where to park now, and how to weigh in.
 lead: Whatcom County closed the roadside parking that many people used to reach Galbraith Mountain from Sudden Valley. Here is what was decided, what is still open, and what you can do.
-updated: 2026-12-09
+updated: 2026-12-10
 inShort:
   - Whatcom County adopted a no-parking zone on Lake Louise Road near Western Lane on November 10, 2026.
   - The County Council also asked for options on trail access, parking and safety by April 1, 2027.
@@ -21,8 +21,6 @@ The Council also voted 4 to 3 to ask the County Executive, the Parks and Recreat
 - lowering the speed limit between the two trailheads to 25 mph,
 - working with neighboring landowners, property managers and recreation groups to assess an off-road trail connection between the Galbraith Mountain Road 4000 gate and the Lookout Mountain Forest Preserve trailhead parking lot, and
 - adding parking for trail use in the area.
-
-> TODO: SVSC to confirm the two votes, the motion wording and the County record link against the November 10 minutes. Claude Code (an AI assistant) compared them on December 9, 2026; a person has not checked them yet.
 
 ## Why people are concerned
 

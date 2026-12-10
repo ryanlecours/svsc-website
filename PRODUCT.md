@@ -69,7 +69,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on safe cyc
 - `website plan snippet` (SVSC): the site plan, page list, principles, and one written FAQ answer.
 - Route figures come from Trailforks route screenshots dated November 16, 2026.
 
-**Absent, never to be fabricated:** testimonials, member or user counts, verified parking permissions, project statuses, photos, staff, board or officer names. SVSC has no formal board or officers (confirmed 2026-12-10), so never describe one. No SVSC organizer has checked the facts about the ordinance or the votes against County records yet. Claude Code compared them with the November 10 minutes on 2026-12-09.
+**Absent, never to be fabricated:** testimonials, member or user counts, verified parking permissions, project statuses, photos, staff, board or officer names. SVSC has no formal board or officers (confirmed 2026-12-10), so never describe one. The two votes, the motion wording and the County record link on the Gate 13 page were checked against the November 10 minutes by Ryan LeCours on 2026-12-10.
 
 ## Product Principles
 

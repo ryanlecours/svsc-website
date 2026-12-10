@@ -21,9 +21,9 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 - [ ] **Parking.** Verify every location in `content/parking.yaml` (permission, rules, hours) and
       record who checked it and when. Ask the Whatcom Disc Golf Club and the manager of the
       Stimpson Family Nature Reserve before listing them.
-- [ ] **Gate 13.** Add one sentence that says what "Gate 13" is, in SVSC's own words. Check the
-      vote and the motion wording against the County's action summary and link the meeting item
-      directly.
+- [ ] **Gate 13.** Add one sentence that says what "Gate 13" is, in SVSC's own words. (The votes,
+      motion wording and County record link were checked against the November 10 minutes by
+      Ryan LeCours on 2026-12-10.)
 - [ ] **Take action.** Confirm each recipient in `content/take-action.yaml` and their role.
 - [x] **About.** Mission published 2026-12-10; "How SVSC works" is written. SVSC has no formal
       board, so there are no officers to list.
