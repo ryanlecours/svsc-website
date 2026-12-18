@@ -1,17 +1,55 @@
-# The people shown under "Who we are" on the About page.
-# SVSC has no formal board or officers, so this is for volunteers who want
-# to be named, for example someone who leads work parties. Leave it empty
-# if nobody does. List only people who have agreed to be named.
-#
-# Example:
-#
-# people:
-#   - name: Jane Doe
-#     role:
-#       en: Volunteer, work party lead
-#       es: Voluntaria, encargada de jornadas de trabajo
-#     bio:
-#       en: Jane has lived in Sudden Valley since 2015 and rides to the lake most mornings.
-#       es: Jane vive en Sudden Valley desde 2015 y pedalea hasta el lago casi todas las mañanas.
+# The profiles shown under "Meet the Club" on the About page, not a roster.
+# List only people who have agreed to have their profile and photo published.
+# Use an 800 x 533 JPEG without location data and record permission in photo-credits.md.
+title:
+  en: Meet the Club
+  es: Conoce al club
+intro:
+  en: >-
+    The SVSC club was formed in 2021 and we take pride in being welcoming and inclusive to all Sudden Valley residents. We don't maintain an official club roster, but we've had hundreds of Sudden Valley residents join our monthly meetings and help on trail days over the years. Our approach is simple: A low barrier to entry enables our community members to contribute what they can when time is available.
+  es: >-
+    El club SVSC se formó en 2021 y nos enorgullece dar la bienvenida e incluir a todas las personas que viven en Sudden Valley. No tenemos una lista oficial de miembros, pero a lo largo de los años, cientos de residentes de Sudden Valley han asistido a nuestras reuniones mensuales y han ayudado en jornadas de trabajo en los senderos. Nuestra idea es sencilla: facilitamos la participación para que cada persona pueda aportar lo que pueda cuando tenga tiempo.
+translation: pending
 
-people: []
+people:
+  - name: Dan Murphy
+    photo: /images/club-dan-murphy.jpg
+    alt:
+      en: Smiling in the woods in a red knit hat and a plaid shirt.
+      es: Sonríe en el bosque con un gorro rojo de punto y una camisa a cuadros.
+    bio:
+      en: >-
+        I've lived in Sudden Valley for like 100 years, and I can't imagine calling another place home. This community is rad, and the access to trails is next level. I'm really pumped to be a part of SVSC and excited to see what the club accomplishes.
+      es: >-
+        Llevo como cien años viviendo en Sudden Valley y no me imagino viviendo en otro lugar. Esta comunidad es genial, y el acceso a los senderos es increíble. Me entusiasma mucho ser parte de SVSC y ver lo que logrará el club.
+  - name: Ryan LeCours
+    photo: /images/club-ryan-lecours.jpg
+    alt:
+      en: Sitting in the open doorway of a van.
+      es: Está sentado en la puerta abierta de una camioneta.
+    bio:
+      en: >-
+        Sudden Valley is such a beautiful place to call home. I love giving back to my community and volunteering with SVSC.
+      es: >-
+        Sudden Valley es un lugar precioso para vivir. Me encanta aportar a mi comunidad y colaborar como voluntario con SVSC.
+  - name: Mike Veazie
+    photo: /images/club-mike-veazie.jpg
+    alt:
+      en: Holding a rake next to a truck loaded with gravel.
+      es: Sostiene un rastrillo junto a un camión cargado de grava.
+    bio:
+      en: >-
+        I chose to live in Sudden Valley for the awesome trail access, the people and overall the natural beauty. SVSC gives me an outlet to build and find purpose in my community. I am so grateful for the countless hours and dedication this clubs pours back into Sudden Valley.
+      es: >-
+        Elegí vivir en Sudden Valley por el increíble acceso a los senderos, la gente y la belleza natural del lugar. SVSC me da un espacio para construir y encontrar un propósito en mi comunidad. Agradezco muchísimo las incontables horas y la dedicación que este club aporta a Sudden Valley.
+  - name: Baxter
+    role:
+      en: One of SVSC's many mascots
+      es: Una de las muchas mascotas de SVSC
+    photo: /images/club-baxter.jpg
+    alt:
+      en: A dog stands on a log with a tennis ball in his mouth.
+      es: Un perro está de pie sobre un tronco con una pelota de tenis en la boca.
+    bio:
+      en: I love working on trails and ... squirrels!
+      es: Me encanta trabajar en los senderos y... ¡las ardillas!
