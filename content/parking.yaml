@@ -21,8 +21,8 @@ locations:
       en: Whatcom County Parks
       es: Parques del Condado de Whatcom
     note:
-      en: The County trailhead lot on Lake Louise Road, open from sunrise to sunset. It is often full. Three routes lead from here to Galbraith.
-      es: El estacionamiento del Condado en Lake Louise Road, abierto del amanecer al atardecer. Se llena con frecuencia. Desde aquí salen tres rutas hacia Galbraith.
+      en: The County trailhead lot on Lake Louise Road. County park rules say sunrise to sunset, but follow the posted sign. It is often full. Three routes lead from here to Galbraith.
+      es: El estacionamiento del Condado en Lake Louise Road. Las reglas del Condado dicen del amanecer al atardecer, pero sigue el letrero del lugar. Se llena con frecuencia. Desde aquí salen tres rutas hacia Galbraith.
     # Hours: SVSC uses the County's general park rules (sunrise to sunset). The County's own pages for
     # Lookout Mountain and Stimpson said "8am-dusk" on 2026-12-23. Follow the posted sign if it differs.
     links:
@@ -88,8 +88,8 @@ locations:
       en: Whatcom County Parks
       es: Parques del Condado de Whatcom
     note:
-      en: A small lot on Lake Louise Road, open from sunrise to sunset. You may park here and ride to Galbraith, but it is not a direct way there. Bikes are not allowed on the reserve's own trails.
-      es: Un estacionamiento pequeño en Lake Louise Road, abierto del amanecer al atardecer. Puedes estacionarte aquí e ir en bicicleta a Galbraith, pero no es un camino directo. No se permiten bicicletas en los senderos de la reserva.
+      en: A small lot on Lake Louise Road. County park rules say sunrise to sunset, but follow the posted sign. You may park here and ride to Galbraith, but it is not a direct way there. Bikes are not allowed on the reserve's own trails.
+      es: Un estacionamiento pequeño en Lake Louise Road. Las reglas del Condado dicen del amanecer al atardecer, pero sigue el letrero del lugar. Puedes estacionarte aquí e ir en bicicleta a Galbraith, pero no es un camino directo. No se permiten bicicletas en los senderos de la reserva.
     links:
       - label:
           en: The County's page for the reserve
@@ -102,8 +102,8 @@ locations:
     verification:
       status: to-confirm
       toConfirm:
-        en: The signs posted at the lot.
-        es: Los letreros del estacionamiento.
+        en: The signs posted at the lot, including any limits on who may park there.
+        es: Los letreros del estacionamiento, incluso si limitan quién puede estacionarse.
     routes:
       - id: stimpson-to-galbraith
         name:
