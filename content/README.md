@@ -16,7 +16,7 @@ Step-by-step help is in [CONTRIBUTING.md](../CONTRIBUTING.md).
 | `resources.yaml` | Resources and contacts: the "What are you trying to do?" list and the organizations. |
 | `faq.yaml` | Questions and answers. |
 | `glossary.yaml` | Plain definitions of local names and abbreviations. |
-| `people.yaml` | The people listed on the About page. |
+| `people.yaml` | The bilingual intro and profiles for Meet the Club on the About page. The `<!-- meet-the-club -->` line in the About Markdown marks where this section appears. |
 | `LICENSE.md` | The license for the words on the site. |
 
 File names ending in `.en.md` are English. Their Spanish twins end in `.es.md`.

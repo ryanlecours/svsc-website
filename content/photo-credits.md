@@ -3,18 +3,24 @@
 Every photo on this site is listed here, as `content/LICENSE.md` promises. Photos are not covered
 by the site's CC BY 4.0 license: each one belongs to the person who took it.
 
-The photos were taken at SVSC trail days and on the trails SVSC looks after. Eric Ashley Photography
+The trail photos were taken at SVSC trail days and on the trails SVSC looks after. Eric Ashley Photography
 shared them with SVSC for its use, and they are credited in the site footer. SVSC confirmed on
 2026-12-06, when the photos were supplied, that the volunteers and riders shown agreed to appear.
 
-Each photo in `public/images/` also has a smaller copy whose name ends in `-800`. The copies have
-the same credit.
+Each trail photo in `public/images/` also has a smaller copy whose name ends in `-800`. The copies
+have the same credit. Club profiles use one 800-pixel-wide photo each.
 
 When you add a photo, add a line here with the photographer and, if anyone in it can be
-recognized, the date they agreed to it being published.
+recognized, the date permission to publish was confirmed.
+
+> TODO: Confirm the photographer credits for the club profile photos.
 
 | Photo | Photographer | Consent from people pictured |
 | --- | --- | --- |
+| `club-baxter.jpg` | Not supplied | No people pictured; permission to use confirmed on 2026-12-17 |
+| `club-dan-murphy.jpg` | Not supplied | Permission confirmed on 2026-12-17 for Dan; crop shows only Dan |
+| `club-mike-veazie.jpg` | Not supplied | Permission confirmed on 2026-12-17 |
+| `club-ryan-lecours.jpg` | Not supplied | Permission confirmed on 2026-12-17 |
 | `rider-cougar-ridge-bend.jpg` | Eric Ashley Photography | Confirmed by SVSC on 2026-12-06 |
 | `rider-cougar-ridge-berm.jpg` | Eric Ashley Photography | Confirmed by SVSC on 2026-12-06 |
 | `rider-cougar-ridge-close.jpg` | Eric Ashley Photography | Confirmed by SVSC on 2026-12-06 |

@@ -3,7 +3,7 @@ title: About SVSC
 seoTitle: About Sudden Valley Safe Cycling (SVSC)
 description: Sudden Valley Safe Cycling is an official Sudden Valley club, a volunteer group working for safe, fun cycling and recreation on the roads and trails in and around Sudden Valley, Washington.
 lead: Sudden Valley Safe Cycling (SVSC) is an official Sudden Valley club, a volunteer group working for safe, fun cycling and recreation on the roads and trails in and around Sudden Valley.
-updated: 2026-12-10
+updated: 2026-12-17
 ---
 
 ## What we do
@@ -43,15 +43,11 @@ To report trail work that is needed, on these trails or any other, use [Trailfor
 
 ![A close view of rocks fitted together across a muddy dip in a trail. Two volunteers' boots stand at the far edge.](/images/trail-rock-armoring.jpg "SVSC volunteers set rock into a soft spot on Cougar Ridge.")
 
-## Who we are
-
-SVSC is run by volunteers. It has no formal board or officers.
-
-![Seven volunteers stand and kneel together on a forest trail and smile at the camera. Trail tools, a bucket and their bikes are around them.](/images/volunteers-group.jpg "SVSC volunteers at a Bottoms Up trail day.")
+<!-- meet-the-club -->
 
 ## How SVSC works
 
-Anyone can take part. SVSC is an SVCA club, and SVCA's [list of groups and clubs](https://www.suddenvalley.com/resident-resources/groups-and-clubs/) says its clubs are free to join and open to all ages.
+Anyone can take part. SVSC is run by volunteers and has no formal board or officers. SVSC is an SVCA club, and SVCA's [list of groups and clubs](https://www.suddenvalley.com/resident-resources/groups-and-clubs/) says its clubs are free to join and open to all ages.
 
 - **Meetings.** SVSC meets on the first Monday of the month at 7 PM at El Agave in Sudden Valley, 4 Clubhouse Circle, Bellingham. (There is more than one El Agave in Bellingham, so check that you are headed to the Sudden Valley one.) Everyone is welcome, whatever part of our work interests you. The next meetings are on the [calendar](/calendar/).
 - **How we decide.** We make decisions together, as a group. The group is made up of volunteers with many backgrounds: mountain bikers, trail runners, hikers, engineers, environmentalists, and neighbors who care deeply about Sudden Valley. Nothing is required to have your say. SVSC is open to everyone who would like to contribute.

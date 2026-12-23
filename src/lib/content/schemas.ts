@@ -348,12 +348,19 @@ export const GlossarySchema = z.object({
 });
 export type Glossary = z.infer<typeof GlossarySchema>;
 
+const ClubText = Localized.required();
+
 export const PeopleSchema = z.object({
+  title: ClubText,
+  intro: ClubText,
+  translation: TranslationStatus,
   people: z.array(
     z.object({
       name: z.string().min(1),
-      role: Localized,
-      bio: Localized,
+      role: ClubText.optional(),
+      photo: z.string().regex(/^\/images\/[a-z0-9-]+\.jpg$/),
+      alt: ClubText,
+      bio: ClubText,
     }),
   ),
 });

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import { Tag } from "@/components/bits";
 import { Markdown } from "@/components/markdown";
 import { PageHeader, type Crumb } from "@/components/page-header";
-import { t, type Locale } from "@/i18n/config";
+import type { Locale } from "@/i18n/config";
+import { getMessages } from "@/i18n/messages";
 import { getPage, getPeople } from "@/lib/content/load";
 import { pageMetadata } from "@/lib/seo";
 
@@ -32,7 +35,8 @@ export function markdownPageMetadata(locale: Locale, slug: MarkdownPageSlug): Me
 
 export function MarkdownPageView({ locale, slug }: { locale: Locale; slug: MarkdownPageSlug }) {
   const page = getPage(slug, locale);
-  const people = slug === "about" ? getPeople().people : [];
+  const club = slug === "about" ? getPeople() : null;
+  const [before, after] = club ? page.body.split("<!-- meet-the-club -->") : [page.body];
 
   return (
     <>
@@ -45,19 +49,32 @@ export function MarkdownPageView({ locale, slug }: { locale: Locale; slug: Markd
         fallback={page.fallback}
       />
       <div className="wrap pb-24" lang={page.fallback ? "en" : undefined}>
-        <Markdown locale={locale}>{page.body}</Markdown>
+        <Markdown locale={locale}>{before}</Markdown>
 
-        {people.length ? (
-          <ul className="rows mt-12 max-w-[46rem]">
-            {people.map((person) => (
-              <li key={person.name}>
-                <h3 className="text-[1.3rem] leading-tight font-extrabold">{person.name}</h3>
-                <p className="text-ink-700">{t(locale, person.role)}</p>
-                <p className="mt-2">{t(locale, person.bio)}</p>
-              </li>
-            ))}
-          </ul>
+        {club ? (
+          <section id="meet-the-club" aria-labelledby="meet-the-club-heading" lang={locale} className="my-12">
+            <div className="prose">
+              <h2 id="meet-the-club-heading">{club.title[locale]}</h2>
+              <p>{club.intro[locale]}</p>
+              {locale === "es" && club.translation === "pending" ? (
+                <Tag variant="hatch">{getMessages(locale).common.translationPending}</Tag>
+              ) : null}
+            </div>
+            <ul role="list" className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {club.people.map((person) => (
+                <li key={person.name} className="notice">
+                  <div className="photo">
+                    <Image src={person.photo} alt={person.alt[locale]} width={800} height={533} />
+                  </div>
+                  <h3 className="mt-4">{person.name}</h3>
+                  {person.role ? <p className="mt-1 text-ink-700">{person.role[locale]}</p> : null}
+                  <p className="mt-2">{person.bio[locale]}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
         ) : null}
+        {after ? <Markdown locale={locale}>{after}</Markdown> : null}
       </div>
     </>
   );
