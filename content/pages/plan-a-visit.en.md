@@ -3,7 +3,7 @@ title: Plan a visit
 seoTitle: Getting to Galbraith and Lookout Mountain from Sudden Valley
 description: How to reach Galbraith Mountain and Lookout Mountain from Sudden Valley, including where to park, routes from each parking area, and bus options.
 lead: The short version. Know where you will park before you leave home, and pick the route with the least time on the road.
-updated: 2026-12-09
+updated: 2026-12-23
 ---
 
 ## Parking {#parking}
@@ -28,4 +28,4 @@ WTA buses carry bikes on a rack on the front. Spaces are first come, first serve
 
 ## Rules to know {#rules}
 
-Sudden Valley's streets and common areas belong to the Sudden Valley Community Association (SVCA) and have their own rules, including where you can park. If you park in the neighborhood, follow the SVCA "Use of the Roads" rules, or you may be fined or towed. The current rules are on the [SVCA website](https://www.suddenvalley.com/).
+Sudden Valley's streets and common areas belong to the Sudden Valley Community Association (SVCA) and have their own rules, including where you can park. If you park in the neighborhood, read section 3, "Use of the Roads", of SVCA's Rules and Regulations first. The current version is on SVCA's [governing documents page](https://www.suddenvalley.com/covenants-governing-documents/).
