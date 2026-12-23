@@ -9,7 +9,7 @@ to Sudden Valley Safe Cycling, link to the license, and say if you changed anyth
 ## What this does not cover
 
 - **Photos.** Each photo belongs to the person who took it. Photos are listed in
-  [`content/photo-credits.md`](photo-credits.md), with the photographer's name
+  [`content/photo-credits.md`](photo-credits.md), with the photographer's name where one is credited
   and the date consent was given by anyone identifiable in the picture.
 - **Other organizations' names, logos and documents.** Those belong to their owners.
 - **The code.** The code in this repository is under the MIT license in the `LICENSE` file at the
