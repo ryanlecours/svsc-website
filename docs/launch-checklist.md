@@ -19,8 +19,8 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 ## Content
 
 - [ ] **Parking.** Verify every location in `content/parking.yaml` (permission, rules, hours) and
-      record who checked it and when. Ask the Whatcom Disc Golf Club and the manager of the
-      Stimpson Family Nature Reserve before listing them.
+      record who checked it and when. Mossy Roc was removed on 2026-12-23: it is private, and parking
+      there is for people using the disc golf course.
 - [ ] **Gate 13.** Add one sentence that says what "Gate 13" is, in SVSC's own words. (The votes,
       motion wording and County record link were checked against the November 10 minutes by
       Ryan LeCours on 2026-12-10.)

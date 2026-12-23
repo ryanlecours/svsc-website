@@ -6,7 +6,7 @@
 # `verification` block says `status: verified` with a `date` and `by`.
 # Re-check every location about every three months.
 
-updated: 2026-11-24
+updated: 2026-12-23
 
 figuresSource:
   en: Distances, climbing and ride times are Trailforks estimates for mountain bikes, taken from routes mapped on November 16, 2026.
@@ -21,9 +21,15 @@ locations:
       en: Whatcom County Parks
       es: Parques del Condado de Whatcom
     note:
-      en: The County trailhead lot on Lake Louise Road. It is often full. Three routes lead from here to Galbraith.
-      es: El estacionamiento del Condado en Lake Louise Road. Se llena con frecuencia. Desde aquí salen tres rutas hacia Galbraith.
+      en: The County trailhead lot on Lake Louise Road. County park rules say sunrise to sunset, but follow the posted sign. It is often full. Three routes lead from here to Galbraith.
+      es: El estacionamiento del Condado en Lake Louise Road. Según las reglas del Condado, abre del amanecer al atardecer, pero sigue el letrero. Se llena con frecuencia. Desde aquí salen tres rutas hacia Galbraith.
+    # Hours: SVSC uses the County's general park rules (sunrise to sunset). The County's own pages for
+    # Lookout Mountain and Stimpson said "8am-dusk" on 2026-12-23. Follow the posted sign if it differs.
     links:
+      - label:
+          en: Whatcom County park rules
+          es: Reglas de los parques del Condado de Whatcom (en inglés)
+        url: https://www.whatcomcounty.us/3867/Park-Rules
       - label:
           en: The County's trail plan for Lookout Mountain Forest Preserve (PDF)
           es: El plan de senderos del Condado para Lookout Mountain Forest Preserve (PDF, en inglés)
@@ -31,8 +37,8 @@ locations:
     verification:
       status: to-confirm
       toConfirm:
-        en: Lot hours, and the busiest times of the week.
-        es: El horario del estacionamiento y las horas con más gente.
+        en: The signs posted at the lot.
+        es: Los letreros del estacionamiento.
     routes:
       - id: rufus-creek
         name:
@@ -74,50 +80,30 @@ locations:
           en: The shortest route, but more than half of it is along Lake Louise Road with traffic.
           es: La ruta más corta, pero más de la mitad va por Lake Louise Road, con tráfico.
 
-  - id: mossy-roc
-    name:
-      en: Mossy Roc (disc golf course)
-      es: Mossy Roc (campo de disc golf)
-    managedBy:
-      en: Whatcom Disc Golf Club
-      es: Whatcom Disc Golf Club
-    note:
-      en: You need a Whatcom Disc Golf Club membership to park here.
-      es: Para estacionarte aquí necesitas una membresía del Whatcom Disc Golf Club.
-    links:
-      - label:
-          en: Join the Whatcom Disc Golf Club
-          es: Hazte miembro del Whatcom Disc Golf Club
-        url: https://www.whatcomdiscgolfclub.com/join
-    verification:
-      status: to-confirm
-      toConfirm:
-        en: That the club is happy to be listed as parking for trail users.
-        es: Que el club esté de acuerdo en aparecer como estacionamiento para quienes usan los senderos.
-    routes:
-      - id: mossy-roc-to-galbraith
-        name:
-          en: Mossy Roc to Galbraith
-          es: De Mossy Roc a Galbraith
-        distanceMiles: 0.9
-        climbFeet: 207
-        descentFeet: 24
-        rideMinutes: 9
-        surface: { trail: 4, dirtRoad: 60, paved: 36 }
-        trailforksUrl: https://www.trailforks.com/routeplan/view/814087/
-
   - id: stimpson
     name:
       en: Stimpson Family Nature Reserve
       es: Stimpson Family Nature Reserve
+    managedBy:
+      en: Whatcom County Parks
+      es: Parques del Condado de Whatcom
     note:
-      en: A lot on Lake Louise Road. We are confirming whether you may park here to ride somewhere else.
-      es: Un estacionamiento en Lake Louise Road. Estamos confirmando si se permite estacionarse aquí para ir a pedalear a otro lugar.
+      en: A small lot on Lake Louise Road. County park rules say sunrise to sunset, but follow the posted sign. SVSC understands you may park here and ride to Galbraith, but it is not a direct way there. Bikes are not allowed on the reserve's own trails.
+      es: Un estacionamiento pequeño en Lake Louise Road. Según las reglas del Condado, abre del amanecer al atardecer, pero sigue el letrero. SVSC entiende que puedes estacionarte aquí e ir en bicicleta a Galbraith, pero no es directo. No se permiten bicicletas en los senderos de la reserva.
+    links:
+      - label:
+          en: The County's page for the reserve
+          es: La página del Condado sobre la reserva (en inglés)
+        url: https://www.whatcomcounty.us/3691/Stimpson-Family-Nature-Reserve
+      - label:
+          en: Whatcom County park rules
+          es: Reglas de los parques del Condado de Whatcom (en inglés)
+        url: https://www.whatcomcounty.us/3867/Park-Rules
     verification:
       status: to-confirm
       toConfirm:
-        en: Whether the reserve allows parking for people heading to Galbraith, and who manages the lot.
-        es: Si la reserva permite estacionarse a quienes van a Galbraith, y quién administra el estacionamiento.
+        en: The signs posted at the lot, including any limits on who may park there.
+        es: Los letreros del estacionamiento, incluso si limitan quién puede estacionarse.
     routes:
       - id: stimpson-to-galbraith
         name:
@@ -129,6 +115,9 @@ locations:
         rideMinutes: 12
         surface: { trail: 3, dirtRoad: 36, paved: 61 }
         trailforksUrl: https://www.trailforks.com/routeplan/view/814088/
+        note:
+          en: You ride along Lake Louise Road, which is very busy.
+          es: Se pedalea por Lake Louise Road, que tiene mucho tráfico.
 
   - id: sudden-valley-streets
     name:
@@ -138,16 +127,22 @@ locations:
       en: Sudden Valley Community Association (SVCA)
       es: Asociación Comunitaria de Sudden Valley (SVCA)
     note:
-      en: Street parking in the neighborhood is limited. Follow the SVCA "Use of the Roads" rules, or you may be fined or towed.
-      es: El estacionamiento en las calles del vecindario es limitado. Sigue las reglas de "Use of the Roads" de SVCA, o podrías recibir una multa o perder tu auto por remolque.
+      en: >-
+        Section 3.3 of SVCA's Rules and Regulations covers unattended parking on paved roads and shoulders. It says parking
+        "where any part of the vehicle projects into a traffic lane is prohibited." Read all of section 3, "Use of the Roads",
+        before you park.
+      es: >-
+        Sobre dejar un vehículo estacionado en calles pavimentadas y sus orillas, la sección 3.3 del reglamento de SVCA dice:
+        "where any part of the vehicle projects into a traffic lane is prohibited" (prohibido si alguna parte del vehículo
+        invade un carril). Lee toda la sección 3 antes de estacionarte.
     links:
       - label:
-          en: SVCA rules and regulations
-          es: Reglas y reglamentos de SVCA (en inglés)
-        url: https://www.suddenvalley.com/
+          en: SVCA Rules and Regulations, effective December 11, 2026 (PDF)
+          es: Reglamento de SVCA, vigente desde el 11 de diciembre de 2026 (PDF, en inglés)
+        url: https://www.suddenvalley.com/wp-content/uploads/Rules-and-Regulations-12.11.26.pdf
     verification:
       status: to-confirm
       toConfirm:
-        en: Which rules apply to visitors, and a link to the current rules page.
-        es: Qué reglas aplican a los visitantes y un enlace a la página de reglas vigente.
+        en: Where visitors may park to use the trails.
+        es: Dónde pueden estacionarse los visitantes para usar los senderos.
     routes: []
