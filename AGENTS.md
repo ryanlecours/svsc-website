@@ -16,8 +16,9 @@ not professional developers maintain it. Keep the code plain and the comments in
   file instead of guessing.
 - **Facts and SVSC's position stay in separate places.** On the Gate 13 page they are separate
   files (`gate-13.*.md` and `gate-13-position.*.md`). Do not blend them.
-- **Parking guidance is safety information.** Never mark a location `verified`, and never soften
-  the "not yet verified" notices, unless the user says a person has checked it.
+- **Parking guidance is safety information.** Base it on the owner's published rules and link them.
+  Keep the advice to follow posted signs. Never say a person has checked a location unless the user
+  says so. (SVSC removed the "not yet verified" labels on 2026-12-23.)
 - **Nothing private in the repository.** No personal contact details, subscriber data, keys, or
   photos of identifiable people without recorded consent.
 - **Donations stay off** (`features.donations` in `content/site.yaml`) unless the user explicitly

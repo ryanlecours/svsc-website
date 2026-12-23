@@ -5,8 +5,8 @@
  *   npm run check:launch     Warnings also stop the check. Run before going live.
  *
  * An error means a file is broken (a missing date, a misspelled status).
- * A warning means something is still unfinished (a TODO note, an unverified
- * parking spot, a Spanish page older than its English original).
+ * A warning means something is still unfinished (a TODO note, an unconfirmed
+ * email recipient, a Spanish page older than its English original).
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -89,14 +89,7 @@ if (errors.length === 0) {
     }
   }
 
-  // 3. Parking spots that nobody has verified yet.
-  for (const location of getParking().locations) {
-    if (location.verification.status !== "verified") {
-      warnings.push(`parking.yaml: "${location.name.en}" is not verified yet.`);
-    }
-  }
-
-  // 4. Email recipients and organizations nobody has confirmed yet.
+  // 3. Email recipients and organizations nobody has confirmed yet.
   for (const recipient of getTakeAction().recipients) {
     if (!recipient.confirmed) {
       warnings.push(`take-action.yaml: recipient ${recipient.email} is not confirmed yet.`);
@@ -108,7 +101,7 @@ if (errors.length === 0) {
     }
   }
 
-  // 5. Notes to editors that are still in the files.
+  // 4. Notes to editors that are still in the files.
   const walk = (dir: string): string[] =>
     fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
       const full = path.join(dir, entry.name);
@@ -123,7 +116,7 @@ if (errors.length === 0) {
     }
   }
 
-  // 6. Site-level launch blockers.
+  // 5. Site-level launch blockers.
   const site = getSite();
   if (site.url.includes("svsc.example")) {
     warnings.push("site.yaml: `url` is still the placeholder address.");

@@ -109,24 +109,16 @@ The quickest way is the editor (see above). To do it by hand:
    `translation: pending`. A Spanish update shows a "pending review" tag until it says
    `translation: reviewed`.
 
-### Mark a parking spot as verified
+### Update a parking spot
 
-Parking guidance must be checked by a person before the site vouches for it.
+Parking guidance is safety information. Use what the owner has published, not what you remember.
 
 1. Open `content/parking.yaml` and find the location.
-2. Change its `verification` block:
-
-   ```yaml
-   verification:
-     status: verified
-     date: 2027-01-15 # the day you checked
-     by: Jane D. # your name, or a role such as "SVSC volunteers"
-   ```
-
+2. Change its `note` in English and Spanish. Add the page or document with the rule under `links`.
 3. Update the `updated:` date at the top of the file.
 
-Re-check every location about every three months. If you find that a rule has changed, change the
-`note` and set the status back to `to-confirm` until someone has confirmed the new rule.
+Re-check every location about every three months. The printed guide has to fit on one page, so keep
+notes short.
 
 ### Change a project's status
 

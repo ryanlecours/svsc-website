@@ -2,9 +2,9 @@
 #
 # One entry per parking location. Each location lists its routes to Galbraith.
 #
-# IMPORTANT: a location shows "Not yet verified" on the site until its
-# `verification` block says `status: verified` with a `date` and `by`.
-# Re-check every location about every three months.
+# Base each note on the owner's published rules, link them, and tell people to
+# follow the posted signs. Re-check every location about every three months and
+# change the `updated` date.
 
 updated: 2026-12-23
 
@@ -34,11 +34,6 @@ locations:
           en: The County's trail plan for Lookout Mountain Forest Preserve (PDF)
           es: El plan de senderos del Condado para Lookout Mountain Forest Preserve (PDF, en inglés)
         url: https://www.whatcomcounty.us/DocumentCenter/View/23920
-    verification:
-      status: to-confirm
-      toConfirm:
-        en: The signs posted at the lot.
-        es: Los letreros del estacionamiento.
     routes:
       - id: rufus-creek
         name:
@@ -99,11 +94,6 @@ locations:
           en: Whatcom County park rules
           es: Reglas de los parques del Condado de Whatcom (en inglés)
         url: https://www.whatcomcounty.us/3867/Park-Rules
-    verification:
-      status: to-confirm
-      toConfirm:
-        en: The signs posted at the lot, including any limits on who may park there.
-        es: Los letreros del estacionamiento, incluso si limitan quién puede estacionarse.
     routes:
       - id: stimpson-to-galbraith
         name:
@@ -140,9 +130,4 @@ locations:
           en: SVCA Rules and Regulations, effective December 11, 2026 (PDF)
           es: Reglamento de SVCA, vigente desde el 11 de diciembre de 2026 (PDF, en inglés)
         url: https://www.suddenvalley.com/wp-content/uploads/Rules-and-Regulations-12.11.26.pdf
-    verification:
-      status: to-confirm
-      toConfirm:
-        en: Where visitors may park to use the trails.
-        es: Dónde pueden estacionarse los visitantes para usar los senderos.
     routes: []

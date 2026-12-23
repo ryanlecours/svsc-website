@@ -117,12 +117,7 @@ const en = {
     description:
       "Where you can park to reach Galbraith Mountain and Lookout Mountain from Sudden Valley now that Lake Louise Road has a no-parking zone, with a route from each spot.",
     lead: "Shoulder parking on Lake Louise Road near Western Lane is no longer allowed. These are the places we have looked at, with a route from each one. Rules can change, so always follow posted signs.",
-    unverified:
-      "We are still verifying these locations. Please do not rely on an entry marked Not yet verified.",
     managedBy: "Managed by",
-    verifiedOn: "Verified {date} by {by}",
-    notVerified: "Not yet verified",
-    stillChecking: "Still checking:",
     routes: "Routes to Galbraith from here",
     noRoutes: "No mapped route from here yet.",
     distance: "Distance",
@@ -143,7 +138,6 @@ const en = {
     parkAt: "Park at",
     route: "Route to Galbraith",
     checked: "Checked",
-    verifiedShort: "Verified {date}",
     printMore: "For the current list and route maps, scan the code or go to {url}",
     printFrom: "Printed from the Sudden Valley Safe Cycling website.",
     qrLabel: "QR code that opens this page",
@@ -386,12 +380,7 @@ const es: Messages = {
     description:
       "Dónde puedes estacionarte para llegar a Galbraith Mountain y Lookout Mountain desde Sudden Valley ahora que se prohíbe estacionar en Lake Louise Road, con una ruta desde cada lugar.",
     lead: "Ya no se permite estacionarse en la orilla de Lake Louise Road cerca de Western Lane. Estos son los lugares que hemos revisado, con una ruta desde cada uno. Las reglas pueden cambiar, así que sigue siempre las señales del lugar.",
-    unverified:
-      "Todavía estamos verificando estos lugares. Por favor, no confíes en una entrada marcada como Aún sin verificar.",
     managedBy: "Lo administra",
-    verifiedOn: "Verificado el {date} por {by}",
-    notVerified: "Aún sin verificar",
-    stillChecking: "Falta confirmar:",
     routes: "Rutas a Galbraith desde aquí",
     noRoutes: "Todavía no hay una ruta trazada desde aquí.",
     distance: "Distancia",
@@ -412,7 +401,6 @@ const es: Messages = {
     parkAt: "Estaciónate en",
     route: "Ruta a Galbraith",
     checked: "Revisado",
-    verifiedShort: "Verificado el {date}",
     printMore: "Para ver la lista actual y los mapas de las rutas, escanea el código o visita {url}",
     printFrom: "Impreso desde el sitio web de Sudden Valley Safe Cycling.",
     qrLabel: "Código QR que abre esta página",

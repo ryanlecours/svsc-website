@@ -74,7 +74,7 @@ Sudden Valley Safe Cycling (SVSC) is a local volunteer group focused on safe cyc
 ## Product Principles
 
 1. **Written for someone who knows nothing.** No insider shorthand, no assumed history.
-2. **Verified and dated, or not published.** Parking guidance shows when it was last checked and by whom. Estimates are labeled as estimates.
+2. **Sourced and dated, or not published.** Parking guidance links the owner's published rules, shows when the list was last updated, and tells people to follow posted signs. (SVSC decided on 2026-12-23 that each location does not need its own "verified" label.) Estimates are labeled as estimates.
 3. **Facts first, position labeled.** A neutral reader can trust the top of every page.
 4. **Send people to the right door.** Point to the responsible organization. SVSC helps route questions; it does not speak for others.
 5. **Built to outlast any one volunteer.** Plain files, plain guides, shared ownership.

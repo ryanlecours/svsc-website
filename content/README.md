@@ -8,7 +8,7 @@ Step-by-step help is in [CONTRIBUTING.md](../CONTRIBUTING.md).
 | `site.yaml` | Site-wide settings: name, contact email, social links, the draft switch, feature switches. |
 | `home.yaml` | The words on the homepage. |
 | `pages/` | Long pages, one file per language: Gate 13, SVSC's position on Gate 13, Plan a visit, About, Get involved, Privacy, Accessibility. |
-| `parking.yaml` | Where can I park? Each location, its routes, and whether it has been verified. |
+| `parking.yaml` | Where can I park? Each location, its rules and its routes. |
 | `take-action.yaml` | The editable email on the Take action page: recipients, subject and message. |
 | `events/` | The calendar. One file per event. |
 | `updates/` | Dated updates. One file per language per update. |

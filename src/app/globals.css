@@ -512,7 +512,7 @@
     color: var(--color-cream-50);
   }
 
-  /* Hatching means "not settled yet": unverified, tentative, to be confirmed. */
+  /* Hatching means "not settled yet": tentative, to be confirmed. */
   .tag--hatch {
     background-image: repeating-linear-gradient(
       -45deg,
@@ -1175,13 +1175,6 @@
       margin-top: 2mm;
       max-width: 165mm;
       font-size: 10pt;
-    }
-
-    .print-guide__warn {
-      margin-top: 3mm;
-      padding: 2mm 3mm;
-      border: 1.25pt solid var(--color-ink-900);
-      font-weight: 700;
     }
 
     .print-guide table {
