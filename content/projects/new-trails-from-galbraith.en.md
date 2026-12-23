@@ -1,6 +1,7 @@
 ---
 title: New trails from Galbraith Mountain toward Sudden Valley
 summary: SVSC and the Whatcom Mountain Bike Coalition (WMBC) are planning the first new trail from Galbraith Mountain down toward Sudden Valley.
+# Status and progress supplied by the project lead on 2026-12-23.
 # "proposed" until the trail is approved. Do not name the trail or show its route
 # until SVSC and WMBC are ready to announce it.
 status: proposed

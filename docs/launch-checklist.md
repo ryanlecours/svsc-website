@@ -18,9 +18,12 @@ done. `npm run check:launch` checks most of the content items for you and lists 
 
 ## Content
 
-- [x] **Parking.** Each location in `content/parking.yaml` links the owner's published rules. SVSC
-      decided on 2026-12-23 that locations do not need a separate "verified" label. Mossy Roc was
-      removed that day: it is private, and parking there is for people using the disc golf course.
+- [x] **Parking.** The check of each location by a person was dropped on purpose, not finished: the
+      project lead decided on 2026-12-23 that it is not needed. Each location in
+      `content/parking.yaml` links the owner's published rules instead. Mossy Roc was removed that
+      day: it is private, and parking there is for people using the disc golf course.
+      Still worth asking, but not needed for launch: whether the sign at Stimpson limits who may
+      park there, and where SVCA lets visitors park to use the trails.
 - [ ] **Gate 13.** Add one sentence that says what "Gate 13" is, in SVSC's own words. (The votes,
       motion wording and County record link were checked against the November 10 minutes by
       Ryan LeCours on 2026-12-10.)
