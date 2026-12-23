@@ -13,14 +13,15 @@ have the same credit. Club profiles use one 800-pixel-wide photo each.
 When you add a photo, add a line here with the photographer and, if anyone in it can be
 recognized, the date permission to publish was confirmed.
 
-> TODO: Confirm the photographer credits for the club profile photos.
+The club profile photos were supplied for the About page. SVSC decided on 2026-12-23 that they do not
+need a photographer credit.
 
 | Photo | Photographer | Consent from people pictured |
 | --- | --- | --- |
-| `club-baxter.jpg` | Not supplied | No people pictured; permission to use confirmed on 2026-12-17 |
-| `club-dan-murphy.jpg` | Not supplied | Permission confirmed on 2026-12-17 for Dan; crop shows only Dan |
-| `club-mike-veazie.jpg` | Not supplied | Permission confirmed on 2026-12-17 |
-| `club-ryan-lecours.jpg` | Not supplied | Permission confirmed on 2026-12-17 |
+| `club-baxter.jpg` | Not credited | No people pictured; permission to use confirmed on 2026-12-17 |
+| `club-dan-murphy.jpg` | Not credited | Permission confirmed on 2026-12-17 for Dan; crop shows only Dan |
+| `club-mike-veazie.jpg` | Not credited | Permission confirmed on 2026-12-17 |
+| `club-ryan-lecours.jpg` | Not credited | Permission confirmed on 2026-12-17 |
 | `rider-cougar-ridge-bend.jpg` | Eric Ashley Photography | Confirmed by SVSC on 2026-12-06 |
 | `rider-cougar-ridge-berm.jpg` | Eric Ashley Photography | Confirmed by SVSC on 2026-12-06 |
 | `rider-cougar-ridge-close.jpg` | Eric Ashley Photography | Confirmed by SVSC on 2026-12-06 |
