@@ -8,7 +8,7 @@ updated: 2026-12-23
 
 ## Parking {#parking}
 
-Roadside parking on Lake Louise Road near Western Lane is no longer allowed. [Where can I park?](/plan-a-visit/where-to-park/) lists the places we have looked at, the route from each one to Galbraith Mountain, and when each was last checked.
+Roadside parking on Lake Louise Road near Western Lane is no longer allowed. [Where can I park?](/plan-a-visit/where-to-park/) lists the places we know of, the route from each one to Galbraith Mountain, and when the list was last updated.
 
 For the story behind the change, see [Lake Louise Road: parking and safety at Gate 13](/gate-13/).
 

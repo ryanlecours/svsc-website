@@ -264,7 +264,7 @@ Four painted materials (forest green, cedar brown, cream, dark green-black ink) 
 
 **The Marks Only Rule.** The red is for the "you are here" dot and for pins. Never set text in it and never fill a surface with it.
 
-**The Hatch Rule.** Faint diagonal hatching laid over a surface means "not settled yet": unverified, tentative, translation pending, to be confirmed, draft, or a to-do for editors. A hatched tag still says so in words. Do not hatch anything that is settled. (The solid two-tone cedar stripe inside the route surface bar is a different device: it is the map pattern for dirt road.)
+**The Hatch Rule.** Faint diagonal hatching laid over a surface means "not settled yet": tentative, translation pending, to be confirmed, draft, or a to-do for editors. A hatched tag still says so in words. Do not hatch anything that is settled. (The solid two-tone cedar stripe inside the route surface bar is a different device: it is the map pattern for dirt road.)
 
 ## Typography
 
@@ -353,9 +353,9 @@ Sturdy painted plates that press like a real switch.
 Small decals. Always words, never color alone.
 - **Style:** Overpass 700, 0.82rem, uppercase, 0.05em tracking, 2px border in the current color, 0.3rem corners, padding `0.28rem 0.6rem 0.18rem`.
 - **Line:** outline only. The default.
-- **Solid:** Sign Green fill with cream text. A settled status, such as a verified parking spot or an active project.
+- **Solid:** Sign Green fill with cream text. A settled status, such as an active project.
 - **Ink:** Ink fill with cream text. The label on the yellow road notice.
-- **Hatch:** outline plus faint diagonal hatching, and it may wrap. Not settled yet: unverified, tentative, translation pending, to confirm.
+- **Hatch:** outline plus faint diagonal hatching, and it may wrap. Not settled yet: tentative, translation pending, to confirm.
 
 ### Signboard and name plate
 SVSC's own voice.
@@ -425,7 +425,7 @@ One ring for everything: a 3px Ink outline offset 3px with a 3px Paper Cream hal
 - **Do** make every brown arrow plank a link, and point it at one clear destination.
 - **Do** keep yellow fills for road news and warnings, with Ink text on them.
 - **Do** put words on every tag and write the numbers under every chart or bar. Color and pattern support the words; they never replace them.
-- **Do** use the hatch for anything unverified, tentative, pending or to be confirmed, and remove it the day the thing is settled.
+- **Do** use the hatch for anything tentative, pending or to be confirmed, and remove it the day the thing is settled.
 - **Do** give boards and plates a hard 4px edge in the darker shade of their own material.
 - **Do** divide lists with 3px dashed trail lines and lead rows with a blaze.
 - **Do** keep body text at 1.125rem with a 1.6 line height, and keep reading text at 0.98rem or larger.

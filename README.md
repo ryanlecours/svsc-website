@@ -12,7 +12,7 @@ You do not need to install anything. Every word on the site lives in the [`conte
 folder as a plain text file, and you can edit those files in your browser on GitHub.
 
 Start with **[CONTRIBUTING.md](CONTRIBUTING.md)**. It has step-by-step recipes for the common jobs:
-add an event, post an update, mark a parking spot as verified, fix a typo. Updates and events can
+add an event, post an update, update a parking spot, fix a typo. Updates and events can
 also be written in the editor at `/admin/`, with no files to edit (see
 [docs/editor-setup.md](docs/editor-setup.md)).
 

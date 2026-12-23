@@ -170,27 +170,12 @@ const RouteSchema = z.object({
   directions: z.array(Localized).optional(),
 });
 
-const Verification = z
-  .object({
-    status: z.enum(["verified", "to-confirm"]),
-    /** The day someone at SVSC last checked this location. */
-    date: IsoDate.optional(),
-    /** Who checked it (a name or a role). */
-    by: z.string().min(1).optional(),
-    /** What still has to be confirmed before this can be marked verified. */
-    toConfirm: Localized.optional(),
-  })
-  .refine((v) => v.status !== "verified" || (v.date && v.by), {
-    message: 'A "verified" location needs both `date` and `by`',
-  });
-
 const ParkingLocation = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: Localized,
   managedBy: Localized.optional(),
   note: Localized,
   links: z.array(Link).optional(),
-  verification: Verification,
   routes: z.array(RouteSchema),
 });
 

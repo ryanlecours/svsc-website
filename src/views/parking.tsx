@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { SurfaceBar, Tag } from "@/components/bits";
+import { SurfaceBar } from "@/components/bits";
 import { PageHeader } from "@/components/page-header";
 import { PrintButton } from "@/components/print-button";
 import { QrCode } from "@/components/qr-code";
@@ -26,7 +26,6 @@ export function parkingMetadata(locale: Locale): Metadata {
 export function ParkingView({ locale }: { locale: Locale }) {
   const m = getMessages(locale);
   const parking = getParking();
-  const anyUnverified = parking.locations.some((l) => l.verification.status !== "verified");
   const number = new Intl.NumberFormat(locale === "es" ? "es-US" : "en-US");
 
   return (
@@ -45,19 +44,12 @@ export function ParkingView({ locale }: { locale: Locale }) {
         />
 
         <div className="wrap pb-24">
-          {anyUnverified ? (
-            <p className="max-w-[44rem] border-2 border-ink-900 bg-sign-yellow px-5 py-4 font-semibold shadow-[0_4px_0_var(--color-ink-900)]">
-              {m.parking.unverified}
-            </p>
-          ) : null}
-
           <p className="mt-6">
             <PrintButton label={m.parking.print} />
           </p>
 
           <ol className="mt-10 grid gap-14">
             {parking.locations.map((location) => {
-              const v = location.verification;
               return (
                 <li key={location.id}>
                   <article
@@ -76,25 +68,7 @@ export function ParkingView({ locale }: { locale: Locale }) {
                           {m.parking.managedBy}: {t(locale, location.managedBy)}
                         </p>
                       ) : null}
-                      <p className="mt-4">
-                        {v.status === "verified" && v.date && v.by ? (
-                          <Tag variant="solid">
-                            {fill(m.parking.verifiedOn, {
-                              date: formatDate(v.date, locale),
-                              by: v.by,
-                            })}
-                          </Tag>
-                        ) : (
-                          <Tag variant="hatch">{m.parking.notVerified}</Tag>
-                        )}
-                      </p>
                       <p className="mt-4">{t(locale, location.note)}</p>
-                      {v.status !== "verified" && v.toConfirm ? (
-                        <p className="mt-3 text-[0.98rem] text-ink-700">
-                          <span className="font-semibold">{m.parking.stillChecking}</span>{" "}
-                          {t(locale, v.toConfirm)}
-                        </p>
-                      ) : null}
                       {location.links?.length ? (
                         <ul className="mt-4 grid gap-2">
                           {location.links.map((link) => (
@@ -193,12 +167,12 @@ export function ParkingView({ locale }: { locale: Locale }) {
           On paper: the same facts as one compact page, for a glovebox or a
           noticeboard. Hidden on screen; shown only when the page is printed.
           ------------------------------------------------------------------ */}
-      <PrintGuide locale={locale} anyUnverified={anyUnverified} />
+      <PrintGuide locale={locale} />
     </>
   );
 }
 
-function PrintGuide({ locale, anyUnverified }: { locale: Locale; anyUnverified: boolean }) {
+function PrintGuide({ locale }: { locale: Locale }) {
   const m = getMessages(locale);
   const site = getSite();
   const parking = getParking();
@@ -219,7 +193,6 @@ function PrintGuide({ locale, anyUnverified }: { locale: Locale; anyUnverified: 
       <p className="print-guide__org">{site.name}</p>
       <p className="print-guide__title">{m.parking.title}</p>
       <p className="print-guide__lead">{m.parking.lead}</p>
-      {anyUnverified ? <p className="print-guide__warn">{m.parking.unverified}</p> : null}
 
       <table>
         <thead>
@@ -236,18 +209,11 @@ function PrintGuide({ locale, anyUnverified }: { locale: Locale; anyUnverified: 
         </thead>
         <tbody>
           {parking.locations.map((location) => {
-            const v = location.verification;
             const place = (
               <th scope="rowgroup" rowSpan={Math.max(1, location.routes.length)}>
                 <strong>{t(locale, location.name)}</strong>
                 <br />
                 {t(locale, location.note)}
-                <br />
-                <em>
-                  {v.status === "verified" && v.date
-                    ? fill(m.parking.verifiedShort, { date: formatDate(v.date, locale) })
-                    : m.parking.notVerified}
-                </em>
               </th>
             );
 
